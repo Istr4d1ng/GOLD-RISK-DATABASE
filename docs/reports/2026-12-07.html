@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en" data-band="MODERATE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold / USD Daily Risk Database</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg:#f4f5f7; --surface:#ffffff; --sunken:#eceef2;
+  --line:#e0e3e9; --line-soft:#eaedf1;
+  --ink:#101319; --ink-2:#39414f; --muted:#6b7480;
+  --brass:#8a6d1f; --brass-soft:#f2ead6;
+  --low:#1f7a52; --moderate:#a8720c; --high:#c2521c; --extreme:#c0303c;
+  --accent:var(--moderate);
+  --shadow:0 1px 2px rgba(16,19,25,.05), 0 12px 32px -22px rgba(16,19,25,.45);
+  --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans:"Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#0a0c10; --surface:#12151c; --sunken:#171b23;
+    --line:#212630; --line-soft:#1a1f27;
+    --ink:#e9ecf1; --ink-2:#b9c1cd; --muted:#828c9c;
+    --brass:#c9a227; --brass-soft:#2a2413;
+    --low:#3fb27f; --moderate:#e0a030; --high:#ec7b40; --extreme:#e3596a;
+    --shadow:0 1px 2px rgba(0,0,0,.5), 0 16px 40px -26px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"] {
+  --bg:#0a0c10; --surface:#12151c; --sunken:#171b23;
+  --line:#212630; --line-soft:#1a1f27;
+  --ink:#e9ecf1; --ink-2:#b9c1cd; --muted:#828c9c;
+  --brass:#c9a227; --brass-soft:#2a2413;
+  --low:#3fb27f; --moderate:#e0a030; --high:#ec7b40; --extreme:#e3596a;
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 16px 40px -26px rgba(0,0,0,.9);
+}
+[data-band="LOW"]      { --accent:var(--low); }
+[data-band="MODERATE"] { --accent:var(--moderate); }
+[data-band="HIGH"]     { --accent:var(--high); }
+[data-band="EXTREME"]  { --accent:var(--extreme); }
+
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body {
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--sans); font-size:15px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap { max-width:960px; margin:0 auto; padding:0 18px 80px; }
+
+/* ---- masthead ---- */
+.top {
+  position:sticky; top:0; z-index:40; background:var(--bg);
+  border-bottom:1px solid var(--line); margin-bottom:26px;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:14px; padding:13px 0; flex-wrap:wrap;
+}
+.brand { display:flex; align-items:baseline; gap:10px; min-width:0; }
+.brand b { font-size:15px; font-weight:600; letter-spacing:-.01em; }
+.brand .rule { width:22px; height:2px; background:var(--brass); flex:none; }
+.stamp { font-family:var(--mono); font-size:11.5px; color:var(--muted);
+  font-variant-numeric:tabular-nums; }
+
+/* ---- hero ---- */
+.hero { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:34px;
+  align-items:start; padding-bottom:30px; border-bottom:1px solid var(--line); }
+.score { display:flex; align-items:flex-start; gap:16px; }
+.score .num { font-family:var(--mono); font-size:74px; line-height:.86;
+  font-weight:600; letter-spacing:-.04em; color:var(--accent);
+  font-variant-numeric:tabular-nums; }
+.score .of { font-family:var(--mono); font-size:12px; color:var(--muted);
+  padding-top:6px; }
+.bandline { display:flex; align-items:center; gap:9px; margin:14px 0 8px; }
+.chip { font-size:10.5px; font-weight:600; letter-spacing:.1em;
+  text-transform:uppercase; padding:4px 9px; border-radius:5px;
+  background:color-mix(in srgb, var(--accent) 15%, transparent);
+  color:var(--accent); white-space:nowrap; }
+.verdict { color:var(--ink-2); margin:0; max-width:46ch; }
+
+.scale { margin-top:20px; }
+.scale .track { position:relative; height:5px; border-radius:3px;
+  background:linear-gradient(90deg, var(--low) 0 25%, var(--moderate) 25% 50%,
+    var(--high) 50% 75%, var(--extreme) 75% 100%); opacity:.85; }
+.scale .pin { position:absolute; top:-5px; width:3px; height:15px;
+  border-radius:2px; background:var(--ink);
+  box-shadow:0 0 0 3px var(--bg); }
+.scale .ticks { display:flex; justify-content:space-between;
+  font-family:var(--mono); font-size:10px; color:var(--muted); margin-top:7px; }
+
+/* two-source split */
+.split { display:grid; gap:11px; margin-top:24px; }
+.srow { display:grid; grid-template-columns:96px 1fr 44px; gap:12px;
+  align-items:center; font-size:12.5px; color:var(--muted); }
+.srow u { display:block; height:7px; border-radius:4px; background:var(--sunken); }
+.srow u i { display:block; height:7px; border-radius:4px; background:var(--accent);
+  min-width:3px; }
+.srow b { font-family:var(--mono); font-size:12px; color:var(--ink-2);
+  text-align:right; font-weight:500; font-variant-numeric:tabular-nums; }
+
+/* ---- glance panel ---- */
+.glance { background:var(--surface); border:1px solid var(--line);
+  border-radius:12px; padding:6px 16px; box-shadow:var(--shadow); }
+.g { display:flex; justify-content:space-between; align-items:baseline;
+  gap:14px; padding:11px 0; border-top:1px solid var(--line-soft); }
+.g:first-child { border-top:none; }
+.g .k { font-size:12.5px; color:var(--muted); }
+.g .v { font-family:var(--mono); font-size:13px; font-weight:500;
+  text-align:right; font-variant-numeric:tabular-nums; }
+.g .v small { display:block; font-family:var(--sans); font-size:11px;
+  color:var(--muted); font-weight:400; }
+.up { color:var(--low); } .down { color:var(--extreme); }
+
+/* ---- sections ---- */
+section { padding:26px 0; border-bottom:1px solid var(--line);
+  scroll-margin-top:64px; }
+section:last-of-type { border-bottom:none; }
+h2 { font-size:11px; text-transform:uppercase; letter-spacing:.13em;
+  color:var(--muted); font-weight:600; margin:0 0 4px; }
+.lede { color:var(--muted); font-size:13.5px; margin:0 0 18px; max-width:62ch; }
+
+/* ---- geopolitics rows ---- */
+.geo { display:grid; gap:2px; }
+.gr { position:relative; display:grid;
+  grid-template-columns:112px minmax(0,1fr) 104px 70px 14px;
+  gap:14px; align-items:center; padding:13px 10px; border-radius:9px;
+  background:none; border:none; width:100%; text-align:left; cursor:pointer;
+  color:inherit; font:inherit; -webkit-tap-highlight-color:transparent; }
+.gr:hover, .gr:focus-visible { background:var(--sunken); outline:none; }
+.gr:focus-visible { box-shadow:inset 0 0 0 2px var(--accent); }
+.gr .name { font-size:14px; font-weight:500; min-width:0; }
+.gr .name small { display:block; font-weight:400; font-size:11.5px;
+  color:var(--muted); }
+.gr .dev { font-family:var(--mono); font-size:12.5px; text-align:right;
+  white-space:nowrap; font-variant-numeric:tabular-nums; }
+.gr .arrow { color:var(--muted); font-size:15px; }
+.state { font-size:10px; font-weight:600; letter-spacing:.08em;
+  text-transform:uppercase; padding:3px 7px; border-radius:4px;
+  text-align:center; white-space:nowrap; }
+.state.extreme { background:color-mix(in srgb,var(--extreme) 16%,transparent); color:var(--extreme); }
+.state.high { background:color-mix(in srgb,var(--high) 16%,transparent); color:var(--high); }
+.state.moderate { background:color-mix(in srgb,var(--moderate) 16%,transparent); color:var(--moderate); }
+.state.low { background:color-mix(in srgb,var(--low) 16%,transparent); color:var(--low); }
+.state.muted-state { background:var(--sunken); color:var(--muted); }
+
+.spark { display:block; width:100%; height:26px; overflow:visible; }
+.spark .base { stroke:var(--muted); stroke-width:1; stroke-dasharray:2 3; opacity:.7; }
+.spark .fill { fill:var(--accent); opacity:.14; }
+.spark .line { fill:none; stroke:var(--accent); stroke-width:1.5;
+  stroke-linejoin:round; }
+.spark .tip { fill:var(--accent); }
+
+/* ---- popover (level 2) ---- */
+.pop { position:absolute; z-index:60; left:10px; right:10px; top:calc(100% - 6px);
+  background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  box-shadow:var(--shadow); padding:16px 17px; display:none; }
+.pop.on { display:block; animation:rise .14s ease-out; }
+@keyframes rise { from { opacity:0; transform:translateY(-4px);} to { opacity:1; } }
+.pop h4 { margin:0 0 2px; font-size:14px; font-weight:600; }
+.pop .sub { font-family:var(--mono); font-size:11px; color:var(--muted);
+  margin-bottom:12px; }
+.pop p { margin:0 0 10px; font-size:13px; color:var(--ink-2); }
+.pop .big { width:100%; height:56px; margin:4px 0 12px; }
+.spark.tall { height:130px; margin:6px 0 4px; }
+.pop .cta { font-size:11.5px; color:var(--muted); font-family:var(--mono); }
+
+/* transmission chain */
+.chain { display:flex; align-items:center; gap:7px; flex-wrap:wrap;
+  margin:2px 0 12px; }
+.chain span { font-size:11px; padding:4px 9px; border-radius:20px;
+  background:var(--sunken); color:var(--ink-2); white-space:nowrap; }
+.chain span.end { background:var(--brass-soft); color:var(--brass);
+  font-weight:600; }
+.chain b { color:var(--muted); font-size:11px; }
+
+/* ---- tables ---- */
+.scroll { overflow-x:auto; margin:0 -18px; padding:0 18px; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; min-width:540px; }
+th { text-align:left; font-size:10.5px; text-transform:uppercase;
+  letter-spacing:.09em; color:var(--muted); font-weight:600;
+  padding:0 12px 9px 0; border-bottom:1px solid var(--line); }
+td { padding:11px 12px 11px 0; border-bottom:1px solid var(--line-soft);
+  vertical-align:top; }
+td.t { font-family:var(--mono); font-size:12.5px; white-space:nowrap;
+  font-variant-numeric:tabular-nums; }
+td.n { font-family:var(--mono); font-size:12.5px; white-space:nowrap;
+  font-variant-numeric:tabular-nums; }
+tr.major td { background:color-mix(in srgb, var(--accent) 6%, transparent); }
+.fdot { display:inline-block; width:7px; height:7px; border-radius:50%;
+  margin-right:8px; vertical-align:middle; }
+.f-red { background:var(--extreme); } .f-orange { background:var(--high); }
+.f-yellow { background:var(--moderate); } .f-grey { background:var(--muted); }
+
+/* ---- disclosure ---- */
+details { border-bottom:1px solid var(--line-soft); }
+details:last-of-type { border-bottom:none; }
+summary { cursor:pointer; padding:13px 0; list-style:none; display:flex;
+  align-items:baseline; gap:9px; flex-wrap:wrap; font-size:14px; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:"+"; margin-left:auto; color:var(--muted);
+  font-family:var(--mono); }
+details[open] summary::after { content:"\2212"; }
+summary .tm { font-family:var(--mono); font-size:12.5px; color:var(--muted); }
+.detail { padding:0 0 18px; font-size:13.5px; color:var(--ink-2);
+  max-width:70ch; }
+.detail p { margin:0 0 10px; }
+dl { display:grid; grid-template-columns:auto 1fr; gap:7px 16px; margin:0 0 14px;
+  font-size:13px; }
+dt { color:var(--muted); white-space:nowrap; }
+dd { margin:0; }
+.note { background:var(--sunken); border-radius:8px; padding:11px 13px;
+  font-size:13px; margin:12px 0; }
+.also { border-left:2px solid var(--line); padding-left:11px; font-size:12.5px;
+  color:var(--muted); margin:0 0 12px; }
+
+/* ---- headline list ---- */
+ul.heads { list-style:none; padding:0; margin:0; }
+ul.heads li { padding:11px 0; border-bottom:1px solid var(--line-soft); }
+ul.heads li:last-child { border-bottom:none; }
+ul.heads a { color:var(--ink); text-decoration:none; font-size:13.5px; }
+ul.heads a:hover { text-decoration:underline; }
+ul.heads .meta { display:flex; gap:9px; margin-top:3px; font-family:var(--mono);
+  font-size:10.5px; color:var(--muted); flex-wrap:wrap; }
+.tier { padding:1px 6px; border-radius:3px; background:var(--sunken); }
+.tier.severe { background:color-mix(in srgb,var(--extreme) 16%,transparent);
+  color:var(--extreme); }
+
+.archive { display:flex; flex-wrap:wrap; gap:7px; }
+.archive a { font-family:var(--mono); font-size:11.5px; padding:5px 9px;
+  border:1px solid var(--line); border-radius:7px; color:var(--muted);
+  text-decoration:none; }
+.archive a:hover { color:var(--ink); border-color:var(--muted); }
+
+.quotes { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr));
+  gap:0 22px; margin-top:6px; }
+.q { display:flex; justify-content:space-between; align-items:baseline; gap:12px;
+  padding:9px 0; border-bottom:1px solid var(--line-soft); }
+.ql { font-size:13px; }
+.ql small { display:block; font-size:11px; color:var(--muted); }
+.qv { font-family:var(--mono); font-size:12.5px; text-align:right;
+  white-space:nowrap; font-variant-numeric:tabular-nums; }
+.qv small { display:block; font-size:10.5px; color:var(--muted); }
+a.q { text-decoration:none; color:inherit; }
+a.q:hover .ql { color:var(--brass); }
+.brasstag { font-size:9.5px; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--brass); border:1px solid var(--brass); border-radius:3px;
+  padding:1px 4px; margin-left:6px; vertical-align:1px; }
+.chip.up { background:color-mix(in srgb,var(--low) 15%,transparent); color:var(--low); }
+.chip.down { background:color-mix(in srgb,var(--extreme) 15%,transparent); color:var(--extreme); }
+.sens { position:relative; display:inline-block; width:54px; height:8px;
+  background:var(--sunken); border-radius:2px; }
+.sens::after { content:""; position:absolute; left:26.5px; top:-2px; width:1px;
+  height:12px; background:var(--line); }
+.sens i { position:absolute; top:0; height:8px; border-radius:2px; }
+.sens i.up { background:var(--low); } .sens i.down { background:var(--extreme); }
+.nav { display:flex; gap:2px; flex-wrap:wrap; margin:-8px 0 22px;
+  border-bottom:1px solid var(--line); padding-bottom:10px; }
+.nav a { font-size:12.5px; color:var(--muted); text-decoration:none;
+  padding:6px 11px; border-radius:7px; white-space:nowrap; }
+.nav a:hover { color:var(--ink); background:var(--sunken); }
+.nav a.on { color:var(--ink); background:var(--sunken); font-weight:500; }
+.nav.jump { border-bottom:none; margin:-16px 0 18px; padding-bottom:0; }
+.nav.jump a { font-size:11.5px; padding:4px 9px; }
+.brand a.home { text-decoration:none; color:inherit; display:flex;
+  align-items:baseline; gap:10px; }
+.filter { font:inherit; font-size:13px; padding:6px 11px; border-radius:8px;
+  border:1px solid var(--line); background:var(--surface); color:var(--ink);
+  min-width:180px; margin-left:6px; }
+.filter:focus { outline:none; border-color:var(--muted); }
+.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:10px; margin:6px 0 22px; }
+.card { display:grid; gap:4px; padding:14px 15px; border:1px solid var(--line);
+  border-radius:11px; background:var(--surface); text-decoration:none;
+  color:inherit; }
+.card:hover { border-color:var(--muted); }
+.ct { font-size:14px; font-weight:500; }
+.cv { font-family:var(--mono); font-size:12.5px; }
+.cd { font-size:12.5px; color:var(--muted); line-height:1.45; }
+.archive-item { font-family:var(--mono); font-size:12.5px; padding:6px 10px;
+  border:1px solid var(--line); border-radius:7px; color:var(--muted);
+  text-decoration:none; }
+.archive-item:hover { color:var(--ink); border-color:var(--muted); }
+.pending { border-top:1px solid var(--line-soft); padding:11px 0; }
+.pending .pt { font-size:13.5px; margin-bottom:5px; }
+.pending .ps { font-size:12.5px; color:var(--ink-2); padding:2px 0; }
+.rng { position:relative; display:inline-block; width:46px; height:8px;
+  background:var(--sunken); border-radius:2px; vertical-align:middle; }
+.rng i { position:absolute; top:-2px; width:2px; height:12px; border-radius:1px;
+  background:var(--accent); }
+.health { display:grid; gap:7px; }
+.hr { display:grid; grid-template-columns:8px 1fr auto; gap:11px;
+  align-items:baseline; font-size:12.5px; }
+.hd { width:7px; height:7px; border-radius:50%; background:var(--low); }
+.hd.off { background:var(--extreme); }
+
+footer { margin-top:34px; padding-top:22px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:12px; line-height:1.7; }
+a { color:var(--brass); }
+.back { display:inline-flex; align-items:center; gap:7px; font-size:12.5px;
+  color:var(--muted); text-decoration:none; margin:20px 0 0; }
+.back:hover { color:var(--ink); }
+
+@media (max-width:820px) {
+  .hero { grid-template-columns:1fr; gap:26px; }
+}
+@media (max-width:620px) {
+  .gr { grid-template-columns:88px minmax(0,1fr) 62px;
+    grid-template-areas:"state name dev" "state spark spark"; gap:8px 11px; }
+  .gr .state-cell { grid-area:state; align-self:start; }
+  .gr .name { grid-area:name; font-size:13.5px; }
+  .gr .dev { grid-area:dev; font-size:12px; }
+  .gr .spark-cell { grid-area:spark; }
+  .gr .arrow { display:none; }
+}
+@media (max-width:560px) {
+  .score .num { font-size:60px; }
+  dl { grid-template-columns:1fr; gap:1px; }
+  dt { margin-top:9px; }
+}
+@media (prefers-reduced-motion: reduce) { *, .pop.on { animation:none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand"><a class="home" href="index.html"><span class="rule"></span>
+      <b>Gold / USD Daily Risk Database</b></a></div>
+    <span class="stamp">2026-12-07 &middot; built 17:20 GMT</span>
+  </div>
+  <nav class="nav"><a href="index.html" class="on">Today</a><a href="assets/index.html">Assets</a><a href="drivers/index.html">Drivers</a><a href="geo/index.html">Flashpoints</a><a href="weekly/index.html">Weekly</a><a href="reports/index.html">Archive</a></nav>
+  <nav class="nav jump">
+    <a href="#brief">Listen</a><a href="#affairs">Current affairs</a><a href="#asia">Asia</a><a href="#unscheduled">Geopolitics</a>
+    <a href="#calendar">Calendar</a><a href="#briefings">Briefings</a>
+    <a href="#board">Board</a><a href="#analysis">Analysis</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="score">
+        <span class="num">40</span><span class="of">/100</span>
+      </div>
+      <div class="bandline"><span class="chip">MODERATE risk</span></div>
+      <p class="verdict">Some scheduled risk. Expect intraday noise around releases.</p>
+      <div class="scale">
+        <div class="track"><span class="pin" style="left:calc(40% - 1.5px)"></span></div>
+        <div class="ticks"><span>0 low</span><span>25</span><span>50</span>
+          <span>75</span><span>100 extreme</span></div>
+      </div>
+      <div class="split"><div class="srow"><span>Scheduled</span><u><i style="width:10%"></i></u><b>7</b></div><div class="srow"><span>Unscheduled</span><u><i style="width:40%"></i></u><b>28</b></div></div>
+      <p class="lede" style="margin:10px 0 0">Plus volatility +5 &middot; positioning +5 &middot; both at once +2.</p>
+    </div>
+    <div class="glance"><div class="g"><span class="k">Expected range today</span><span class="v">$144<small>GVZ 30.26 (implied, 1 s.d.)</small></span></div><div class="g"><span class="k">Gold last close</span><span class="v">$3,786.50 <span class="up">+0.08%</span></span></div><div class="g"><span class="k">Implied vol (GVZ)</span><span class="v">30.26<small>77th percentile of the year</small></span></div><div class="g"><span class="k">Dollar index</span><span class="v">104.634 <span class="up">-0.25%</span></span></div><div class="g"><span class="k">Next FOMC</span><span class="v">2d<small>2026-12-09 &middot; dot plot</small></span></div><div class="g"><span class="k">Managed money net</span><span class="v">92,294<small>6th percentile of 2y</small></span></div></div>
+  </div>
+
+  <section id="unscheduled">
+    <h2>Unscheduled risk</h2>
+    <p class="lede">Standing tension, but at or near its usual level - largely in the price already. Each flashpoint is scored against
+    <em>its own</em> recent normal, so a long-running conflict does not sit at maximum
+    forever. Hold a row for the picture, press it for everything.</p>
+    <div class="geo">
+<div style="position:relative;--accent:var(--high)">
+  <button class="gr" data-geo="geo/china_taiwan.html"
+          aria-label="China / Taiwan detail">
+    <span class="state-cell"><span class="state high">flaring</span></span>
+    <span class="name">China / Taiwan<small>25 days running</small></span>
+    <span class="spark-cell"><svg class="spark" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,26 0.0,16.51 6.67,12.97 13.33,15.45 20.0,21.82 26.67,18.63 33.33,26.77 40.0,16.15 46.67,15.09 53.33,18.28 60.0,15.45 66.67,21.82 73.33,5.18 80.0,3.42 86.67,13.68 93.33,2.0 100.0,20.75 106.67,19.69 113.33,13.32 120.0,9.43 126.67,14.38 133.33,7.66 140.0,9.43 146.67,2.35 153.33,8.02 160.0,4.83 166.67,17.57 173.33,13.68 180.0,18.63 186.67,21.3 193.33,13.32 200.0,6.25 200.0,26"/><line class="base" x1="0" y1="14.74" x2="200" y2="14.74"/><polyline class="line" points="0.0,16.51 6.67,12.97 13.33,15.45 20.0,21.82 26.67,18.63 33.33,26.77 40.0,16.15 46.67,15.09 53.33,18.28 60.0,15.45 66.67,21.82 73.33,5.18 80.0,3.42 86.67,13.68 93.33,2.0 100.0,20.75 106.67,19.69 113.33,13.32 120.0,9.43 126.67,14.38 133.33,7.66 140.0,9.43 146.67,2.35 153.33,8.02 160.0,4.83 166.67,17.57 173.33,13.68 180.0,18.63 186.67,21.3 193.33,13.32 200.0,6.25"/><circle class="tip" cx="200.0" cy="6.25" r="2.6"/></svg></span>
+    <span class="dev"><span class="down">+1.3σ</span></span>
+    <span class="arrow">&rsaquo;</span>
+  </button>
+  <div class="pop" role="dialog" aria-label="China / Taiwan summary">
+    <h4>China / Taiwan</h4>
+    <div class="sub">FLARING
+      &middot; 12 headlines today
+      &middot; baseline 11.6</div>
+    <svg class="spark big" viewBox="0 0 320 56" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,56 0.0,35.43 10.67,27.28 21.33,32.98 32.0,47.66 42.67,40.32 53.33,59.08 64.0,34.62 74.67,32.17 85.33,39.51 96.0,32.98 106.67,47.66 117.33,9.34 128.0,5.26 138.67,28.91 149.33,2.0 160.0,45.22 170.67,42.77 181.33,28.09 192.0,19.12 202.67,30.54 213.33,15.05 224.0,19.12 234.67,2.82 245.33,15.86 256.0,8.52 266.67,37.88 277.33,28.91 288.0,40.32 298.67,46.48 309.33,28.09 320.0,11.78 320.0,56"/><line class="base" x1="0" y1="31.35" x2="320" y2="31.35"/><polyline class="line" points="0.0,35.43 10.67,27.28 21.33,32.98 32.0,47.66 42.67,40.32 53.33,59.08 64.0,34.62 74.67,32.17 85.33,39.51 96.0,32.98 106.67,47.66 117.33,9.34 128.0,5.26 138.67,28.91 149.33,2.0 160.0,45.22 170.67,42.77 181.33,28.09 192.0,19.12 202.67,30.54 213.33,15.05 224.0,19.12 234.67,2.82 245.33,15.86 256.0,8.52 266.67,37.88 277.33,28.91 288.0,40.32 298.67,46.48 309.33,28.09 320.0,11.78"/><circle class="tip" cx="320.0" cy="11.78" r="2.6"/></svg>
+    <div class="chain"><span class="">Blockade risk</span><b>&rarr;</b><span class="">Supply chains</span><b>&rarr;</b><span class="">Haven demand</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <p>Above its own baseline: 12 headlines against a normal of 11.6. That is a change, not just continuing coverage.</p>
+    
+    <div class="cta">Press for the full picture and every headline &rsaquo;</div>
+  </div>
+</div>
+<div style="position:relative;--accent:var(--muted)">
+  <button class="gr" data-geo="geo/us_iran.html"
+          aria-label="US / Israel – Iran detail">
+    <span class="state-cell"><span class="state muted-state">steady</span></span>
+    <span class="name">US / Israel – Iran<small>31 days running</small></span>
+    <span class="spark-cell"><svg class="spark" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,26 0.0,14.55 6.67,23.26 13.33,20.99 20.0,18.73 26.67,18.03 33.33,12.28 40.0,2.0 46.67,17.51 53.33,17.51 60.0,10.89 66.67,3.57 73.33,5.14 80.0,12.02 86.67,13.5 93.33,19.87 100.0,20.47 106.67,15.77 113.33,14.72 120.0,9.32 126.67,8.27 133.33,19.25 140.0,22.56 146.67,20.47 153.33,20.47 160.0,15.24 166.67,11.93 173.33,12.28 180.0,19.77 186.67,17.51 193.33,11.06 200.0,12.98 200.0,26"/><line class="base" x1="0" y1="15.5" x2="200" y2="15.5"/><polyline class="line" points="0.0,14.55 6.67,23.26 13.33,20.99 20.0,18.73 26.67,18.03 33.33,12.28 40.0,2.0 46.67,17.51 53.33,17.51 60.0,10.89 66.67,3.57 73.33,5.14 80.0,12.02 86.67,13.5 93.33,19.87 100.0,20.47 106.67,15.77 113.33,14.72 120.0,9.32 126.67,8.27 133.33,19.25 140.0,22.56 146.67,20.47 153.33,20.47 160.0,15.24 166.67,11.93 173.33,12.28 180.0,19.77 186.67,17.51 193.33,11.06 200.0,12.98"/><circle class="tip" cx="200.0" cy="12.98" r="2.6"/></svg></span>
+    <span class="dev"><span class="muted">normal</span></span>
+    <span class="arrow">&rsaquo;</span>
+  </button>
+  <div class="pop" role="dialog" aria-label="US / Israel – Iran summary">
+    <h4>US / Israel – Iran</h4>
+    <div class="sub">STEADY
+      &middot; 7 headlines today
+      &middot; baseline 27.2</div>
+    <svg class="spark big" viewBox="0 0 320 56" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,56 0.0,30.91 10.67,50.98 21.33,45.77 32.0,40.55 42.67,38.94 53.33,25.69 64.0,2.0 74.67,37.73 85.33,37.73 96.0,22.48 106.67,5.61 117.33,9.23 128.0,25.09 138.67,28.5 149.33,43.18 160.0,44.56 170.67,33.72 181.33,31.31 192.0,18.86 202.67,16.45 213.33,41.75 224.0,49.38 234.67,44.56 245.33,44.56 256.0,32.52 266.67,24.89 277.33,25.69 288.0,42.95 298.67,37.73 309.33,22.88 320.0,27.3 320.0,56"/><line class="base" x1="0" y1="33.12" x2="320" y2="33.12"/><polyline class="line" points="0.0,30.91 10.67,50.98 21.33,45.77 32.0,40.55 42.67,38.94 53.33,25.69 64.0,2.0 74.67,37.73 85.33,37.73 96.0,22.48 106.67,5.61 117.33,9.23 128.0,25.09 138.67,28.5 149.33,43.18 160.0,44.56 170.67,33.72 181.33,31.31 192.0,18.86 202.67,16.45 213.33,41.75 224.0,49.38 234.67,44.56 245.33,44.56 256.0,32.52 266.67,24.89 277.33,25.69 288.0,42.95 298.67,37.73 309.33,22.88 320.0,27.3"/><circle class="tip" cx="320.0" cy="27.3" r="2.6"/></svg>
+    <div class="chain"><span class="">Escalation</span><b>&rarr;</b><span class="">Oil supply risk</span><b>&rarr;</b><span class="">Real yields</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <p>7 headlines, which is about its normal of 27.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    
+    <div class="cta">Press for the full picture and every headline &rsaquo;</div>
+  </div>
+</div>
+<div style="position:relative;--accent:var(--muted)">
+  <button class="gr" data-geo="geo/russia_nato.html"
+          aria-label="Russia / Ukraine / NATO detail">
+    <span class="state-cell"><span class="state muted-state">steady</span></span>
+    <span class="name">Russia / Ukraine / NATO<small>20 days running</small></span>
+    <span class="spark-cell"><svg class="spark" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,26 0.0,13.98 6.67,18.74 13.33,22.69 20.0,22.41 26.67,18.88 33.33,19.15 40.0,27.04 46.67,12.21 53.33,21.67 60.0,21.46 66.67,25.68 73.33,21.46 80.0,21.73 86.67,17.12 93.33,19.42 100.0,15.88 106.67,15.34 113.33,16.91 120.0,4.45 126.67,11.33 133.33,15.88 140.0,2.0 146.67,7.85 153.33,6.9 160.0,13.3 166.67,17.11 173.33,21.4 180.0,15.75 186.67,6.08 193.33,13.98 200.0,20.51 200.0,26"/><line class="base" x1="0" y1="17.01" x2="200" y2="17.01"/><polyline class="line" points="0.0,13.98 6.67,18.74 13.33,22.69 20.0,22.41 26.67,18.88 33.33,19.15 40.0,27.04 46.67,12.21 53.33,21.67 60.0,21.46 66.67,25.68 73.33,21.46 80.0,21.73 86.67,17.12 93.33,19.42 100.0,15.88 106.67,15.34 113.33,16.91 120.0,4.45 126.67,11.33 133.33,15.88 140.0,2.0 146.67,7.85 153.33,6.9 160.0,13.3 166.67,17.11 173.33,21.4 180.0,15.75 186.67,6.08 193.33,13.98 200.0,20.51"/><circle class="tip" cx="200.0" cy="20.51" r="2.6"/></svg></span>
+    <span class="dev"><span class="muted">normal</span></span>
+    <span class="arrow">&rsaquo;</span>
+  </button>
+  <div class="pop" role="dialog" aria-label="Russia / Ukraine / NATO summary">
+    <h4>Russia / Ukraine / NATO</h4>
+    <div class="sub">STEADY
+      &middot; 3 headlines today
+      &middot; baseline 23.5</div>
+    <svg class="spark big" viewBox="0 0 320 56" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,56 0.0,29.6 10.67,40.57 21.33,49.67 32.0,49.04 42.67,40.89 53.33,41.51 64.0,59.7 74.67,25.52 85.33,47.33 96.0,46.85 106.67,56.57 117.33,46.85 128.0,47.47 138.67,36.84 149.33,42.14 160.0,33.99 170.67,32.73 181.33,36.36 192.0,7.64 202.67,23.5 213.33,33.99 224.0,2.0 234.67,15.49 245.33,13.29 256.0,28.03 266.67,36.81 277.33,46.71 288.0,33.67 298.67,11.41 309.33,29.6 320.0,44.65 320.0,56"/><line class="base" x1="0" y1="36.58" x2="320" y2="36.58"/><polyline class="line" points="0.0,29.6 10.67,40.57 21.33,49.67 32.0,49.04 42.67,40.89 53.33,41.51 64.0,59.7 74.67,25.52 85.33,47.33 96.0,46.85 106.67,56.57 117.33,46.85 128.0,47.47 138.67,36.84 149.33,42.14 160.0,33.99 170.67,32.73 181.33,36.36 192.0,7.64 202.67,23.5 213.33,33.99 224.0,2.0 234.67,15.49 245.33,13.29 256.0,28.03 266.67,36.81 277.33,46.71 288.0,33.67 298.67,11.41 309.33,29.6 320.0,44.65"/><circle class="tip" cx="320.0" cy="44.65" r="2.6"/></svg>
+    <div class="chain"><span class="">Sanctions</span><b>&rarr;</b><span class="">Reserve diversification</span><b>&rarr;</b><span class="">Central bank buying</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <p>3 headlines, which is about its normal of 23.5 after 19 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    
+    <div class="cta">Press for the full picture and every headline &rsaquo;</div>
+  </div>
+</div>
+<div style="position:relative;--accent:var(--muted)">
+  <button class="gr" data-geo="geo/middle_east.html"
+          aria-label="Wider Middle East detail">
+    <span class="state-cell"><span class="state muted-state">steady</span></span>
+    <span class="name">Wider Middle East<small>12 days running</small></span>
+    <span class="spark-cell"><svg class="spark" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,26 0.0,19.53 6.67,18.59 13.33,18.21 20.0,17.84 26.67,13.5 33.33,12.18 40.0,22.17 46.67,21.04 53.33,20.29 60.0,22.74 66.67,24.43 73.33,18.97 80.0,20.66 86.67,16.89 93.33,18.78 100.0,22.17 106.67,17.08 113.33,15.95 120.0,25.38 126.67,21.61 133.33,17.65 140.0,20.66 146.67,5.02 153.33,20.1 160.0,13.88 166.67,20.1 173.33,11.99 180.0,2.0 186.67,15.2 193.33,21.42 200.0,20.29 200.0,26"/><line class="base" x1="0" y1="18.87" x2="200" y2="18.87"/><polyline class="line" points="0.0,19.53 6.67,18.59 13.33,18.21 20.0,17.84 26.67,13.5 33.33,12.18 40.0,22.17 46.67,21.04 53.33,20.29 60.0,22.74 66.67,24.43 73.33,18.97 80.0,20.66 86.67,16.89 93.33,18.78 100.0,22.17 106.67,17.08 113.33,15.95 120.0,25.38 126.67,21.61 133.33,17.65 140.0,20.66 146.67,5.02 153.33,20.1 160.0,13.88 166.67,20.1 173.33,11.99 180.0,2.0 186.67,15.2 193.33,21.42 200.0,20.29"/><circle class="tip" cx="200.0" cy="20.29" r="2.6"/></svg></span>
+    <span class="dev"><span class="muted">normal</span></span>
+    <span class="arrow">&rsaquo;</span>
+  </button>
+  <div class="pop" role="dialog" aria-label="Wider Middle East summary">
+    <h4>Wider Middle East</h4>
+    <div class="sub">STEADY
+      &middot; 6 headlines today
+      &middot; baseline 11.4</div>
+    <svg class="spark big" viewBox="0 0 320 56" preserveAspectRatio="none" aria-hidden="true"><polygon class="fill" points="0.0,56 0.0,42.4 10.67,40.23 21.33,39.36 32.0,38.49 42.67,28.5 53.33,25.46 64.0,48.48 74.67,45.88 85.33,44.14 96.0,49.79 106.67,53.7 117.33,41.1 128.0,45.01 138.67,36.32 149.33,40.66 160.0,48.48 170.67,36.75 181.33,34.15 192.0,55.87 202.67,47.18 213.33,38.06 224.0,45.01 234.67,8.95 245.33,43.7 256.0,29.37 266.67,43.7 277.33,25.02 288.0,2.0 298.67,32.41 309.33,46.75 320.0,44.14 320.0,56"/><line class="base" x1="0" y1="40.87" x2="320" y2="40.87"/><polyline class="line" points="0.0,42.4 10.67,40.23 21.33,39.36 32.0,38.49 42.67,28.5 53.33,25.46 64.0,48.48 74.67,45.88 85.33,44.14 96.0,49.79 106.67,53.7 117.33,41.1 128.0,45.01 138.67,36.32 149.33,40.66 160.0,48.48 170.67,36.75 181.33,34.15 192.0,55.87 202.67,47.18 213.33,38.06 224.0,45.01 234.67,8.95 245.33,43.7 256.0,29.37 266.67,43.7 277.33,25.02 288.0,2.0 298.67,32.41 309.33,46.75 320.0,44.14"/><circle class="tip" cx="320.0" cy="44.14" r="2.6"/></svg>
+    <div class="chain"><span class="">Escalation</span><b>&rarr;</b><span class="">Haven demand</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <p>6 headlines, which is about its normal of 11.4 after 11 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    
+    <div class="cta">Press for the full picture and every headline &rsaquo;</div>
+  </div>
+</div></div>
+  </section>
+
+  <section id="calendar">
+    <h2>Today&rsquo;s USD calendar &mdash; UK time</h2>
+    <div class="scroll"><table>
+  <thead><tr><th>UK</th><th>Event</th><th>Wt</th><th>Fcst</th><th>Prev</th>
+    <th>Past 1h</th></tr></thead>
+  <tbody>
+<tr class="">
+  <td class="t">20:00</td>
+  <td><span class="fdot f-yellow"></span>Consumer Credit m/m</td>
+  <td class="n">1</td>
+  <td class="n">13.3B</td>
+  <td class="n">27.8B</td>
+  <td class="n">&mdash;</td>
+</tr></tbody></table></div>
+  </section>
+
+  <section id="briefings">
+    <h2>Event briefings</h2>
+    <p class="lede">What each release is, why gold cares, and what it has actually
+    done here before.</p>
+    <p class="lede">Nothing material to brief today.</p>
+  </section>
+
+  <section>
+    <h2>What is driving gold</h2>
+    <div class="note"><strong>Gold&rsquo;s last move came through the dollar.</strong> Gold moved inversely to the dollar with yields quiet - a currency effect. Usually mean-reverting unless the dollar move itself has a policy cause behind it.</div><div class="note">Speculative length is unusually low. Less fuel for a flush, and more room for a squeeze if a print goes gold&#x27;s way.</div>
+  </section>
+
+  
+<section id="brief" hidden>
+  <h2>Spoken brief</h2>
+  <p class="lede">A separate ninety-second read on what is going on and what it
+  means for gold and the other markets. Written for listening, not the page read
+  aloud.</p>
+  <audio controls preload="none" src="audio/2026-12-07.mp3"
+         style="width:100%;max-width:520px"></audio>
+  <p class="lede" style="margin-top:8px">1:35 &middot; 237
+  words &middot; <a href="audio/2026-12-07.mp3" download>download</a></p>
+</section>
+
+  
+<section id="affairs">
+  <h2>Current affairs &amp; markets</h2>
+  <p class="lede">What is actually going on, what the driver model says it should
+  do to each market, and whether prices are behaving that way.</p>
+  
+<details>
+  <summary><span class="state high">
+    flaring</span>
+    <strong>China / Taiwan</strong>
+    <span class="muted small">&mdash; Broadly consistent, though US 10-year yield, Gold, EUR/USD and 1 others ar</span></summary>
+  <div class="detail">
+    
+    <p>Above its own baseline: 12 headlines against a normal of 11.6. That is a change, not just continuing coverage.</p>
+    <div class="chain"><span class="">Blockade risk</span><b>&rarr;</b><span class="">Supply chains</span><b>&rarr;</b><span class="">Haven demand</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <dl><dt>Why it reaches markets</dt><dd>Low frequency, very high severity. A genuine blockade or invasion scenario is the largest single tail risk in the gold market, because it would be a global supply-chain and reserve-currency event simultaneously.</dd><dt>Working against it</dt><dd>Routine incursions and drills are so frequent they carry almost no information. Gold ignores them, correctly.</dd><dt>How long it lasts</dt><dd>Drills: nothing. A real blockade: a regime change in gold pricing, not a spike.</dd></dl>
+    <div class="scroll"><table>
+      <thead><tr><th>Asset</th><th>Model expects</th><th>Actually did</th>
+        <th></th></tr></thead><tbody><tr><td><a href="assets/sp500.html">S&amp;P 500</a></td><td class="n">down <span class="muted">(-1.20)</span></td><td class="n down">-1.16%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n">down <span class="muted">(-1.10)</span></td><td class="n down">-2.01%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/vix.html">VIX</a></td><td class="n">up <span class="muted">(+1.10)</span></td><td class="n up">+5.80%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/us10y.html">US 10-year yield</a></td><td class="n">down <span class="muted">(-1.00)</span></td><td class="n up">+0.20%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/gold.html">Gold</a></td><td class="n">up <span class="muted">(+0.80)</span></td><td class="n down">-1.31%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/copper.html">Copper</a></td><td class="n">down <span class="muted">(-0.80)</span></td><td class="n down">-2.21%</td><td><span class="state low">consistent</span></td></tr></tbody></table></div>
+    <div class="note">Broadly consistent, though US 10-year yield, Gold, EUR/USD and 1 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.</div>
+    
+    <p><a href="geo/china_taiwan.html">More on this &rsaquo;</a></p>
+  </div>
+</details>
+<details>
+  <summary><span class="state high">
+    steady</span>
+    <strong>US / Israel – Iran</strong>
+    <span class="muted small">&mdash; Mostly not following - WTI crude, Gold, Silver and 4 others are all going </span></summary>
+  <div class="detail">
+    
+    <p>7 headlines, which is about its normal of 27.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    <div class="chain"><span class="">Escalation</span><b>&rarr;</b><span class="">Oil supply risk</span><b>&rarr;</b><span class="">Real yields</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <dl><dt>Why it reaches markets</dt><dd>The one flashpoint that hits gold through every channel at once. Safe-haven bid on the headline, Treasuries bid so nominal and real yields fall, and - uniquely - a credible threat to the Strait of Hormuz spikes crude, which lifts inflation expectations. Roughly a fifth of seaborne oil passes through that strait.</dd><dt>Working against it</dt><dd>The dollar is also a haven, so risk-off bids the dollar too and cancels part of gold&#x27;s gain. This is why some escalation days produce a far smaller gold move than the headlines imply.</dd><dt>How long it lasts</dt><dd>Days. Gold spikes on the exchange of fire and gives most of it back within a week unless the oil disruption is real and sustained, because only then does it reach the Fed&#x27;s reaction function.</dd></dl>
+    <div class="scroll"><table>
+      <thead><tr><th>Asset</th><th>Model expects</th><th>Actually did</th>
+        <th></th></tr></thead><tbody><tr><td><a href="assets/oil.html">WTI crude</a></td><td class="n">up <span class="muted">(+1.50)</span></td><td class="n down">-1.01%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/vix.html">VIX</a></td><td class="n">up <span class="muted">(+1.05)</span></td><td class="n up">+5.80%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/gold.html">Gold</a></td><td class="n">up <span class="muted">(+0.90)</span></td><td class="n down">-1.31%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/sp500.html">S&amp;P 500</a></td><td class="n">down <span class="muted">(-0.75)</span></td><td class="n down">-1.16%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n">down <span class="muted">(-0.65)</span></td><td class="n down">-2.01%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/silver.html">Silver</a></td><td class="n">up <span class="muted">(+0.65)</span></td><td class="n down">-4.25%</td><td><span class="state extreme">not following</span></td></tr></tbody></table></div>
+    <div class="note">Mostly not following - WTI crude, Gold, Silver and 4 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.</div>
+    
+    <p><a href="geo/us_iran.html">More on this &rsaquo;</a></p>
+  </div>
+</details>
+<details>
+  <summary><span class="state high">
+    steady</span>
+    <strong>Russia / Ukraine / NATO</strong>
+    <span class="muted small">&mdash; Mostly not following - WTI crude, Gold, Silver and 4 others are all going </span></summary>
+  <div class="detail">
+    
+    <p>3 headlines, which is about its normal of 23.5 after 19 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    <div class="chain"><span class="">Sanctions</span><b>&rarr;</b><span class="">Reserve diversification</span><b>&rarr;</b><span class="">Central bank buying</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <dl><dt>Why it reaches markets</dt><dd>Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.</dd><dt>Working against it</dt><dd>Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day&#x27;s price action.</dd><dt>How long it lasts</dt><dd>Headlines: days. The reserve-diversification effect: years, and it is arguably the single biggest reason gold has re-rated.</dd></dl>
+    <div class="scroll"><table>
+      <thead><tr><th>Asset</th><th>Model expects</th><th>Actually did</th>
+        <th></th></tr></thead><tbody><tr><td><a href="assets/oil.html">WTI crude</a></td><td class="n">up <span class="muted">(+1.50)</span></td><td class="n down">-1.01%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/vix.html">VIX</a></td><td class="n">up <span class="muted">(+1.05)</span></td><td class="n up">+5.80%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/gold.html">Gold</a></td><td class="n">up <span class="muted">(+0.90)</span></td><td class="n down">-1.31%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/sp500.html">S&amp;P 500</a></td><td class="n">down <span class="muted">(-0.75)</span></td><td class="n down">-1.16%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n">down <span class="muted">(-0.65)</span></td><td class="n down">-2.01%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/silver.html">Silver</a></td><td class="n">up <span class="muted">(+0.65)</span></td><td class="n down">-4.25%</td><td><span class="state extreme">not following</span></td></tr></tbody></table></div>
+    <div class="note">Mostly not following - WTI crude, Gold, Silver and 4 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.</div>
+    
+    <p><a href="geo/russia_nato.html">More on this &rsaquo;</a></p>
+  </div>
+</details>
+<details>
+  <summary><span class="state high">
+    steady</span>
+    <strong>Wider Middle East</strong>
+    <span class="muted small">&mdash; Mostly not following - Gold, WTI crude, US 10-year yield and 4 others are </span></summary>
+  <div class="detail">
+    
+    <p>6 headlines, which is about its normal of 11.4 after 11 days running. Continuing coverage rather than escalation - gold has priced this.</p>
+    <div class="chain"><span class="">Escalation</span><b>&rarr;</b><span class="">Haven demand</span><b>&rarr;</b><span class="end">Gold</span></div>
+    <dl><dt>Why it reaches markets</dt><dd>Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region&#x27;s conflicts rarely touch US rate expectations directly.</dd><dt>Working against it</dt><dd>Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.</dd><dt>How long it lasts</dt><dd>Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.</dd></dl>
+    <div class="scroll"><table>
+      <thead><tr><th>Asset</th><th>Model expects</th><th>Actually did</th>
+        <th></th></tr></thead><tbody><tr><td><a href="assets/gold.html">Gold</a></td><td class="n">up <span class="muted">(+0.70)</span></td><td class="n down">-1.31%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/vix.html">VIX</a></td><td class="n">up <span class="muted">(+0.65)</span></td><td class="n up">+5.80%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/oil.html">WTI crude</a></td><td class="n">up <span class="muted">(+0.60)</span></td><td class="n down">-1.01%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/sp500.html">S&amp;P 500</a></td><td class="n">down <span class="muted">(-0.40)</span></td><td class="n down">-1.16%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n">down <span class="muted">(-0.40)</span></td><td class="n down">-2.01%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/us10y.html">US 10-year yield</a></td><td class="n">down <span class="muted">(-0.40)</span></td><td class="n up">+0.20%</td><td><span class="state extreme">not following</span></td></tr></tbody></table></div>
+    <div class="note">Mostly not following - Gold, WTI crude, US 10-year yield and 4 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.</div>
+    
+    <p><a href="geo/middle_east.html">More on this &rsaquo;</a></p>
+  </div>
+</details>
+<details>
+  <summary><span class="state muted-state">
+    pushes it up</span>
+    <strong>Fed policy and the rate path</strong>
+    <span class="muted small">&mdash; Broadly consistent, though USD/JPY, Dollar index, EUR/USD and 1 others are</span></summary>
+  <div class="detail">
+    
+    
+    
+    
+    <div class="scroll"><table>
+      <thead><tr><th>Asset</th><th>Model expects</th><th>Actually did</th>
+        <th></th></tr></thead><tbody><tr><td><a href="assets/us10y.html">US 10-year yield</a></td><td class="n">up <span class="muted">(+0.90)</span></td><td class="n up">+0.20%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/gold.html">Gold</a></td><td class="n">down <span class="muted">(-0.85)</span></td><td class="n down">-1.31%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n">down <span class="muted">(-0.85)</span></td><td class="n down">-2.01%</td><td><span class="state low">consistent</span></td></tr><tr><td><a href="assets/usdjpy.html">USD/JPY</a></td><td class="n">up <span class="muted">(+0.85)</span></td><td class="n down">-0.25%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/dollar.html">Dollar index</a></td><td class="n">up <span class="muted">(+0.80)</span></td><td class="n down">-0.33%</td><td><span class="state extreme">not following</span></td></tr><tr><td><a href="assets/eurusd.html">EUR/USD</a></td><td class="n">down <span class="muted">(-0.70)</span></td><td class="n up">+0.45%</td><td><span class="state extreme">not following</span></td></tr></tbody></table></div>
+    <div class="note">Broadly consistent, though USD/JPY, Dollar index, EUR/USD and 1 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.</div>
+    <ul class="heads"><li><a href="https://www.financialjuice.com/News/9883100/Goldman-Sachs-on-Fed---FJElite.aspx?xy=rss" target="_blank" rel="noopener">FinancialJuice: Goldman Sachs on Fed - FJElite</a><div class="meta"><span>Financial Juice</span></div></li><li><a href="https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories" target="_blank" rel="noopener">Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says</a><div class="meta"><span>MarketWatch</span></div></li></ul>
+    <p><a href="drivers/rate_expectations.html">More on this &rsaquo;</a></p>
+  </div>
+</details>
+  
+  <p class="lede" style="margin-top:14px">Expected direction is derived from the driver model; observed is what prices have actually done. Many things move at once, so this is a consistency check rather than attribution.</p>
+</section>
+
+  <div id="asia"></div>
+  
+<section>
+  <h2>Asia overnight &mdash; to 17:20 UK</h2>
+  <div class="note">Asian equities are broadly lower, averaging -2.07%. Risk came off overnight, which normally gives gold a small bid into London. Gold moved -1.31% overnight in a 1.91% range, and comes into London near the bottom of it. Sitting on the lows into the open leaves it vulnerable to a flush if London sells it. 3 minor Asian releases overnight, none of them the kind that reaches gold.</div>
+  <div class="quotes"><div class="q"><span class="ql">Nikkei 225<small>Japan</small></span><span class="qv">59,944.73<span class="down"> -2.70%</span></span></div><div class="q"><span class="ql">Hang Seng<small>Hong Kong</small></span><span class="qv">22,272.52<span class="down"> -1.17%</span></span></div><div class="q"><span class="ql">Shanghai Composite<small>China</small></span><span class="qv">3,618.69<span class="down"> -1.24%</span></span></div><div class="q"><span class="ql">ASX 200<small>Australia</small></span><span class="qv">9,142.10<span class="down"> -0.22%</span></span></div><div class="q"><span class="ql">KOSPI<small>South Korea</small></span><span class="qv">5,241.55<span class="down"> -5.01%</span></span></div></div>
+  <div class="scroll" style="margin-top:14px"><table><thead><tr><th>Asset</th><th>Overnight</th><th>Range</th><th>In range</th></tr></thead><tbody><tr class="major"><td><a href="assets/gold.html">Gold</a></td><td class="n down">-1.31%</td><td class="n muted">1.91%</td><td class="n"><span class="rng"><i style="left:14%"></i></span><span class="muted small"> 14%</span></td></tr><tr><td><a href="assets/vix.html">VIX</a></td><td class="n up">+5.80%</td><td class="n muted">13.26%</td><td class="n"><span class="rng"><i style="left:75%"></i></span><span class="muted small"> 75%</span></td></tr><tr><td><a href="assets/silver.html">Silver</a></td><td class="n down">-4.25%</td><td class="n muted">5.35%</td><td class="n"><span class="rng"><i style="left:6%"></i></span><span class="muted small"> 6%</span></td></tr><tr><td><a href="assets/copper.html">Copper</a></td><td class="n down">-2.21%</td><td class="n muted">2.83%</td><td class="n"><span class="rng"><i style="left:12%"></i></span><span class="muted small"> 12%</span></td></tr><tr><td><a href="assets/bitcoin.html">Bitcoin</a></td><td class="n up">+2.12%</td><td class="n muted">6.21%</td><td class="n"><span class="rng"><i style="left:53%"></i></span><span class="muted small"> 53%</span></td></tr><tr><td><a href="assets/nasdaq.html">Nasdaq 100</a></td><td class="n down">-2.01%</td><td class="n muted">2.51%</td><td class="n"><span class="rng"><i style="left:16%"></i></span><span class="muted small"> 16%</span></td></tr><tr><td><a href="assets/sp500.html">S&amp;P 500</a></td><td class="n down">-1.16%</td><td class="n muted">1.54%</td><td class="n"><span class="rng"><i style="left:21%"></i></span><span class="muted small"> 21%</span></td></tr><tr><td><a href="assets/oil.html">WTI crude</a></td><td class="n down">-1.01%</td><td class="n muted">3.47%</td><td class="n"><span class="rng"><i style="left:6%"></i></span><span class="muted small"> 6%</span></td></tr><tr><td><a href="assets/eurusd.html">EUR/USD</a></td><td class="n up">+0.45%</td><td class="n muted">0.57%</td><td class="n"><span class="rng"><i style="left:86%"></i></span><span class="muted small"> 86%</span></td></tr><tr><td><a href="assets/dollar.html">Dollar index</a></td><td class="n down">-0.33%</td><td class="n muted">0.47%</td><td class="n"><span class="rng"><i style="left:17%"></i></span><span class="muted small"> 17%</span></td></tr><tr><td><a href="assets/usdjpy.html">USD/JPY</a></td><td class="n down">-0.25%</td><td class="n muted">0.48%</td><td class="n"><span class="rng"><i style="left:15%"></i></span><span class="muted small"> 15%</span></td></tr><tr><td><a href="assets/us10y.html">US 10-year yield</a></td><td class="n up">+0.20%</td><td class="n muted">0.64%</td><td class="n"><span class="rng"><i style="left:56%"></i></span><span class="muted small"> 56%</span></td></tr></tbody></table></div>
+  <h3 class="sub">Overnight releases</h3><div class="scroll"><table><thead><tr><th>UK</th><th>Release</th><th>Fcst</th><th>Prev</th></tr></thead><tbody><tr><td class="t">00:29</td><td><span class="fdot f-yellow"></span>AUD ANZ Job Advertisements m/m</td><td class="n">&ndash;</td><td class="n">2.2%</td></tr><tr><td class="t">00:30</td><td><span class="fdot f-yellow"></span>AUD ANZ Job Advertisements m/m</td><td class="n">&ndash;</td><td class="n">4.1%</td></tr><tr><td class="t">05:00</td><td><span class="fdot f-yellow"></span>JPY Leading Indicators</td><td class="n">117.0%</td><td class="n">116.4%</td></tr></tbody></table></div>
+  <p class="lede" style="margin-top:12px">Measured from 00:00 UK to 17:20. Tokyo closes around 07:00 UK and Hong Kong around 09:00, so this is a session finishing rather than one that has finished.</p>
+</section>
+
+  <div id="board"></div>
+  
+<section>
+  <h2>Cross-asset board</h2>
+  <p class="lede">The tracked set. Press any of them for what drives it and what
+  it has measurably done.</p>
+  <div class="quotes"><a class="q" href="assets/gold.html"><span class="ql">Gold <span class="brasstag">primary</span><small>+3.25% 5d &middot; -7.12% 20d</small></span><span class="qv">3,784.9<span class="up"> +0.04%</span></span></a><a class="q" href="assets/sp500.html"><span class="ql">S&amp;P 500<small>-1.75% 5d &middot; -2.18% 20d</small></span><span class="qv">7,216.34<span class="down"> -1.11%</span></span></a><a class="q" href="assets/nasdaq.html"><span class="ql">Nasdaq 100<small>-2.38% 5d &middot; -2.10% 20d</small></span><span class="qv">26,422.31<span class="down"> -1.76%</span></span></a><a class="q" href="assets/oil.html"><span class="ql">WTI crude<small>-0.28% 5d &middot; -9.53% 20d</small></span><span class="qv">82.17<span class="down"> -1.18%</span></span></a><a class="q" href="assets/dollar.html"><span class="ql">Dollar index<small>+0.24% 5d &middot; +2.29% 20d</small></span><span class="qv">104.644<span class="down"> -0.24%</span></span></a><a class="q" href="assets/us10y.html"><span class="ql">US 10-year yield<small>+1.85% 5d &middot; +3.19% 20d</small></span><span class="qv">5.014<span class="down"> -0.16%</span></span></a><a class="q" href="assets/silver.html"><span class="ql">Silver<small>+4.98% 5d &middot; -13.03% 20d</small></span><span class="qv">45.055<span class="down"> -1.37%</span></span></a><a class="q" href="assets/copper.html"><span class="ql">Copper<small>+1.95% 5d &middot; -10.45% 20d</small></span><span class="qv">5.5685<span class="down"> -0.17%</span></span></a><a class="q" href="assets/bitcoin.html"><span class="ql">Bitcoin<small>-19.56% 5d &middot; -27.03% 20d</small></span><span class="qv">47,354.0<span class="up"> +2.04%</span></span></a><a class="q" href="assets/eurusd.html"><span class="ql">EUR/USD<small>-0.57% 5d &middot; -2.48% 20d</small></span><span class="qv">1.0871<span class="up"> +0.53%</span></span></a><a class="q" href="assets/usdjpy.html"><span class="ql">USD/JPY<small>+0.48% 5d &middot; +1.29% 20d</small></span><span class="qv">160.334<span class="down"> -0.37%</span></span></a><a class="q" href="assets/vix.html"><span class="ql">VIX<small>+7.15% 5d &middot; +18.12% 20d</small></span><span class="qv">23.53<span class="up"> +8.58%</span></span></a></div>
+  <div class="note">Gold and the dollar are running at -0.08. The usual inverse link has weakened, which normally means something other than the currency is setting gold - haven flow or official buying. Against the S&amp;P it is +0.52. Gold is trading WITH risk assets rather than against them, so it is behaving as a liquidity asset right now, not a hedge - do not rely on it to offset an equity drawdown while that holds.</div><div class="chain" style="margin-top:10px"><span>Silver +0.90</span><span>Copper +0.63</span><span>S&amp;P 500 +0.52</span><span>Nasdaq 100 +0.47</span><span>WTI crude -0.39</span></div><p class="lede" style="margin-top:8px">Rolling 60-day correlation of daily returns. These relationships move, which is the point of tracking them.</p>
+</section>
+
+  
+<section>
+  <h2>Market map</h2>
+  <p class="lede">Indices and one liquid name per sector &mdash; here to answer a
+  gold question, not as a quote board.</p>
+  <div class="bandline" style="margin:0 0 12px">
+    <span class="state extreme">risk-off</span>
+    <span class="stamp">cyclicals -1.99 vs defensives
+      0.18</span>
+  </div>
+  <div class="note">Defensives are outperforming cyclicals by 2.17pp with the VIX up 8.6%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.</div>
+  <div class="note">Miners -1.73% on a flat day for gold - little to read into.</div>
+  <div class="quotes"><div class="q"><span class="ql">S&amp;P 500</span><span class="qv">7,216.31<span class="down"> -1.11%</span><small>-1.75% 5d</small></span></div><div class="q"><span class="ql">Nasdaq 100</span><span class="qv">26,422.31<span class="down"> -1.76%</span><small>-2.38% 5d</small></span></div><div class="q"><span class="ql">Dow Jones</span><span class="qv">50,456.30<span class="down"> -0.60%</span><small>-0.72% 5d</small></span></div><div class="q"><span class="ql">Russell 2000</span><span class="qv">2,739.33<span class="down"> -1.21%</span><small>-0.43% 5d</small></span></div><div class="q"><span class="ql">VIX</span><span class="qv">23.53<span class="up"> +8.58%</span><small>+7.15% 5d</small></span></div><div class="q"><span class="ql">FTSE 100</span><span class="qv">10,976.93<span class="up"> +0.01%</span><small>+2.63% 5d</small></span></div></div>
+  <div class="quotes"><div class="q"><span class="ql">Nvidia<small>Technology</small></span><span class="qv">130.64<span class="down"> -5.88%</span><small>-14.36% 5d</small></span></div><div class="q"><span class="ql">Microsoft<small>Technology</small></span><span class="qv">451.55<span class="up"> +0.34%</span><small>-7.32% 5d</small></span></div><div class="q"><span class="ql">Amazon<small>Consumer discretionary</small></span><span class="qv">255.49<span class="up"> +0.38%</span><small>-1.26% 5d</small></span></div><div class="q"><span class="ql">JPMorgan<small>Financials</small></span><span class="qv">315.77<span class="down"> -0.65%</span><small>-2.03% 5d</small></span></div><div class="q"><span class="ql">Caterpillar<small>Industrials</small></span><span class="qv">562.16<span class="down"> -4.14%</span><small>-1.77% 5d</small></span></div><div class="q"><span class="ql">Exxon Mobil<small>Energy</small></span><span class="qv">163.08<span class="up"> +0.48%</span><small>+0.98% 5d</small></span></div><div class="q"><span class="ql">Eli Lilly<small>Healthcare</small></span><span class="qv">1,421.24<span class="down"> -0.20%</span><small>+1.93% 5d</small></span></div><div class="q"><span class="ql">Procter &amp; Gamble<small>Consumer staples</small></span><span class="qv">176.84<span class="up"> +0.55%</span><small>+2.24% 5d</small></span></div><div class="q"><span class="ql">Newmont<small>Gold miners</small></span><span class="qv">111.95<span class="down"> -2.17%</span><small>+6.05% 5d</small></span></div><div class="q"><span class="ql">Gold Miners ETF<small>Gold miners</small></span><span class="qv">81.79<span class="down"> -1.29%</span><small>+4.87% 5d</small></span></div></div>
+  
+</section>
+
+  <section id="analysis">
+    <h2>Analysis</h2>
+    <div class="detail" style="max-width:70ch"><h3>Unscheduled risk — BACKGROUND</h3>
+<p>Standing tension, but at or near its usual level - largely in the price already.</p>
+<p><strong>China / Taiwan</strong> is the live one, flaring on 12 headlines in the last 48 hours. Low frequency, very high severity. A genuine blockade or invasion scenario is the largest single tail risk in the gold market, because it would be a global supply-chain and reserve-currency event simultaneously.</p>
+<p><em>Working against it:</em> Routine incursions and drills are so frequent they carry almost no information. Gold ignores them, correctly.</p>
+<p><em>How long this usually lasts:</em> Drills: nothing. A real blockade: a regime change in gold pricing, not a spike.</p>
+<h3>Yesterday</h3>
+<p>The USD stories carrying the most weight into today:</p>
+<ul><li><strong>Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade</strong> (CNBC Top News)</li><li><strong>Ghana held talks with sanctioned Russian payments group A7 over gold-for-oil proposal – FT</strong> (Yahoo Gold)</li><li><strong>FinancialJuice: Goldman Sachs on Fed - FJElite</strong> (Financial Juice)</li><li><strong>FinancialJuice: Deutsche Bank on Institutional outflows - FJElite</strong> (Financial Juice)</li><li><strong>FinancialJuice: NY Fed 1 Yr Inflation Expectations Actual 3.49% (Forecast 3.7%, Previous 3.91%)</strong> (Financial Juice)</li></ul>
+<p>Gold&#x27;s last move came through <strong>the dollar</strong>. Gold moved inversely to the dollar with yields quiet - a currency effect. Usually mean-reverting unless the dollar move itself has a policy cause behind it.</p>
+<p>Positioning is not neutral: managed money net long sits at the 6th percentile of the last two years. Speculative length is unusually low. Less fuel for a flush, and more room for a squeeze if a print goes gold&#x27;s way.</p>
+<p>Equities are <strong>risk-off</strong>. Defensives are outperforming cyclicals by 2.17pp with the VIX up 8.6%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.</p>
+<p>Miners -1.73% on a flat day for gold - little to read into.</p>
+<p>Gold closed the prior session at $3,786.50, +0.08% on the day. 14-day ATR is $129.84, which is the yardstick for whether today&#x27;s move is normal or not.</p>
+<h3>Today</h3>
+<p>Nothing material on the USD calendar. Gold is left to drift on positioning, the dollar and any unscheduled headline.</p>
+<h3>FOMC cycle</h3>
+<p>The next FOMC meeting is 2026-12-09, 2 days away and carries the dot plot. Gold&#x27;s sensitivity to inflation and labour data rises as a meeting approaches, because each print moves the odds on that specific decision.</p>
+<h3>Verdict</h3>
+<p>Some scheduled risk. Expect intraday noise around releases. Risk score 40/100 (MODERATE). Expected daily range around $144.4, from GVZ 30.26 (implied, 1 s.d.).</p>
+<p><em>Written by the deterministic template. Add a GEMINI_API_KEY secret to get a reasoned write-up instead.</em></p></div>
+  </section>
+
+  <section>
+    <h2>Going deeper</h2>
+    <div class="archive">
+      <a href="weekly/index.html">Weekly cross-asset review</a>
+      <a href="assets/gold.html">Asset pages</a>
+      <a href="drivers/rate_expectations.html">Driver pages</a>
+    </div>
+  </section>
+
+  <section><h2>Recent reports</h2><div class="archive"><a href="reports/2026-12-07.html">2026-12-07</a><a href="reports/index.html">index</a><a href="reports/2026-12-04.html">2026-12-04</a><a href="reports/2026-12-03.html">2026-12-03</a><a href="reports/2026-12-02.html">2026-12-02</a><a href="reports/2026-12-01.html">2026-12-01</a><a href="reports/2026-11-30.html">2026-11-30</a><a href="reports/2026-11-27.html">2026-11-27</a><a href="reports/index.html">all &rsaquo;</a></div></section>
+
+  <section>
+    <h2>Calibration &amp; data health</h2>
+    <div class="note">Over the last 10 scored days the predicted range was a median <strong>29.1%</strong> away from what happened, and too wide 90% of the time. If that stays poor the weights in config.py are wrong.</div>
+    <div class="health"><div class="hr"><span class="hd "></span><span>ForexFactory calendar</span><span class="muted">103 entries this week</span></div><div class="hr"><span class="hd "></span><span>Gold daily prices</span><span class="muted">GC=F, 502 bars</span></div><div class="hr"><span class="hd "></span><span>GVZ implied volatility</span><span class="muted">GVZ 30.26, 77th pct</span></div><div class="hr"><span class="hd "></span><span>Drivers (DXY, yields, TIPS)</span><span class="muted">DXY, US10Y</span></div><div class="hr"><span class="hd "></span><span>CFTC positioning</span><span class="muted">net 92,294 as of 2026-12-01</span></div><div class="hr"><span class="hd "></span><span>Asia session</span><span class="muted">12 assets, 5 indices, 3 overnight releases</span></div><div class="hr"><span class="hd "></span><span>Cross-asset prices</span><span class="muted">12 of 12 assets</span></div><div class="hr"><span class="hd "></span><span>Indices and sector stocks</span><span class="muted">6 indices, 10 stocks, risk-off</span></div><div class="hr"><span class="hd "></span><span>USD news feeds</span><span class="muted">16 relevant headlines</span></div><div class="hr"><span class="hd "></span><span>Geopolitical feeds</span><span class="muted">BACKGROUND (28), 28 headlines, baseline ready</span></div><div class="hr"><span class="hd "></span><span>Event context / FOMC calendar</span><span class="muted">FOMC via federalreserve.gov</span></div><div class="hr"><span class="hd "></span><span>Current affairs board</span><span class="muted">5 live stories, 0 pending releases</span></div></div>
+  </section>
+
+  <footer>
+    Built automatically from the ForexFactory calendar feed, Financial Juice, public
+    RSS, FRED, CFTC and free price data.<br>
+    Information only &mdash; not trading advice. The risk score is a model, not a
+    forecast.
+  </footer>
+</div>
+<script>
+(function () {
+  var open = null;
+  function close() { if (open) { open.classList.remove('on'); open = null; } }
+  function show(pop) {
+    if (open === pop) return;
+    close(); pop.classList.add('on'); open = pop;
+  }
+  document.querySelectorAll('[data-geo]').forEach(function (row) {
+    var pop = row.parentNode.querySelector('.pop');
+    var timer = null, held = false;
+    if (window.matchMedia('(pointer:fine)').matches) {
+      row.addEventListener('mouseenter', function () { show(pop); });
+      row.parentNode.addEventListener('mouseleave', close);
+    }
+    row.addEventListener('focus', function () { show(pop); });
+    row.addEventListener('touchstart', function () {
+      held = false;
+      timer = setTimeout(function () { held = true; show(pop); }, 320);
+    }, { passive: true });
+    ['touchend', 'touchcancel', 'touchmove'].forEach(function (e) {
+      row.addEventListener(e, function () { clearTimeout(timer); }, { passive: true });
+    });
+    row.addEventListener('click', function (e) {
+      if (held) { e.preventDefault(); held = false; return; }
+      window.location.href = row.dataset.geo;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') close();
+  });
+  document.addEventListener('click', function (e) {
+    if (open && !open.parentNode.contains(e.target)) close();
+  });
+})();
+
+(function () {
+  var sec = document.getElementById('brief');
+  if (!sec) return;
+  var src = sec.querySelector('audio').getAttribute('src');
+  fetch(src, { method: 'HEAD' })
+    .then(function (r) { if (r.ok) sec.hidden = false; })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
