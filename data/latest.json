@@ -1,168 +1,495 @@
 {
-  "date": "2026-12-14",
-  "generated": "23:01 GMT",
+  "date": "2026-12-16",
+  "generated": "01:24 GMT",
   "risk": {
-    "score": 60,
+    "score": 62,
     "band": "HIGH",
     "band_note": "Major scheduled event. Wide, fast moves and poor fills likely.",
-    "expected_range_usd": 142.0,
-    "range_source": "GVZ 30.58 (implied, 1 s.d.)",
-    "atr14": 119.65,
-    "vol_ratio": 0.31,
-    "scheduled": 21,
-    "unscheduled": 47,
+    "expected_range_usd": 136.4,
+    "range_source": "GVZ 29.15 (implied, 1 s.d.)",
+    "atr14": 112.96,
+    "vol_ratio": 0.29,
+    "scheduled": 45,
+    "unscheduled": 37,
     "components": {
-      "headline_event": 21,
-      "breadth": 0,
+      "headline_event": 42,
+      "breadth": 3,
       "clustering": 0,
-      "geopolitical": 47,
-      "both_at_once": 7,
-      "volatility": 6,
+      "geopolitical": 37,
+      "both_at_once": 13,
+      "volatility": 4,
       "positioning": 0
     },
-    "material_events": 0,
-    "releases": 0,
-    "top_weight": 3
+    "material_events": 4,
+    "releases": 2,
+    "top_weight": 6
   },
   "events": [
     {
-      "title": "FOMC Member Musalem Speaks",
+      "title": "Core Retail Sales m/m",
       "currency": "USD",
-      "utc": "2026-12-14T13:30:00+00:00",
+      "utc": "2026-12-16T13:30:00+00:00",
       "local_time": "13:30",
-      "local_dt": "2026-12-14 13:30:00+00:00",
+      "local_dt": "2026-12-16 13:30:00+00:00",
+      "impact": "High",
+      "folder": "RED",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "actual": "",
+      "weight": 6,
+      "release": "2026-12-16 13:30"
+    },
+    {
+      "title": "Retail Sales m/m",
+      "currency": "USD",
+      "utc": "2026-12-16T13:30:00+00:00",
+      "local_time": "13:30",
+      "local_dt": "2026-12-16 13:30:00+00:00",
+      "impact": "High",
+      "folder": "RED",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "actual": "",
+      "weight": 6,
+      "release": "2026-12-16 13:30"
+    },
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "utc": "2026-12-16T14:00:00+00:00",
+      "local_time": "14:00",
+      "local_dt": "2026-12-16 14:00:00+00:00",
       "impact": "Low",
       "folder": "YELLOW",
       "forecast": "",
       "previous": "",
       "actual": "",
       "weight": 3,
-      "release": "2026-12-14 13:30"
+      "release": "2026-12-16 14:00"
+    },
+    {
+      "title": "Capacity Utilization Rate",
+      "currency": "USD",
+      "utc": "2026-12-16T14:15:00+00:00",
+      "local_time": "14:15",
+      "local_dt": "2026-12-16 14:15:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "76.7%",
+      "previous": "76.4%",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-16 14:15"
+    },
+    {
+      "title": "Industrial Production m/m",
+      "currency": "USD",
+      "utc": "2026-12-16T14:15:00+00:00",
+      "local_time": "14:15",
+      "local_dt": "2026-12-16 14:15:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "0.1%",
+      "previous": "-0.4%",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-16 14:15"
+    },
+    {
+      "title": "Flash Manufacturing PMI",
+      "currency": "USD",
+      "utc": "2026-12-16T14:45:00+00:00",
+      "local_time": "14:45",
+      "local_dt": "2026-12-16 14:45:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "54.0",
+      "previous": "54.5",
+      "actual": "",
+      "weight": 4,
+      "release": "2026-12-16 14:45"
+    },
+    {
+      "title": "Flash Services PMI",
+      "currency": "USD",
+      "utc": "2026-12-16T14:45:00+00:00",
+      "local_time": "14:45",
+      "local_dt": "2026-12-16 14:45:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "54.5",
+      "previous": "54.7",
+      "actual": "",
+      "weight": 4,
+      "release": "2026-12-16 14:45"
+    },
+    {
+      "title": "Business Inventories m/m",
+      "currency": "USD",
+      "utc": "2026-12-16T15:00:00+00:00",
+      "local_time": "15:00",
+      "local_dt": "2026-12-16 15:00:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "0.7%",
+      "previous": "0.5%",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-16 15:00"
+    },
+    {
+      "title": "NAHB Housing Market Index",
+      "currency": "USD",
+      "utc": "2026-12-16T15:00:00+00:00",
+      "local_time": "15:00",
+      "local_dt": "2026-12-16 15:00:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "25",
+      "previous": "25",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-16 15:00"
+    },
+    {
+      "title": "Crude Oil Inventories",
+      "currency": "USD",
+      "utc": "2026-12-16T15:30:00+00:00",
+      "local_time": "15:30",
+      "local_dt": "2026-12-16 15:30:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "2.1M",
+      "previous": "2.4M",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-16 15:30"
     }
   ],
-  "groups": [],
-  "yesterday_events": [],
+  "groups": [
+    {
+      "time": "13:30",
+      "lead": "Core Retail Sales m/m",
+      "also": [
+        "Retail Sales m/m"
+      ]
+    },
+    {
+      "time": "14:45",
+      "lead": "Flash Manufacturing PMI",
+      "also": []
+    },
+    {
+      "time": "14:45",
+      "lead": "Flash Services PMI",
+      "also": []
+    }
+  ],
+  "yesterday_events": [
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "utc": "2026-12-15T12:00:00+00:00",
+      "local_time": "12:00",
+      "local_dt": "2026-12-15 12:00:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "weight": 3,
+      "release": "2026-12-15 12:00"
+    },
+    {
+      "title": "ADP Weekly Employment Change",
+      "currency": "USD",
+      "utc": "2026-12-15T13:15:00+00:00",
+      "local_time": "13:15",
+      "local_dt": "2026-12-15 13:15:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "",
+      "previous": "9.0K",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-15 13:15"
+    },
+    {
+      "title": "Core PPI m/m",
+      "currency": "USD",
+      "utc": "2026-12-15T13:30:00+00:00",
+      "local_time": "13:30",
+      "local_dt": "2026-12-15 13:30:00+00:00",
+      "impact": "High",
+      "folder": "RED",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "actual": "",
+      "weight": 6,
+      "release": "2026-12-15 13:30"
+    },
+    {
+      "title": "PPI m/m",
+      "currency": "USD",
+      "utc": "2026-12-15T13:30:00+00:00",
+      "local_time": "13:30",
+      "local_dt": "2026-12-15 13:30:00+00:00",
+      "impact": "High",
+      "folder": "RED",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "actual": "",
+      "weight": 6,
+      "release": "2026-12-15 13:30"
+    },
+    {
+      "title": "Empire State Manufacturing Index",
+      "currency": "USD",
+      "utc": "2026-12-15T13:30:00+00:00",
+      "local_time": "13:30",
+      "local_dt": "2026-12-15 13:30:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "10.4",
+      "previous": "7.8",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-15 13:30"
+    },
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "utc": "2026-12-15T15:00:00+00:00",
+      "local_time": "15:00",
+      "local_dt": "2026-12-15 15:00:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "weight": 3,
+      "release": "2026-12-15 15:00"
+    },
+    {
+      "title": "FOMC Member Williams Speaks",
+      "currency": "USD",
+      "utc": "2026-12-15T18:15:00+00:00",
+      "local_time": "18:15",
+      "local_dt": "2026-12-15 18:15:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "weight": 3,
+      "release": "2026-12-15 18:15"
+    },
+    {
+      "title": "TIC Long-Term Purchases",
+      "currency": "USD",
+      "utc": "2026-12-15T21:00:00+00:00",
+      "local_time": "21:00",
+      "local_dt": "2026-12-15 21:00:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "164.2B",
+      "previous": "155.3B",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-15 21:00"
+    },
+    {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "utc": "2026-12-15T21:30:00+00:00",
+      "local_time": "21:30",
+      "local_dt": "2026-12-15 21:30:00+00:00",
+      "impact": "Low",
+      "folder": "YELLOW",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "weight": 1,
+      "release": "2026-12-15 21:30"
+    }
+  ],
   "news": [
     {
       "source": "Yahoo Gold",
-      "title": "Kazakhstan pares back bullion sales as gold recovery looms, Bloomberg reports",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/kazakhstan-pares-back-bullion-sales-170536842.html?.tsrc=rss",
-      "published": "2026-12-14T17:05:36+00:00",
-      "summary": "Investing.com -- Kazakhstan\u2019s central bank plans to slow the pace of its gold sales as policymakers seek to avoid liquidating too much of the precious metal ahead of a potential price recovery, according to a Bloomberg interview with Governor Timur Suleimenov. The strategic shift underscores how sovereign reserve managers are recalibrating their bullion allocations following sharp geopolitical and",
-      "relevance": 12
+      "title": "Best gold IRA companies for December 2026",
+      "link": "https://nypost.com/business/what-is-a-gold-ira-best-investment-accounts/?.tsrc=rss",
+      "published": "2026-12-15T20:12:06+00:00",
+      "summary": "Don't let inflation take a bite out of your bank when you can buy bullion.",
+      "relevance": 11
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15T20:34:26+00:00",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "relevance": 11
     },
     {
       "source": "Yahoo Gold",
-      "title": "Gold Miners Promise More Bang Than Gold Itself. Retirees Should Know It Works in Both Directions.",
-      "link": "https://247wallst.com/personal-finance/2026/12/14/gold-miners-promise-more-bang-than-gold-itself-retirees-should-know-it-works-in-both-directions/?.tsrc=rss",
-      "published": "2026-12-14T15:00:49+00:00",
-      "summary": "Three gold stocks and one bullion fund sent retirees in wildly different directions this year, even though they all track the same metal. The reason a miner can outrun gold also explains why it can crash harder.",
-      "relevance": 8
+      "title": "Fool\u2019s gold: Gold IRA company schooled by SEC in $6.1 million settlement",
+      "link": "https://nypost.com/2026/12/15/business/fools-gold-gold-ira-company-schooled-by-sec-in-6-1-million-settlement/?.tsrc=rss",
+      "published": "2026-12-15T21:49:04+00:00",
+      "summary": "Feds crack down on gold scammers.",
+      "relevance": 7
     },
     {
       "source": "Yahoo Gold",
-      "title": "November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High",
-      "link": "https://beincrypto.com/dxy-21-month-high-gold-november-low/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "2026-12-14T20:17:08+00:00",
-      "summary": "The DXY's 21-month high pushed gold back toward its November low. See who is still buying as others sell XAU/USD.",
+      "title": "Michael Burry Said Gold \u2018Will Serve Its Purpose. It Always Has.\u2019 $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
+      "link": "https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/?.tsrc=rss",
+      "published": "2026-12-15T23:53:00+00:00",
+      "summary": "Michael Burry wrote on March 1, 2021 that gold \"will serve its purpose. It always has.\" $100,000 in the biggest gold fund that day grew to about $210,976 through the Dec. 11, 2026 close, ahead of the S&P 500 and inflation.",
+      "relevance": 7
+    },
+    {
+      "source": "Yahoo Gold",
+      "title": "Q-Gold Resources Becomes a Signatory to the International Cyanide Management Code",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/q-gold-resources-becomes-signatory-223000748.html?.tsrc=rss",
+      "published": "2026-12-15T22:30:00+00:00",
+      "summary": "Membership places QGold alongside leading global gold producers in adhering to rigorous environmental, safety, and operational stewardship as it advances the Quartz Mountain Gold Project in OregonTORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Q-Gold Resources Ltd. (TSXV: QGR; OTCQB: QGLDF; B\u00f6rse Frankfurt: QX9G) (\u201cQGold\u201d or the \u201cCompany\u201d) is pleased to announce that it has officially been accepted as",
       "relevance": 6
     },
     {
-      "source": "Yahoo Gold",
-      "title": "BC-Gold Futures",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150021201.html?.tsrc=rss",
-      "published": "2026-12-14T15:00:21+00:00",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 4:30:00 PM Monday, December 14.Contract Open High Low Last Change Today's Volume Friday's Volume Dec 26 3735.",
-      "relevance": 4
+      "source": "Financial Juice",
+      "title": "FinancialJuice: BoC's Governor Macklem: There is a build-up of price pressures, and they will keep some upward pressure on inflation.",
+      "link": "https://www.financialjuice.com/News/9895629/BoCs-Governor-Macklem-There-is-a-build-up-of-price-pressures-and-they-will-keep-some-upward-pressure-on-inflation.aspx",
+      "published": "2026-12-15T21:11:16+00:00",
+      "summary": "",
+      "relevance": 5
     },
     {
       "source": "Yahoo Gold",
-      "title": "Lode Gold Provides 2026 Year in Review - From Restructuring to Growth",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/lode-gold-provides-2026-review-165400415.html?.tsrc=rss",
-      "published": "2026-12-14T16:54:00+00:00",
-      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 14, 2026) - Lode Gold Resources Inc. (TSXV: LOD) (OTCQB: LODFF) (FSE: X27) (\"Lode Gold\" or the \"Company\") is pleased to provide the following letter to shareholders from Wendy T. Chan, CEO and Director.2026 was a transformational year for Lode Gold. We completed the repayment of our senior secured debt, optimized our mining strategy and estab",
+      "title": "Is Lingbao Gold Group (SEHK:3330) Getting Too Pricey On Earnings?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lingbao-gold-group-sehk-3330-191340696.html?.tsrc=rss",
+      "published": "2026-12-15T19:13:40+00:00",
+      "summary": "Lingbao Gold Group has delivered extremely strong long term gains for shareholders, yet the share price has pulled back this year. This raises a clear question about how well its current valuation lines up with the earnings the business is producing today. Over the past 5 years the stock has returned about 16x. That puts real pressure on investors to test whether the current price is still grounde",
       "relevance": 4
     },
     {
       "source": "Yahoo Gold",
       "title": "BC-Gold-Silver",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200016105.html?.tsrc=rss",
-      "published": "2026-12-14T20:00:16+00:00",
-      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Monday:Open High Low Settle Chg.'s open int 358,502 up 958 SILVER 5,000 troy oz.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013527.html?.tsrc=rss",
+      "published": "2026-12-15T20:00:13+00:00",
+      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Tuesday:Open High Low Settle Chg.'s open int 359,460 up 3,255 SILVER 5,000 troy oz.",
       "relevance": 4
     },
     {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold \u2014 just below half of its reserves",
-      "link": "https://www.financialjuice.com/News/9893793/Reserve-Bank-of-Australia-assistant-gov-Kent-RBA-has-sold-about-36-tonnes-of-gold--just-below-half-of-its-reserves.aspx?xy=rss",
-      "published": "2026-12-14T22:31:07+00:00",
-      "summary": "",
-      "relevance": 4
+      "source": "CNBC Economy",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "published": "2026-12-15T15:45:12+00:00",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "relevance": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "published": "2026-12-15T19:55:58+00:00",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "relevance": 3
     },
     {
       "source": "Financial Juice",
-      "title": "FinancialJuice: RBA's Kent: gold now has a benchmark allocation of 10% of unhedged portfolio",
-      "link": "https://www.financialjuice.com/News/9893795/RBAs-Kent-gold-now-has-a-benchmark-allocation-of-10-of-unhedged-portfolio.aspx?xy=rss",
-      "published": "2026-12-14T22:32:05+00:00",
-      "summary": "",
-      "relevance": 4
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers on AI systems, frontier models and agentic tools, and related cyber threats",
-      "link": "https://www.financialjuice.com/News/9893684/Fed-Vice-Chair-for-Supervision-Bowman-in-testimony-Supervisors-are-engaging-with-firms-and-service-providers-on-AI-systems-frontier-models-and-agentic-tools-and-related-cyber-threats.aspx?xy=rss",
-      "published": "2026-12-14T21:00:32+00:00",
+      "title": "FinancialJuice: BoC's Gov. Macklem: Falling oil prices take some risk out of inflation",
+      "link": "https://www.financialjuice.com/News/9895552/BoCs-Gov-Macklem-Falling-oil-prices-take-some-risk-out-of-inflation.aspx",
+      "published": "2026-12-15T20:16:59+00:00",
       "summary": "",
       "relevance": 3
     },
     {
       "source": "Financial Juice",
-      "title": "FinancialJuice: Fed's Bowman Testimony: The proposal includes a mechanism to automatically adjust thresholds every five years",
-      "link": "https://www.financialjuice.com/News/9893685/Feds-Bowman-Testimony-The-proposal-includes-a-mechanism-to-automatically-adjust-thresholds-every-five-years.aspx?xy=rss",
-      "published": "2026-12-14T21:00:53+00:00",
+      "title": "FinancialJuice: BoC's Macklem: We do take the value of CAD into account when setting monetary policy",
+      "link": "https://www.financialjuice.com/News/9895562/BoCs-Macklem-We-do-take-the-value-of-CAD-into-account-when-setting-monetary-policy.aspx",
+      "published": "2026-12-15T20:19:06+00:00",
       "summary": "",
       "relevance": 3
     },
     {
       "source": "Financial Juice",
-      "title": "FinancialJuice: US states sue to block new federal rules on prediction markets",
-      "link": "https://www.financialjuice.com/News/9893772/US-states-sue-to-block-new-federal-rules-on-prediction-markets.aspx?xy=rss",
-      "published": "2026-12-14T22:03:16+00:00",
+      "title": "FinancialJuice: BoC's Macklem, pressed about new PRIMA forecasting tool: Monetary policy is not run by a model",
+      "link": "https://www.financialjuice.com/News/9895563/BoCs-Macklem-pressed-about-new-PRIMA-forecasting-tool-Monetary-policy-is-not-run-by-a-model.aspx",
+      "published": "2026-12-15T20:19:59+00:00",
       "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+      "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+      "published": "2026-12-15T20:28:45+00:00",
+      "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
+      "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: BoC Governor Macklem: Focused on headline inflation 6-12 months ahead.",
+      "link": "https://www.financialjuice.com/News/9895647/BoC-Governor-Macklem-Focused-on-headline-inflation-6-12-months-ahead.aspx",
+      "published": "2026-12-15T21:29:10+00:00",
+      "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "published": "2026-12-15T23:41:39+00:00",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
+      "link": "https://www.financialjuice.com/News/9895832/IMF-staff-report-projects-Argentinas-end-2027-inflation-at-20-versus-previous-125-estimate.aspx",
+      "published": "2026-12-15T23:42:52+00:00",
+      "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "CNBC Top News",
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "published": "2026-12-16T01:16:48+00:00",
+      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
       "relevance": 3
     }
   ],
   "gold": {
     "symbol": "GC=F",
-    "last": 3686.5,
-    "change_pct": -1.5278989213323555
+    "last": 3714.89990234375,
+    "change_pct": 0.685705876459924
   },
   "implied": {
-    "gvz": 30.58,
-    "percentile_1y": 78,
-    "daily_move_pct": 1.93,
+    "gvz": 29.15,
+    "percentile_1y": 70,
+    "daily_move_pct": 1.84,
     "year_low": 20.18,
     "year_high": 46.02,
-    "daily_move_usd": 71.0,
-    "one_sd_range_usd": 142.0
+    "daily_move_usd": 68.2,
+    "one_sd_range_usd": 136.4
   },
   "drivers": {
     "DXY": {
       "label": "Dollar index",
-      "last": 105.907,
-      "change_pct": 0.38,
-      "change_5d_pct": 1.21
+      "last": 105.808,
+      "change_pct": -0.11,
+      "change_5d_pct": 1.02
     },
     "US10Y": {
       "label": "US 10-year yield",
-      "last": 4.859,
-      "change_pct": -0.49,
-      "change_5d_pct": -2.9
+      "last": 4.839,
+      "change_pct": -0.41,
+      "change_5d_pct": -3.3
     }
   },
   "attribution": {
-    "channel": "the dollar",
-    "note": "Gold moved inversely to the dollar with yields quiet - a currency effect. Usually mean-reverting unless the dollar move itself has a policy cause behind it."
+    "channel": "idiosyncratic",
+    "note": "Neither yields nor the dollar explain this one - look to flows, positioning or physical demand."
   },
   "cot": {
     "as_of": "2026-12-08",
@@ -287,47 +614,47 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "last": 6984.58,
-        "change_pct": -1.15,
-        "change_5d_pct": -3.29,
+        "last": 6893.46,
+        "change_pct": -1.3,
+        "change_5d_pct": -5.01,
         "kind": "risk"
       },
       {
         "symbol": "^NDX",
         "label": "Nasdaq 100",
-        "last": 25951.63,
-        "change_pct": -1.37,
-        "change_5d_pct": -1.9,
+        "last": 25728.48,
+        "change_pct": -0.86,
+        "change_5d_pct": -3.61,
         "kind": "risk"
       },
       {
         "symbol": "^DJI",
         "label": "Dow Jones",
-        "last": 48499.55,
-        "change_pct": -1.01,
-        "change_5d_pct": -3.81,
+        "last": 47713.51,
+        "change_pct": -1.62,
+        "change_5d_pct": -5.96,
         "kind": "risk"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "last": 2620.58,
-        "change_pct": -0.97,
-        "change_5d_pct": -3.84,
+        "last": 2585.55,
+        "change_pct": -1.34,
+        "change_5d_pct": -4.82,
         "kind": "risk"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "last": 24.61,
-        "change_pct": 5.85,
-        "change_5d_pct": 5.8,
+        "last": 25.4,
+        "change_pct": 3.21,
+        "change_5d_pct": 16.35,
         "kind": "fear"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "last": 10757.71,
+        "last": 10757.7,
         "change_pct": -0.31,
         "change_5d_pct": -2.0,
         "kind": "risk"
@@ -441,8 +768,8 @@
     "energy_avg": -0.86,
     "spread": -1.05,
     "appetite": "risk-off",
-    "appetite_note": "Defensives are outperforming cyclicals by 1.05pp with the VIX up 5.8%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.",
-    "miner_read": "Miners -4.04% against gold -1.53% - about 2.6x leverage, confirming the move. Miners generally amplify gold, so this is the normal relationship.",
+    "appetite_note": "Defensives are outperforming cyclicals by 1.05pp with the VIX up 3.2%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.",
+    "miner_read": "Miners -4.04% while gold went +0.69% - a divergence. Worth noting rather than acting on: equity factors move miners too, so this is not automatically a signal about gold.",
     "failed": []
   },
   "affairs": {
@@ -452,8 +779,8 @@
         "key": "middle_east",
         "title": "Wider Middle East",
         "easing": false,
-        "state": "escalating",
-        "detail": "Above its own baseline: 8 headlines against a normal of 8.9. That is a change, not just continuing coverage.",
+        "state": "flaring",
+        "detail": "Above its own baseline: 6 headlines against a normal of 8.8. That is a change, not just continuing coverage.",
         "chain": [
           "Escalation",
           "Haven demand",
@@ -474,9 +801,9 @@
             "name": "Gold",
             "expected": 0.7,
             "expected_dir": "up",
-            "observed": -1.95,
+            "observed": 0.03,
             "window": "overnight",
-            "verdict": "not following",
+            "verdict": "flat",
             "conflict": false
           },
           {
@@ -484,8 +811,8 @@
             "name": "VIX",
             "expected": 0.65,
             "expected_dir": "up",
-            "observed": 9.14,
-            "window": "overnight",
+            "observed": 3.21,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -494,7 +821,7 @@
             "name": "WTI crude",
             "expected": 0.6,
             "expected_dir": "up",
-            "observed": 0.0,
+            "observed": 0.07,
             "window": "overnight",
             "verdict": "flat",
             "conflict": false
@@ -504,7 +831,7 @@
             "name": "S&P 500",
             "expected": -0.4,
             "expected_dir": "down",
-            "observed": -0.21,
+            "observed": -0.15,
             "window": "overnight",
             "verdict": "consistent",
             "conflict": false
@@ -514,9 +841,9 @@
             "name": "Nasdaq 100",
             "expected": -0.4,
             "expected_dir": "down",
-            "observed": 0.08,
+            "observed": -0.16,
             "window": "overnight",
-            "verdict": "flat",
+            "verdict": "consistent",
             "conflict": false
           },
           {
@@ -524,14 +851,14 @@
             "name": "US 10-year yield",
             "expected": -0.4,
             "expected_dir": "down",
-            "observed": -0.45,
-            "window": "overnight",
+            "observed": -0.41,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           }
         ],
-        "read": "Broadly consistent, though Gold, Silver, USD/JPY and 1 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
-        "weight": 38
+        "read": "Prices are behaving as this story implies.",
+        "weight": 31
       },
       {
         "kind": "geopolitical",
@@ -539,7 +866,7 @@
         "title": "China / Taiwan",
         "easing": false,
         "state": "steady",
-        "detail": "6 headlines, which is about its normal of 13.2 after 29 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "detail": "13 headlines, which is about its normal of 13.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "chain": [
           "Blockade risk",
           "Supply chains",
@@ -562,7 +889,7 @@
             "name": "S&P 500",
             "expected": -1.2,
             "expected_dir": "down",
-            "observed": -0.21,
+            "observed": -0.15,
             "window": "overnight",
             "verdict": "consistent",
             "conflict": false
@@ -572,9 +899,9 @@
             "name": "Nasdaq 100",
             "expected": -1.1,
             "expected_dir": "down",
-            "observed": 0.08,
+            "observed": -0.16,
             "window": "overnight",
-            "verdict": "flat",
+            "verdict": "consistent",
             "conflict": false
           },
           {
@@ -582,8 +909,8 @@
             "name": "VIX",
             "expected": 1.1,
             "expected_dir": "up",
-            "observed": 9.14,
-            "window": "overnight",
+            "observed": 3.21,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -592,8 +919,8 @@
             "name": "US 10-year yield",
             "expected": -1.0,
             "expected_dir": "down",
-            "observed": -0.45,
-            "window": "overnight",
+            "observed": -0.41,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -602,9 +929,9 @@
             "name": "Gold",
             "expected": 0.8,
             "expected_dir": "up",
-            "observed": -1.95,
+            "observed": 0.03,
             "window": "overnight",
-            "verdict": "not following",
+            "verdict": "flat",
             "conflict": false
           },
           {
@@ -612,14 +939,14 @@
             "name": "Copper",
             "expected": -0.8,
             "expected_dir": "down",
-            "observed": -3.47,
+            "observed": -0.08,
             "window": "overnight",
-            "verdict": "consistent",
+            "verdict": "flat",
             "conflict": false
           }
         ],
-        "read": "Broadly consistent, though Gold, USD/JPY, Dollar index are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
-        "weight": 36
+        "read": "Broadly consistent, though Bitcoin is not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "weight": 24
       },
       {
         "kind": "geopolitical",
@@ -627,7 +954,7 @@
         "title": "US / Israel \u2013 Iran",
         "easing": false,
         "state": "steady",
-        "detail": "6 headlines, which is about its normal of 31.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "detail": "4 headlines, which is about its normal of 31.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "chain": [
           "Escalation",
           "Oil supply risk",
@@ -650,7 +977,7 @@
             "name": "WTI crude",
             "expected": 1.5,
             "expected_dir": "up",
-            "observed": 0.0,
+            "observed": 0.07,
             "window": "overnight",
             "verdict": "flat",
             "conflict": false
@@ -660,8 +987,8 @@
             "name": "VIX",
             "expected": 1.05,
             "expected_dir": "up",
-            "observed": 9.14,
-            "window": "overnight",
+            "observed": 3.21,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -670,9 +997,9 @@
             "name": "Gold",
             "expected": 0.9,
             "expected_dir": "up",
-            "observed": -1.95,
+            "observed": 0.03,
             "window": "overnight",
-            "verdict": "not following",
+            "verdict": "flat",
             "conflict": false
           },
           {
@@ -680,7 +1007,7 @@
             "name": "S&P 500",
             "expected": -0.75,
             "expected_dir": "down",
-            "observed": -0.21,
+            "observed": -0.15,
             "window": "overnight",
             "verdict": "consistent",
             "conflict": false
@@ -690,9 +1017,9 @@
             "name": "Nasdaq 100",
             "expected": -0.65,
             "expected_dir": "down",
-            "observed": 0.08,
+            "observed": -0.16,
             "window": "overnight",
-            "verdict": "flat",
+            "verdict": "consistent",
             "conflict": false
           },
           {
@@ -700,22 +1027,22 @@
             "name": "Silver",
             "expected": 0.65,
             "expected_dir": "up",
-            "observed": -4.59,
+            "observed": -0.06,
             "window": "overnight",
-            "verdict": "not following",
+            "verdict": "flat",
             "conflict": false
           }
         ],
-        "read": "Broadly consistent, though Gold, Silver, Copper and 1 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "read": "Prices are behaving as this story implies.",
         "weight": 18
       },
       {
         "kind": "geopolitical",
         "key": "russia_nato",
         "title": "Russia / Ukraine / NATO",
-        "easing": true,
-        "state": "de-escalating",
-        "detail": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
+        "easing": false,
+        "state": "simmering",
+        "detail": "9 headlines against a normal of 26.8. Nothing that stands out from its own background.",
         "chain": [
           "Sanctions",
           "Reserve diversification",
@@ -723,8 +1050,8 @@
           "Gold"
         ],
         "drivers": {
-          "geopolitics": -1,
-          "supply_shock": -1
+          "geopolitics": 1,
+          "supply_shock": 1
         },
         "why": "Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.",
         "counterweight": "Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day's price action.",
@@ -736,9 +1063,9 @@
           {
             "key": "oil",
             "name": "WTI crude",
-            "expected": -1.5,
-            "expected_dir": "down",
-            "observed": 0.0,
+            "expected": 1.5,
+            "expected_dir": "up",
+            "observed": 0.07,
             "window": "overnight",
             "verdict": "flat",
             "conflict": false
@@ -746,202 +1073,209 @@
           {
             "key": "vix",
             "name": "VIX",
-            "expected": -1.05,
-            "expected_dir": "down",
-            "observed": 9.14,
-            "window": "overnight",
-            "verdict": "not following",
+            "expected": 1.05,
+            "expected_dir": "up",
+            "observed": 3.21,
+            "window": "last close",
+            "verdict": "consistent",
             "conflict": false
           },
           {
             "key": "gold",
             "name": "Gold",
-            "expected": -0.9,
-            "expected_dir": "down",
-            "observed": -1.95,
-            "window": "overnight",
-            "verdict": "consistent",
-            "conflict": false
-          },
-          {
-            "key": "sp500",
-            "name": "S&P 500",
-            "expected": 0.75,
+            "expected": 0.9,
             "expected_dir": "up",
-            "observed": -0.21,
-            "window": "overnight",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "nasdaq",
-            "name": "Nasdaq 100",
-            "expected": 0.65,
-            "expected_dir": "up",
-            "observed": 0.08,
+            "observed": 0.03,
             "window": "overnight",
             "verdict": "flat",
             "conflict": false
           },
           {
-            "key": "silver",
-            "name": "Silver",
-            "expected": -0.65,
+            "key": "sp500",
+            "name": "S&P 500",
+            "expected": -0.75,
             "expected_dir": "down",
-            "observed": -4.59,
+            "observed": -0.15,
             "window": "overnight",
             "verdict": "consistent",
             "conflict": false
+          },
+          {
+            "key": "nasdaq",
+            "name": "Nasdaq 100",
+            "expected": -0.65,
+            "expected_dir": "down",
+            "observed": -0.16,
+            "window": "overnight",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "silver",
+            "name": "Silver",
+            "expected": 0.65,
+            "expected_dir": "up",
+            "observed": -0.06,
+            "window": "overnight",
+            "verdict": "flat",
+            "conflict": false
           }
         ],
-        "read": "Mostly not following - VIX, S&P 500, EUR/USD and 2 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.",
+        "read": "Prices are behaving as this story implies.",
         "weight": 18
       }
     ],
-    "pending": [],
+    "pending": [
+      {
+        "time": "13:30",
+        "title": "Core Retail Sales m/m",
+        "name": "Retail Sales",
+        "above": [
+          {
+            "name": "US 10-year yield",
+            "direction": "up",
+            "net": 1.5
+          },
+          {
+            "name": "Dollar index",
+            "direction": "up",
+            "net": 1.15
+          },
+          {
+            "name": "USD/JPY",
+            "direction": "up",
+            "net": 1.15
+          },
+          {
+            "name": "Gold",
+            "direction": "down",
+            "net": -0.95
+          },
+          {
+            "name": "Copper",
+            "direction": "up",
+            "net": 0.65
+          }
+        ],
+        "below": [
+          {
+            "name": "US 10-year yield",
+            "direction": "down",
+            "net": -1.5
+          },
+          {
+            "name": "Dollar index",
+            "direction": "down",
+            "net": -1.15
+          },
+          {
+            "name": "USD/JPY",
+            "direction": "down",
+            "net": -1.15
+          },
+          {
+            "name": "Gold",
+            "direction": "up",
+            "net": 0.95
+          },
+          {
+            "name": "Copper",
+            "direction": "down",
+            "net": -0.65
+          }
+        ]
+      },
+      {
+        "time": "13:30",
+        "title": "Retail Sales m/m",
+        "name": "Retail Sales",
+        "above": [
+          {
+            "name": "US 10-year yield",
+            "direction": "up",
+            "net": 1.5
+          },
+          {
+            "name": "Dollar index",
+            "direction": "up",
+            "net": 1.15
+          },
+          {
+            "name": "USD/JPY",
+            "direction": "up",
+            "net": 1.15
+          },
+          {
+            "name": "Gold",
+            "direction": "down",
+            "net": -0.95
+          },
+          {
+            "name": "Copper",
+            "direction": "up",
+            "net": 0.65
+          }
+        ],
+        "below": [
+          {
+            "name": "US 10-year yield",
+            "direction": "down",
+            "net": -1.5
+          },
+          {
+            "name": "Dollar index",
+            "direction": "down",
+            "net": -1.15
+          },
+          {
+            "name": "USD/JPY",
+            "direction": "down",
+            "net": -1.15
+          },
+          {
+            "name": "Gold",
+            "direction": "up",
+            "net": 0.95
+          },
+          {
+            "name": "Copper",
+            "direction": "down",
+            "net": -0.65
+          }
+        ]
+      }
+    ],
     "caveat": "Expected direction is derived from the driver model; observed is what prices have actually done. Many things move at once, so this is a consistency check rather than attribution."
   },
   "asia": {
-    "cutoff": "23:01",
+    "cutoff": "01:24",
     "moves": [
       {
         "key": "gold",
         "name": "Gold",
         "symbol": "GC=F",
         "decimals": 2,
-        "open": 3760.0,
-        "last": 3686.5,
-        "high": 3770.5,
-        "low": 3675.8,
-        "change_pct": -1.95,
-        "range_pct": 2.52,
-        "position": 11,
+        "open": 3716.2,
+        "last": 3717.5,
+        "high": 3725.7,
+        "low": 3707.4,
+        "change_pct": 0.03,
+        "range_pct": 0.49,
+        "position": 55,
         "primary": true
-      },
-      {
-        "key": "vix",
-        "name": "VIX",
-        "symbol": "^VIX",
-        "decimals": 2,
-        "open": 22.55,
-        "last": 24.61,
-        "high": 25.3,
-        "low": 21.97,
-        "change_pct": 9.14,
-        "range_pct": 14.77,
-        "position": 79,
-        "primary": false
       },
       {
         "key": "bitcoin",
         "name": "Bitcoin",
         "symbol": "BTC-USD",
         "decimals": 0,
-        "open": 47577.0,
-        "last": 45081.0,
-        "high": 47989.0,
-        "low": 45056.0,
-        "change_pct": -5.25,
-        "range_pct": 6.17,
-        "position": 1,
-        "primary": false
-      },
-      {
-        "key": "silver",
-        "name": "Silver",
-        "symbol": "SI=F",
-        "decimals": 3,
-        "open": 44.05,
-        "last": 42.03,
-        "high": 44.335,
-        "low": 41.805,
-        "change_pct": -4.59,
-        "range_pct": 5.74,
-        "position": 9,
-        "primary": false
-      },
-      {
-        "key": "copper",
-        "name": "Copper",
-        "symbol": "HG=F",
-        "decimals": 4,
-        "open": 5.49,
-        "last": 5.2995,
-        "high": 5.5165,
-        "low": 5.2935,
-        "change_pct": -3.47,
-        "range_pct": 4.06,
-        "position": 3,
-        "primary": false
-      },
-      {
-        "key": "us10y",
-        "name": "US 10-year yield",
-        "symbol": "^TNX",
-        "decimals": 3,
-        "open": 4.881,
-        "last": 4.859,
-        "high": 4.903,
-        "low": 4.843,
-        "change_pct": -0.45,
-        "range_pct": 1.23,
-        "position": 27,
-        "primary": false
-      },
-      {
-        "key": "dollar",
-        "name": "Dollar index",
-        "symbol": "DX-Y.NYB",
-        "decimals": 3,
-        "open": 105.491,
-        "last": 105.913,
-        "high": 105.963,
-        "low": 105.45,
-        "change_pct": 0.4,
-        "range_pct": 0.49,
-        "position": 90,
-        "primary": false
-      },
-      {
-        "key": "eurusd",
-        "name": "EUR/USD",
-        "symbol": "EURUSD=X",
-        "decimals": 4,
-        "open": 1.0787,
-        "last": 1.0745,
-        "high": 1.0793,
-        "low": 1.074,
-        "change_pct": -0.4,
-        "range_pct": 0.49,
-        "position": 9,
-        "primary": false
-      },
-      {
-        "key": "usdjpy",
-        "name": "USD/JPY",
-        "symbol": "USDJPY=X",
-        "decimals": 3,
-        "open": 161.404,
-        "last": 161.772,
-        "high": 161.985,
-        "low": 161.322,
-        "change_pct": 0.23,
-        "range_pct": 0.41,
-        "position": 68,
-        "primary": false
-      },
-      {
-        "key": "sp500",
-        "name": "S&P 500",
-        "symbol": "ES=F",
-        "decimals": 2,
-        "open": 7091.25,
-        "last": 7076.5,
-        "high": 7194.25,
-        "low": 7038.75,
-        "change_pct": -0.21,
-        "range_pct": 2.19,
-        "position": 24,
+        "open": 44220.0,
+        "last": 44492.0,
+        "high": 44707.0,
+        "low": 44078.0,
+        "change_pct": 0.62,
+        "range_pct": 1.42,
+        "position": 66,
         "primary": false
       },
       {
@@ -949,13 +1283,41 @@
         "name": "Nasdaq 100",
         "symbol": "NQ=F",
         "decimals": 2,
-        "open": 26345.5,
-        "last": 26367.25,
-        "high": 26770.5,
-        "low": 26179.25,
-        "change_pct": 0.08,
-        "range_pct": 2.24,
-        "position": 32,
+        "open": 25953.75,
+        "last": 25913.5,
+        "high": 25994.0,
+        "low": 25853.5,
+        "change_pct": -0.16,
+        "range_pct": 0.54,
+        "position": 43,
+        "primary": false
+      },
+      {
+        "key": "sp500",
+        "name": "S&P 500",
+        "symbol": "ES=F",
+        "decimals": 2,
+        "open": 6948.75,
+        "last": 6938.25,
+        "high": 6956.5,
+        "low": 6931.5,
+        "change_pct": -0.15,
+        "range_pct": 0.36,
+        "position": 27,
+        "primary": false
+      },
+      {
+        "key": "copper",
+        "name": "Copper",
+        "symbol": "HG=F",
+        "decimals": 4,
+        "open": 5.3015,
+        "last": 5.297,
+        "high": 5.317,
+        "low": 5.2825,
+        "change_pct": -0.08,
+        "range_pct": 0.65,
+        "position": 42,
         "primary": false
       },
       {
@@ -963,13 +1325,69 @@
         "name": "WTI crude",
         "symbol": "CL=F",
         "decimals": 2,
-        "open": 77.31,
-        "last": 77.31,
-        "high": 78.47,
-        "low": 77.27,
-        "change_pct": 0.0,
-        "range_pct": 1.55,
+        "open": 75.92,
+        "last": 75.97,
+        "high": 76.05,
+        "low": 75.81,
+        "change_pct": 0.07,
+        "range_pct": 0.32,
+        "position": 67,
+        "primary": false
+      },
+      {
+        "key": "silver",
+        "name": "Silver",
+        "symbol": "SI=F",
+        "decimals": 3,
+        "open": 42.675,
+        "last": 42.65,
+        "high": 43.02,
+        "low": 42.54,
+        "change_pct": -0.06,
+        "range_pct": 1.12,
+        "position": 23,
+        "primary": false
+      },
+      {
+        "key": "usdjpy",
+        "name": "USD/JPY",
+        "symbol": "USDJPY=X",
+        "decimals": 3,
+        "open": 161.798,
+        "last": 161.705,
+        "high": 161.854,
+        "low": 161.701,
+        "change_pct": -0.06,
+        "range_pct": 0.09,
         "position": 3,
+        "primary": false
+      },
+      {
+        "key": "eurusd",
+        "name": "EUR/USD",
+        "symbol": "EURUSD=X",
+        "decimals": 4,
+        "open": 1.0762,
+        "last": 1.0764,
+        "high": 1.0765,
+        "low": 1.0762,
+        "change_pct": 0.02,
+        "range_pct": 0.03,
+        "position": 67,
+        "primary": false
+      },
+      {
+        "key": "dollar",
+        "name": "Dollar index",
+        "symbol": "DX-Y.NYB",
+        "decimals": 3,
+        "open": 105.815,
+        "last": 105.809,
+        "high": 105.835,
+        "low": 105.797,
+        "change_pct": -0.01,
+        "range_pct": 0.04,
+        "position": 32,
         "primary": false
       }
     ],
@@ -978,107 +1396,128 @@
         "symbol": "^N225",
         "label": "Nikkei 225",
         "country": "Japan",
-        "last": 57564.61,
-        "change_pct": -3.76
+        "last": 57139.98,
+        "change_pct": -2.63
       },
       {
         "symbol": "^HSI",
         "label": "Hang Seng",
         "country": "Hong Kong",
-        "last": 22227.41,
-        "change_pct": -0.88
+        "last": 22332.37,
+        "change_pct": 0.47
       },
       {
         "symbol": "000001.SS",
         "label": "Shanghai Composite",
         "country": "China",
-        "last": 3629.1,
-        "change_pct": -0.65
+        "last": 3632.58,
+        "change_pct": 0.1
       },
       {
         "symbol": "^AXJO",
         "label": "ASX 200",
         "country": "Australia",
-        "last": 8874.8,
-        "change_pct": -2.44
+        "last": 8721.7,
+        "change_pct": -1.62
       },
       {
         "symbol": "^KS11",
         "label": "KOSPI",
         "country": "South Korea",
-        "last": 5064.32,
-        "change_pct": -5.36
+        "last": 4928.66,
+        "change_pct": -3.95
       }
     ],
     "events": [
       {
-        "title": "Revised Industrial Production m/m",
-        "currency": "JPY",
-        "local_time": "04:30",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "-1.6%",
-        "previous": "-1.6%"
-      },
-      {
-        "title": "M2 Money Supply y/y",
-        "currency": "CNY",
-        "local_time": "09:02",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "7.1%",
-        "previous": "7.1%"
-      },
-      {
-        "title": "New Loans",
-        "currency": "CNY",
-        "local_time": "09:02",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "220B",
-        "previous": "-100B"
-      },
-      {
-        "title": "BusinessNZ Services Index",
-        "currency": "NZD",
-        "local_time": "21:30",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "",
-        "previous": "51.7"
-      },
-      {
-        "title": "RBA Assist Gov Kent Speaks",
+        "title": "MI Leading Index m/m",
         "currency": "AUD",
-        "local_time": "22:30",
+        "local_time": "00:02",
         "impact": "Low",
         "folder": "YELLOW",
         "forecast": "",
-        "previous": ""
+        "previous": "0.0%"
       },
       {
-        "title": "Tankan Manufacturing Index",
+        "title": "Flash Manufacturing PMI",
+        "currency": "JPY",
+        "local_time": "00:30",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "53.5",
+        "previous": "53.7"
+      },
+      {
+        "title": "GDT Price Index",
+        "currency": "NZD",
+        "local_time": "14:13",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "",
+        "previous": "-3.6%"
+      },
+      {
+        "title": "Westpac Consumer Sentiment",
+        "currency": "NZD",
+        "local_time": "20:00",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "",
+        "previous": "89.5"
+      },
+      {
+        "title": "Current Account",
+        "currency": "NZD",
+        "local_time": "21:45",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "-9.14B",
+        "previous": "-1.67B"
+      },
+      {
+        "title": "Flash Manufacturing PMI",
+        "currency": "AUD",
+        "local_time": "22:00",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "",
+        "previous": "48.7"
+      },
+      {
+        "title": "Flash Services PMI",
+        "currency": "AUD",
+        "local_time": "22:00",
+        "impact": "Low",
+        "folder": "YELLOW",
+        "forecast": "",
+        "previous": "46.2"
+      },
+      {
+        "title": "Core Machinery Orders m/m",
         "currency": "JPY",
         "local_time": "23:50",
         "impact": "Low",
         "folder": "YELLOW",
-        "forecast": "26",
-        "previous": "24"
+        "forecast": "1.6%",
+        "previous": "-0.3%"
       },
       {
-        "title": "Tankan Non-Manufacturing Index",
+        "title": "Trade Balance",
         "currency": "JPY",
         "local_time": "23:50",
         "impact": "Low",
         "folder": "YELLOW",
-        "forecast": "35",
-        "previous": "35"
+        "forecast": "-0.78T",
+        "previous": "-0.77T"
       }
     ],
-    "skipped": [],
+    "skipped": [
+      "us10y",
+      "vix"
+    ],
     "failed": [],
-    "read": "Asian equities are broadly lower, averaging -2.62%. Risk came off overnight, which normally gives gold a small bid into London. Gold moved -1.95% overnight in a 2.52% range, and comes into London near the bottom of it. Sitting on the lows into the open leaves it vulnerable to a flush if London sells it. 7 minor Asian releases overnight, none of them the kind that reaches gold.",
-    "caveat": "Measured from 00:00 UK to 23:01. Tokyo closes around 07:00 UK and Hong Kong around 09:00, so this is a session finishing rather than one that has finished."
+    "read": "Asian equities are broadly lower, averaging -1.53%. Risk came off overnight, which normally gives gold a small bid into London. Gold moved +0.03% overnight in a 0.49% range, and comes into London near the middle of it. Mid-range is the least informative place it can be. 9 minor Asian releases overnight, none of them the kind that reaches gold.",
+    "caveat": "Measured from 00:00 UK to 01:24. Tokyo closes around 07:00 UK and Hong Kong around 09:00, so this is a session finishing rather than one that has finished."
   },
   "board": [
     {
@@ -1087,10 +1526,10 @@
       "symbol": "GC=F",
       "unit": "usd",
       "decimals": 2,
-      "last": 3686.5,
-      "change_pct": -1.53,
-      "change_5d_pct": -2.6,
-      "change_20d_pct": -5.14,
+      "last": 3717.5,
+      "change_pct": 0.76,
+      "change_5d_pct": -2.1,
+      "change_20d_pct": -3.52,
       "primary": true
     },
     {
@@ -1099,10 +1538,10 @@
       "symbol": "^GSPC",
       "unit": "index",
       "decimals": 2,
-      "last": 6984.58,
-      "change_pct": -1.15,
-      "change_5d_pct": -3.29,
-      "change_20d_pct": -7.63,
+      "last": 6893.46,
+      "change_pct": -1.3,
+      "change_5d_pct": -5.01,
+      "change_20d_pct": -7.05,
       "primary": false
     },
     {
@@ -1111,10 +1550,10 @@
       "symbol": "^NDX",
       "unit": "index",
       "decimals": 2,
-      "last": 25951.63,
-      "change_pct": -1.37,
-      "change_5d_pct": -1.9,
-      "change_20d_pct": -7.13,
+      "last": 25728.48,
+      "change_pct": -0.86,
+      "change_5d_pct": -3.61,
+      "change_20d_pct": -5.4,
       "primary": false
     },
     {
@@ -1123,10 +1562,10 @@
       "symbol": "CL=F",
       "unit": "usd",
       "decimals": 2,
-      "last": 77.31,
-      "change_pct": 0.14,
-      "change_5d_pct": -5.25,
-      "change_20d_pct": -12.7,
+      "last": 75.98,
+      "change_pct": -1.99,
+      "change_5d_pct": -7.67,
+      "change_20d_pct": -11.36,
       "primary": false
     },
     {
@@ -1135,10 +1574,10 @@
       "symbol": "DX-Y.NYB",
       "unit": "index",
       "decimals": 3,
-      "last": 105.913,
-      "change_pct": 0.38,
-      "change_5d_pct": 1.22,
-      "change_20d_pct": 2.42,
+      "last": 105.808,
+      "change_pct": -0.11,
+      "change_5d_pct": 1.02,
+      "change_20d_pct": 2.18,
       "primary": false
     },
     {
@@ -1147,10 +1586,10 @@
       "symbol": "^TNX",
       "unit": "pct",
       "decimals": 3,
-      "last": 4.859,
-      "change_pct": -0.49,
-      "change_5d_pct": -2.9,
-      "change_20d_pct": -5.72,
+      "last": 4.839,
+      "change_pct": -0.41,
+      "change_5d_pct": -3.3,
+      "change_20d_pct": -5.51,
       "primary": false
     },
     {
@@ -1159,10 +1598,10 @@
       "symbol": "SI=F",
       "unit": "usd",
       "decimals": 3,
-      "last": 42.03,
-      "change_pct": -2.92,
-      "change_5d_pct": -5.83,
-      "change_20d_pct": -14.28,
+      "last": 42.65,
+      "change_pct": 2.2,
+      "change_5d_pct": -5.06,
+      "change_20d_pct": -8.84,
       "primary": false
     },
     {
@@ -1171,10 +1610,10 @@
       "symbol": "HG=F",
       "unit": "usd",
       "decimals": 4,
-      "last": 5.2995,
-      "change_pct": -1.66,
-      "change_5d_pct": -3.1,
-      "change_20d_pct": -12.83,
+      "last": 5.297,
+      "change_pct": 1.18,
+      "change_5d_pct": -3.73,
+      "change_20d_pct": -11.68,
       "primary": false
     },
     {
@@ -1183,10 +1622,10 @@
       "symbol": "BTC-USD",
       "unit": "usd",
       "decimals": 0,
-      "last": 45107.0,
-      "change_pct": -5.21,
-      "change_5d_pct": -10.54,
-      "change_20d_pct": -24.5,
+      "last": 44502.0,
+      "change_pct": -2.61,
+      "change_5d_pct": -5.07,
+      "change_20d_pct": -26.29,
       "primary": false
     },
     {
@@ -1195,10 +1634,10 @@
       "symbol": "EURUSD=X",
       "unit": "fx",
       "decimals": 4,
-      "last": 1.0745,
-      "change_pct": -0.16,
-      "change_5d_pct": -0.71,
-      "change_20d_pct": -2.54,
+      "last": 1.0764,
+      "change_pct": 0.2,
+      "change_5d_pct": -0.94,
+      "change_20d_pct": -2.08,
       "primary": false
     },
     {
@@ -1207,10 +1646,10 @@
       "symbol": "USDJPY=X",
       "unit": "fx",
       "decimals": 3,
-      "last": 161.787,
-      "change_pct": 0.14,
-      "change_5d_pct": 0.65,
-      "change_20d_pct": 1.26,
+      "last": 161.699,
+      "change_pct": -0.04,
+      "change_5d_pct": 0.6,
+      "change_20d_pct": 1.38,
       "primary": false
     },
     {
@@ -1219,10 +1658,10 @@
       "symbol": "^VIX",
       "unit": "index",
       "decimals": 2,
-      "last": 24.61,
-      "change_pct": 5.85,
-      "change_5d_pct": 5.8,
-      "change_20d_pct": 7.42,
+      "last": 25.4,
+      "change_pct": 3.21,
+      "change_5d_pct": 16.35,
+      "change_20d_pct": -0.24,
       "primary": false
     }
   ],
@@ -1245,155 +1684,155 @@
     "matrix": {
       "gold": {
         "gold": 1.0,
-        "sp500": 0.53,
-        "nasdaq": 0.49,
-        "oil": -0.36,
+        "sp500": 0.55,
+        "nasdaq": 0.51,
+        "oil": -0.39,
         "dollar": -0.14,
-        "us10y": 0.02,
+        "us10y": 0.01,
         "silver": 0.9,
-        "copper": 0.62,
-        "bitcoin": 0.15,
-        "eurusd": 0.03,
-        "usdjpy": 0.06,
+        "copper": 0.64,
+        "bitcoin": 0.14,
+        "eurusd": 0.02,
+        "usdjpy": 0.07,
         "vix": -0.34
       },
       "sp500": {
-        "gold": 0.53,
+        "gold": 0.55,
         "sp500": 1.0,
         "nasdaq": 0.96,
-        "oil": -0.34,
-        "dollar": -0.0,
-        "us10y": 0.3,
-        "silver": 0.6,
+        "oil": -0.32,
+        "dollar": -0.01,
+        "us10y": 0.32,
+        "silver": 0.61,
         "copper": 0.57,
         "bitcoin": 0.45,
         "eurusd": -0.14,
-        "usdjpy": 0.09,
+        "usdjpy": 0.08,
         "vix": -0.9
       },
       "nasdaq": {
-        "gold": 0.49,
+        "gold": 0.51,
         "sp500": 0.96,
         "nasdaq": 1.0,
-        "oil": -0.35,
-        "dollar": 0.15,
-        "us10y": 0.38,
-        "silver": 0.58,
-        "copper": 0.59,
+        "oil": -0.32,
+        "dollar": 0.14,
+        "us10y": 0.4,
+        "silver": 0.59,
+        "copper": 0.58,
         "bitcoin": 0.44,
-        "eurusd": -0.19,
-        "usdjpy": 0.12,
+        "eurusd": -0.2,
+        "usdjpy": 0.11,
         "vix": -0.88
       },
       "oil": {
-        "gold": -0.36,
-        "sp500": -0.34,
-        "nasdaq": -0.35,
+        "gold": -0.39,
+        "sp500": -0.32,
+        "nasdaq": -0.32,
         "oil": 1.0,
-        "dollar": 0.07,
-        "us10y": 0.04,
-        "silver": -0.3,
+        "dollar": 0.09,
+        "us10y": 0.03,
+        "silver": -0.32,
         "copper": -0.16,
         "bitcoin": -0.11,
-        "eurusd": 0.12,
-        "usdjpy": -0.01,
+        "eurusd": 0.11,
+        "usdjpy": -0.0,
         "vix": 0.32
       },
       "dollar": {
         "gold": -0.14,
-        "sp500": -0.0,
-        "nasdaq": 0.15,
-        "oil": 0.07,
+        "sp500": -0.01,
+        "nasdaq": 0.14,
+        "oil": 0.09,
         "dollar": 1.0,
-        "us10y": 0.4,
-        "silver": -0.05,
-        "copper": 0.07,
-        "bitcoin": -0.18,
-        "eurusd": -0.09,
-        "usdjpy": -0.0,
+        "us10y": 0.41,
+        "silver": -0.06,
+        "copper": 0.04,
+        "bitcoin": -0.17,
+        "eurusd": -0.08,
+        "usdjpy": -0.02,
         "vix": 0.03
       },
       "us10y": {
-        "gold": 0.02,
-        "sp500": 0.3,
-        "nasdaq": 0.38,
-        "oil": 0.04,
-        "dollar": 0.4,
+        "gold": 0.01,
+        "sp500": 0.32,
+        "nasdaq": 0.4,
+        "oil": 0.03,
+        "dollar": 0.41,
         "us10y": 1.0,
         "silver": 0.15,
-        "copper": 0.28,
+        "copper": 0.29,
         "bitcoin": 0.13,
-        "eurusd": -0.15,
-        "usdjpy": 0.31,
+        "eurusd": -0.16,
+        "usdjpy": 0.32,
         "vix": -0.29
       },
       "silver": {
         "gold": 0.9,
-        "sp500": 0.6,
-        "nasdaq": 0.58,
-        "oil": -0.3,
-        "dollar": -0.05,
+        "sp500": 0.61,
+        "nasdaq": 0.59,
+        "oil": -0.32,
+        "dollar": -0.06,
         "us10y": 0.15,
         "silver": 1.0,
-        "copper": 0.74,
-        "bitcoin": 0.21,
+        "copper": 0.75,
+        "bitcoin": 0.2,
         "eurusd": -0.01,
-        "usdjpy": 0.14,
+        "usdjpy": 0.15,
         "vix": -0.42
       },
       "copper": {
-        "gold": 0.62,
+        "gold": 0.64,
         "sp500": 0.57,
-        "nasdaq": 0.59,
+        "nasdaq": 0.58,
         "oil": -0.16,
-        "dollar": 0.07,
-        "us10y": 0.28,
-        "silver": 0.74,
+        "dollar": 0.04,
+        "us10y": 0.29,
+        "silver": 0.75,
         "copper": 1.0,
-        "bitcoin": 0.31,
+        "bitcoin": 0.3,
         "eurusd": -0.07,
         "usdjpy": 0.19,
         "vix": -0.43
       },
       "bitcoin": {
-        "gold": 0.15,
+        "gold": 0.14,
         "sp500": 0.45,
         "nasdaq": 0.44,
         "oil": -0.11,
-        "dollar": -0.18,
+        "dollar": -0.17,
         "us10y": 0.13,
-        "silver": 0.21,
-        "copper": 0.31,
+        "silver": 0.2,
+        "copper": 0.3,
         "bitcoin": 1.0,
-        "eurusd": 0.04,
-        "usdjpy": 0.06,
-        "vix": -0.48
+        "eurusd": 0.01,
+        "usdjpy": 0.07,
+        "vix": -0.5
       },
       "eurusd": {
-        "gold": 0.03,
+        "gold": 0.02,
         "sp500": -0.14,
-        "nasdaq": -0.19,
-        "oil": 0.12,
-        "dollar": -0.09,
-        "us10y": -0.15,
+        "nasdaq": -0.2,
+        "oil": 0.11,
+        "dollar": -0.08,
+        "us10y": -0.16,
         "silver": -0.01,
         "copper": -0.07,
-        "bitcoin": 0.04,
+        "bitcoin": 0.01,
         "eurusd": 1.0,
-        "usdjpy": -0.37,
+        "usdjpy": -0.38,
         "vix": 0.19
       },
       "usdjpy": {
-        "gold": 0.06,
-        "sp500": 0.09,
-        "nasdaq": 0.12,
-        "oil": -0.01,
-        "dollar": -0.0,
-        "us10y": 0.31,
-        "silver": 0.14,
+        "gold": 0.07,
+        "sp500": 0.08,
+        "nasdaq": 0.11,
+        "oil": -0.0,
+        "dollar": -0.02,
+        "us10y": 0.32,
+        "silver": 0.15,
         "copper": 0.19,
-        "bitcoin": 0.06,
-        "eurusd": -0.37,
+        "bitcoin": 0.07,
+        "eurusd": -0.38,
         "usdjpy": 1.0,
         "vix": -0.13
       },
@@ -1406,7 +1845,7 @@
         "us10y": -0.29,
         "silver": -0.42,
         "copper": -0.43,
-        "bitcoin": -0.48,
+        "bitcoin": -0.5,
         "eurusd": 0.19,
         "usdjpy": -0.13,
         "vix": 1.0
@@ -1421,34 +1860,34 @@
       {
         "asset": "copper",
         "name": "Copper",
-        "corr": 0.62
+        "corr": 0.64
       },
       {
         "asset": "sp500",
         "name": "S&P 500",
-        "corr": 0.53
+        "corr": 0.55
       },
       {
         "asset": "nasdaq",
         "name": "Nasdaq 100",
-        "corr": 0.49
+        "corr": 0.51
       },
       {
         "asset": "oil",
         "name": "WTI crude",
-        "corr": -0.36
+        "corr": -0.39
       }
     ],
-    "regime": "Gold and the dollar are running at -0.14. The usual inverse link has weakened, which normally means something other than the currency is setting gold - haven flow or official buying. Against the S&P it is +0.53. Gold is trading WITH risk assets rather than against them, so it is behaving as a liquidity asset right now, not a hedge - do not rely on it to offset an equity drawdown while that holds."
+    "regime": "Gold and the dollar are running at -0.14. The usual inverse link has weakened, which normally means something other than the currency is setting gold - haven flow or official buying. Against the S&P it is +0.55. Gold is trading WITH risk assets rather than against them, so it is behaving as a liquidity asset right now, not a hedge - do not rely on it to offset an equity drawdown while that holds."
   },
   "coverage": {
-    "rows": 249,
+    "rows": 269,
     "events": 20,
     "assets": 12,
-    "days": 10
+    "days": 11
   },
   "geo": {
-    "points": 47,
+    "points": 37,
     "band": "ELEVATED",
     "note": "Something has genuinely changed rather than simply continued. Expect headline-driven moves.",
     "flashpoints": [
@@ -1456,28 +1895,29 @@
         "key": "middle_east",
         "name": "Wider Middle East",
         "weight": 7,
-        "state": "escalating",
-        "headlines": 8,
-        "events": 8,
+        "state": "flaring",
+        "headlines": 6,
+        "events": 6,
         "severe": 2,
         "elevated": 0,
         "calming": 0,
-        "raw": 20.3,
-        "baseline": 8.93,
+        "raw": 18.2,
+        "baseline": 8.75,
         "mad": 4.93,
         "baseline_days": 30,
         "baseline_ready": true,
-        "days_active": 17,
-        "sigma": 2.31,
-        "sigma_volume": 2.31,
+        "days_active": 18,
+        "sigma": 1.92,
+        "sigma_volume": 1.92,
         "novel_markers": [],
         "markers": [
-          "attack"
+          "attack",
+          "killed"
         ],
         "burst": false,
-        "points": 38,
-        "escalation": 37.7,
-        "backdrop": 13.8,
+        "points": 31,
+        "escalation": 31.3,
+        "backdrop": 13.5,
         "chain": [
           "Escalation",
           "Haven demand",
@@ -1489,10 +1929,6 @@
         "spoken": "the wider Middle East",
         "spoken_why": "It moves gold on haven demand, but the effect fades fast because these headlines rarely touch US interest rates.",
         "history": [
-          {
-            "date": "2026-10-30",
-            "score": 23.8
-          },
           {
             "date": "2026-11-02",
             "score": 5.25
@@ -1611,14 +2047,18 @@
           },
           {
             "date": "2026-12-14",
-            "score": 20.3
+            "score": 4.2
+          },
+          {
+            "date": "2026-12-16",
+            "score": 18.2
           }
         ],
         "why_gold": "Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region's conflicts rarely touch US rate expectations directly.",
         "counterweight": "Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.",
         "typical_duration": "Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.",
         "escalation_markers": "Direct Iranian involvement, Red Sea shipping disruption, or US forces taking casualties.",
-        "summary": "Above its own baseline: 8 headlines against a normal of 8.9. That is a change, not just continuing coverage.",
+        "summary": "Above its own baseline: 6 headlines against a normal of 8.8. That is a change, not just continuing coverage.",
         "top": [
           {
             "flashpoint": "middle_east",
@@ -1626,16 +2066,17 @@
             "tier": "severe",
             "score": 7.0,
             "matched": [
-              "israel"
+              "israel",
+              "west bank"
             ],
             "esc_matched": [
-              "attack"
+              "killed"
             ],
-            "source": "BBC World",
-            "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-            "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T16:03:02+00:00",
-            "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+            "source": "Al Jazeera",
+            "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+            "published": "2026-12-15T19:33:46+00:00",
+            "summary": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus."
           },
           {
             "flashpoint": "middle_east",
@@ -1643,93 +2084,16 @@
             "tier": "severe",
             "score": 7.0,
             "matched": [
-              "israel"
+              "syria"
             ],
             "esc_matched": [
               "attack"
             ],
-            "source": "Al Jazeera",
-            "title": "Israel\u2019s new prime minister announces October 7 investigation",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-            "published": "2026-12-14T16:02:31+00:00",
-            "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-            "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T22:17:46+00:00",
-            "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Trump to host new Israeli PM in Florida next week",
-            "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T05:17:58+00:00",
-            "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
-          }
-        ],
-        "all_headlines": [
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-            "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T22:17:46+00:00",
-            "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "What are the powers of Israel\u2019s new October 7 commission?",
-            "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
-            "published": "2026-12-14T22:16:24+00:00",
-            "summary": "The inquiry announced by Prime Minister Gadi Eisenkot&#039;s government is due to have a broad scope and consequences."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "lebanon"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-            "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-            "published": "2026-12-14T21:30:34+00:00",
-            "summary": "Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast."
+            "source": "UN News",
+            "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as \u201csuccessful multilateralism in action\u201d."
           },
           {
             "flashpoint": "middle_east",
@@ -1742,11 +2106,11 @@
               "west bank"
             ],
             "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "EU\u2019s Kallas headed to Israel for talks with new gov\u2019t on potential reset",
-            "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
-            "published": "2026-12-14T21:27:46+00:00",
-            "summary": "EU&#039;s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank &#039;positive&#039;."
+            "source": "BBC World",
+            "title": "Israel and EU's top diplomats promise to repair strained relations",
+            "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T14:46:47+00:00",
+            "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
           },
           {
             "flashpoint": "middle_east",
@@ -1758,10 +2122,43 @@
             ],
             "esc_matched": [],
             "source": "Al Jazeera",
-            "title": "Will the West\u2019s \u2018reset\u2019 with Israel mean any change?",
-            "link": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
-            "published": "2026-12-14T19:14:43+00:00",
-            "summary": "Western powers have welcomed Israel\u2019s new government as a chance to realign relations."
+            "title": "Protesters target British company with links to Israeli arms firm",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+            "published": "2026-12-15T23:38:09+00:00",
+            "summary": "Activists smashed windows and sprayed paint on TT Electronics\u2019 office protesting the company\u2019s links with Elbit Systems."
+          }
+        ],
+        "all_headlines": [
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "background",
+            "score": 1.05,
+            "matched": [
+              "israel"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Protesters target British company with links to Israeli arms firm",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+            "published": "2026-12-15T23:38:09+00:00",
+            "summary": "Activists smashed windows and sprayed paint on TT Electronics\u2019 office protesting the company\u2019s links with Elbit Systems."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "background",
+            "score": 1.05,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+            "published": "2026-12-15T23:22:31+00:00",
+            "summary": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence."
           },
           {
             "flashpoint": "middle_east",
@@ -1769,33 +2166,17 @@
             "tier": "severe",
             "score": 7.0,
             "matched": [
-              "israel"
+              "israel",
+              "west bank"
             ],
             "esc_matched": [
-              "attack"
-            ],
-            "source": "BBC World",
-            "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-            "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T16:03:02+00:00",
-            "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "severe",
-            "score": 7.0,
-            "matched": [
-              "israel"
-            ],
-            "esc_matched": [
-              "attack"
+              "killed"
             ],
             "source": "Al Jazeera",
-            "title": "Israel\u2019s new prime minister announces October 7 investigation",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-            "published": "2026-12-14T16:02:31+00:00",
-            "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack."
+            "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+            "published": "2026-12-15T19:33:46+00:00",
+            "summary": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus."
           },
           {
             "flashpoint": "middle_east",
@@ -1806,11 +2187,45 @@
               "israel"
             ],
             "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "published": "2026-12-15T18:51:59+00:00",
+            "summary": "US President Donald Trump has confirmed he\u2019ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week"
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "background",
+            "score": 1.05,
+            "matched": [
+              "israel",
+              "gaza",
+              "west bank"
+            ],
+            "esc_matched": [],
             "source": "BBC World",
-            "title": "Trump to host new Israeli PM in Florida next week",
-            "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T05:17:58+00:00",
-            "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
+            "title": "Israel and EU's top diplomats promise to repair strained relations",
+            "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T14:46:47+00:00",
+            "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "syria"
+            ],
+            "esc_matched": [
+              "attack"
+            ],
+            "source": "UN News",
+            "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as \u201csuccessful multilateralism in action\u201d."
           }
         ]
       },
@@ -1819,31 +2234,30 @@
         "name": "China / Taiwan",
         "weight": 8,
         "state": "steady",
-        "headlines": 6,
-        "events": 6,
-        "severe": 2,
-        "elevated": 1,
+        "headlines": 13,
+        "events": 13,
+        "severe": 0,
+        "elevated": 2,
         "calming": 0,
-        "raw": 23.6,
+        "raw": 21.2,
         "baseline": 13.2,
         "mad": 9.19,
         "baseline_days": 30,
         "baseline_ready": true,
-        "days_active": 30,
-        "sigma": 1.93,
-        "sigma_volume": 1.13,
+        "days_active": 31,
+        "sigma": 1.27,
+        "sigma_volume": 0.87,
         "novel_markers": [
-          "deploy",
-          "explosion"
+          "escalat"
         ],
         "markers": [
-          "deploy",
-          "explosion",
-          "warns"
+          "escalat",
+          "threat",
+          "threaten"
         ],
         "burst": false,
-        "points": 36,
-        "escalation": 36.1,
+        "points": 24,
+        "escalation": 23.7,
         "backdrop": 18,
         "chain": [
           "Blockade risk",
@@ -1858,10 +2272,6 @@
         "spoken": "China and Taiwan",
         "spoken_why": "Routine drills mean nothing, but a genuine blockade would be the largest single risk in this market.",
         "history": [
-          {
-            "date": "2026-11-02",
-            "score": -2.0
-          },
           {
             "date": "2026-11-03",
             "score": 10.0
@@ -1980,48 +2390,35 @@
           },
           {
             "date": "2026-12-14",
-            "score": 23.6
+            "score": 19.6
+          },
+          {
+            "date": "2026-12-16",
+            "score": 21.2
           }
         ],
         "why_gold": "Low frequency, very high severity. A genuine blockade or invasion scenario is the largest single tail risk in the gold market, because it would be a global supply-chain and reserve-currency event simultaneously.",
         "counterweight": "Routine incursions and drills are so frequent they carry almost no information. Gold ignores them, correctly.",
         "typical_duration": "Drills: nothing. A real blockade: a regime change in gold pricing, not a spike.",
         "escalation_markers": "Quarantine or blockade language, live-fire exercises encircling the island, US carrier movements, or semiconductor export emergencies.",
-        "summary": "6 headlines, which is about its normal of 13.2 after 29 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "summary": "13 headlines, which is about its normal of 13.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "top": [
           {
             "flashpoint": "china_taiwan",
             "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
+            "tier": "elevated",
+            "score": 4.0,
             "matched": [
               "pla"
             ],
             "esc_matched": [
-              "explosion"
+              "escalat"
             ],
-            "source": "BBC World",
-            "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-13T20:59:41+00:00",
-            "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [
-              "explosion"
-            ],
-            "source": "BBC World",
-            "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-            "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-13T00:02:27+00:00",
-            "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+            "source": "UN News",
+            "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Insecurity in Sudan\u2019s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children\u2019s Fund, UNICEF, said on Monday in an update."
           },
           {
             "flashpoint": "china_taiwan",
@@ -2032,14 +2429,14 @@
               "pla"
             ],
             "esc_matched": [
-              "warns",
-              "deploy"
+              "threaten",
+              "threat"
             ],
-            "source": "BBC World",
-            "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:37:42+00:00",
-            "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+            "source": "UN News",
+            "title": "El Ni\u00f1o threatens more than 2 million children in Burundi",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "In Burundi, more than two million children face growing threats from El Ni\u00f1o-driven flooding, displacement and disease."
           },
           {
             "flashpoint": "china_taiwan",
@@ -2051,30 +2448,42 @@
             ],
             "esc_matched": [],
             "source": "BBC World",
-            "title": "Thousands dress up as Santa for annual Mexico City race",
-            "link": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:31:20+00:00",
-            "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday."
+            "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+            "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T17:02:38+00:00",
+            "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "BBC World",
+            "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+            "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T16:49:01+00:00",
+            "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
           }
         ],
         "all_headlines": [
           {
             "flashpoint": "china_taiwan",
             "flashpoint_name": "China / Taiwan",
-            "tier": "elevated",
-            "score": 4.0,
+            "tier": "background",
+            "score": 1.2,
             "matched": [
               "pla"
             ],
-            "esc_matched": [
-              "warns",
-              "deploy"
-            ],
-            "source": "BBC World",
-            "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:37:42+00:00",
-            "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "Oracle pops 10% as analysts applaud earnings momentum",
+            "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+            "published": "2026-12-15T21:01:02+00:00",
+            "summary": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\""
           },
           {
             "flashpoint": "china_taiwan",
@@ -2085,11 +2494,26 @@
               "pla"
             ],
             "esc_matched": [],
-            "source": "BBC World",
-            "title": "Thousands dress up as Santa for annual Mexico City race",
-            "link": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:31:20+00:00",
-            "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday."
+            "source": "CNBC World",
+            "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+            "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+            "published": "2026-12-15T20:25:57+00:00",
+            "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+            "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+            "published": "2026-12-15T20:10:10+00:00",
+            "summary": "Julia Spina compares Apple\u2019s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor."
           },
           {
             "flashpoint": "china_taiwan",
@@ -2101,27 +2525,10 @@
             ],
             "esc_matched": [],
             "source": "Al Jazeera",
-            "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-            "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-            "published": "2026-12-14T19:00:56+00:00",
-            "summary": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [
-              "explosion"
-            ],
-            "source": "BBC World",
-            "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-13T20:59:41+00:00",
-            "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
+            "title": "US House Democrats lay out plan to renew Epstein investigation next year",
+            "link": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+            "published": "2026-12-15T19:47:40+00:00",
+            "summary": "The &#039;roadmap&#039; outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files."
           },
           {
             "flashpoint": "china_taiwan",
@@ -2133,27 +2540,135 @@
             ],
             "esc_matched": [],
             "source": "BBC World",
-            "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-            "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-13T00:27:57+00:00",
-            "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?"
+            "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+            "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T17:02:38+00:00",
+            "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
           },
           {
             "flashpoint": "china_taiwan",
             "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "BBC World",
+            "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+            "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T16:49:01+00:00",
+            "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+            "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+            "published": "2026-12-15T16:13:49+00:00",
+            "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+            "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+            "published": "2026-12-15T12:58:42+00:00",
+            "summary": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "BBC World",
+            "title": "Three people injured after planes clip tails at JFK airport in New York",
+            "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T12:51:18+00:00",
+            "summary": "Authorities say three people received minor injuries and that the airport is running as normal."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "UN News",
+            "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+            "published": "2026-12-15T12:00:00+00:00",
+            "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection \u2013 an"
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "BBC World",
+            "title": "Diplomacy and Trump branding collide at G20 summit",
+            "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-14T21:38:18+00:00",
+            "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "elevated",
+            "score": 4.0,
             "matched": [
               "pla"
             ],
             "esc_matched": [
-              "explosion"
+              "escalat"
             ],
-            "source": "BBC World",
-            "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-            "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-13T00:02:27+00:00",
-            "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+            "source": "UN News",
+            "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Insecurity in Sudan\u2019s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children\u2019s Fund, UNICEF, said on Monday in an update."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "elevated",
+            "score": 4.0,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [
+              "threaten",
+              "threat"
+            ],
+            "source": "UN News",
+            "title": "El Ni\u00f1o threatens more than 2 million children in Burundi",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "In Burundi, more than two million children face growing threats from El Ni\u00f1o-driven flooding, displacement and disease."
           }
         ]
       },
@@ -2162,26 +2677,27 @@
         "name": "US / Israel \u2013 Iran",
         "weight": 10,
         "state": "steady",
-        "headlines": 6,
-        "events": 6,
-        "severe": 3,
+        "headlines": 4,
+        "events": 4,
+        "severe": 2,
         "elevated": 0,
         "calming": 0,
-        "raw": 34.5,
+        "raw": 23.0,
         "baseline": 31.25,
         "mad": 15.94,
         "baseline_days": 30,
         "baseline_ready": true,
         "days_active": 31,
-        "sigma": 0.2,
-        "sigma_volume": 0.2,
+        "sigma": -0.52,
+        "sigma_volume": -0.52,
         "novel_markers": [],
         "markers": [
-          "attack"
+          "attack",
+          "blockade"
         ],
         "burst": false,
         "points": 18,
-        "escalation": 4.8,
+        "escalation": 0.0,
         "backdrop": 18,
         "chain": [
           "Escalation",
@@ -2196,10 +2712,6 @@
         "spoken": "Iran, and the US and Israel",
         "spoken_why": "It reaches gold through three channels at once: the haven bid, lower real yields, and the risk to oil coming through the Strait of Hormuz.",
         "history": [
-          {
-            "date": "2026-11-02",
-            "score": 36.5
-          },
           {
             "date": "2026-11-03",
             "score": 66.0
@@ -2318,14 +2830,18 @@
           },
           {
             "date": "2026-12-14",
-            "score": 34.5
+            "score": 39.5
+          },
+          {
+            "date": "2026-12-16",
+            "score": 23.0
           }
         ],
         "why_gold": "The one flashpoint that hits gold through every channel at once. Safe-haven bid on the headline, Treasuries bid so nominal and real yields fall, and - uniquely - a credible threat to the Strait of Hormuz spikes crude, which lifts inflation expectations. Roughly a fifth of seaborne oil passes through that strait.",
         "counterweight": "The dollar is also a haven, so risk-off bids the dollar too and cancels part of gold's gain. This is why some escalation days produce a far smaller gold move than the headlines imply.",
         "typical_duration": "Days. Gold spikes on the exchange of fire and gives most of it back within a week unless the oil disruption is real and sustained, because only then does it reach the Fed's reaction function.",
         "escalation_markers": "Direct state-on-state strikes rather than proxies; any interference with shipping in Hormuz; attacks on oil infrastructure; withdrawal from nuclear monitoring.",
-        "summary": "6 headlines, which is about its normal of 31.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "summary": "4 headlines, which is about its normal of 31.2 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "top": [
           {
             "flashpoint": "us_iran",
@@ -2333,51 +2849,34 @@
             "tier": "severe",
             "score": 10.0,
             "matched": [
-              "houthi"
-            ],
-            "esc_matched": [
-              "attack"
-            ],
-            "source": "Al Jazeera",
-            "title": "How do the Houthis keep attacking Saudi Arabia?",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-            "published": "2026-12-14T21:26:00+00:00",
-            "summary": "Yemen\u2019s Houthis are attacking Saudi Arabia with increasing frequency and intensity."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "houthi"
-            ],
-            "esc_matched": [
-              "attack"
-            ],
-            "source": "Al Jazeera",
-            "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-            "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-            "published": "2026-12-14T20:17:31+00:00",
-            "summary": "Fighting around the city of Taiz, besieged by the Houthis, remains intense."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
               "iran",
-              "irgc"
+              "tehran"
+            ],
+            "esc_matched": [
+              "blockade"
+            ],
+            "source": "Al Jazeera",
+            "title": "Iran war live: Tehran moves to \u2018break\u2019 US blockade as orders go out",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+            "published": "2026-12-16T00:00:00+00:00",
+            "summary": "Iran&#039;s security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
             ],
             "esc_matched": [
               "attack"
             ],
-            "source": "Al Jazeera",
-            "title": "EU imposes new sanctions on Iran citing supermarket hacks",
-            "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-            "published": "2026-12-14T18:44:48+00:00",
-            "summary": "Brussels sanctions IRGC&#039;s &#039;offensive cyber unit&#039; Shahid Kaveh for attacks that sparked fires and wasted food."
+            "source": "CNBC World",
+            "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+            "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+            "published": "2026-12-15T18:04:42+00:00",
+            "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers."
           },
           {
             "flashpoint": "us_iran",
@@ -2389,94 +2888,47 @@
             ],
             "esc_matched": [],
             "source": "Al Jazeera",
-            "title": "US lawmakers, advocates push for reforms to prevent military suicides",
-            "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
-            "published": "2026-12-14T22:21:49+00:00",
-            "summary": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare."
+            "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+            "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+            "published": "2026-12-15T22:40:47+00:00",
+            "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "background",
+            "score": 1.5,
+            "matched": [
+              "iran",
+              "hormuz",
+              "strait of hormuz"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Who\u2019s in control of the Strait of Hormuz?",
+            "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+            "published": "2026-12-15T21:36:53+00:00",
+            "summary": "Both Iran and the US say they are in charge of the strategic waterway."
           }
         ],
         "all_headlines": [
           {
             "flashpoint": "us_iran",
             "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "background",
-            "score": 1.5,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "US lawmakers, advocates push for reforms to prevent military suicides",
-            "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
-            "published": "2026-12-14T22:21:49+00:00",
-            "summary": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "houthi"
-            ],
-            "esc_matched": [
-              "attack"
-            ],
-            "source": "Al Jazeera",
-            "title": "How do the Houthis keep attacking Saudi Arabia?",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-            "published": "2026-12-14T21:26:00+00:00",
-            "summary": "Yemen\u2019s Houthis are attacking Saudi Arabia with increasing frequency and intensity."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "houthi"
-            ],
-            "esc_matched": [
-              "attack"
-            ],
-            "source": "Al Jazeera",
-            "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-            "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-            "published": "2026-12-14T20:17:31+00:00",
-            "summary": "Fighting around the city of Taiz, besieged by the Houthis, remains intense."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "background",
-            "score": 1.5,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-            "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-            "published": "2026-12-14T18:51:56+00:00",
-            "summary": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
             "tier": "severe",
             "score": 10.0,
             "matched": [
               "iran",
-              "irgc"
+              "tehran"
             ],
             "esc_matched": [
-              "attack"
+              "blockade"
             ],
             "source": "Al Jazeera",
-            "title": "EU imposes new sanctions on Iran citing supermarket hacks",
-            "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-            "published": "2026-12-14T18:44:48+00:00",
-            "summary": "Brussels sanctions IRGC&#039;s &#039;offensive cyber unit&#039; Shahid Kaveh for attacks that sparked fires and wasted food."
+            "title": "Iran war live: Tehran moves to \u2018break\u2019 US blockade as orders go out",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+            "published": "2026-12-16T00:00:00+00:00",
+            "summary": "Iran&#039;s security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it."
           },
           {
             "flashpoint": "us_iran",
@@ -2488,10 +2940,44 @@
             ],
             "esc_matched": [],
             "source": "Al Jazeera",
-            "title": "Trump at G20 touts record of \u2018settling wars\u2019, wants to \u2018get Iran done\u2019",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
-            "published": "2026-12-14T17:15:12+00:00",
-            "summary": "US President Donald Trump told leaders at the G20 summit that he&#039;s settled eight wars."
+            "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+            "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+            "published": "2026-12-15T22:40:47+00:00",
+            "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "background",
+            "score": 1.5,
+            "matched": [
+              "iran",
+              "hormuz",
+              "strait of hormuz"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Who\u2019s in control of the Strait of Hormuz?",
+            "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+            "published": "2026-12-15T21:36:53+00:00",
+            "summary": "Both Iran and the US say they are in charge of the strategic waterway."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "attack"
+            ],
+            "source": "CNBC World",
+            "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+            "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+            "published": "2026-12-15T18:04:42+00:00",
+            "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers."
           }
         ]
       },
@@ -2499,24 +2985,27 @@
         "key": "russia_nato",
         "name": "Russia / Ukraine / NATO",
         "weight": 8,
-        "state": "de-escalating",
-        "headlines": 5,
-        "events": 5,
-        "severe": 1,
+        "state": "simmering",
+        "headlines": 9,
+        "events": 9,
+        "severe": 2,
         "elevated": 0,
-        "calming": 2,
-        "raw": 4.0,
+        "calming": 1,
+        "raw": 20.0,
         "baseline": 26.8,
-        "mad": 15.72,
+        "mad": 17.92,
         "baseline_days": 30,
         "baseline_ready": true,
-        "days_active": 25,
-        "sigma": -1.45,
-        "sigma_volume": -1.45,
+        "days_active": 1,
+        "sigma": -0.38,
+        "sigma_volume": -0.38,
         "novel_markers": [],
         "markers": [
-          "ceasefire",
-          "invasion"
+          "attack",
+          "casualties",
+          "invasion",
+          "prisoner exchange",
+          "strike"
         ],
         "burst": false,
         "points": 18,
@@ -2535,10 +3024,6 @@
         "spoken": "Russia, Ukraine and NATO",
         "spoken_why": "The day to day headlines are priced, but sanctions on reserves are why central banks keep buying gold.",
         "history": [
-          {
-            "date": "2026-10-30",
-            "score": 17.2
-          },
           {
             "date": "2026-11-02",
             "score": -6.0
@@ -2657,14 +3142,18 @@
           },
           {
             "date": "2026-12-14",
-            "score": 4.0
+            "score": -3.2
+          },
+          {
+            "date": "2026-12-16",
+            "score": 20.0
           }
         ],
         "why_gold": "Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.",
         "counterweight": "Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day's price action.",
         "typical_duration": "Headlines: days. The reserve-diversification effect: years, and it is arguably the single biggest reason gold has re-rated.",
         "escalation_markers": "Any Article 5 discussion, strikes on NATO territory, nuclear rhetoric or doctrine change, or new sanctions touching reserves or energy.",
-        "summary": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
+        "summary": "9 headlines against a normal of 26.8. Nothing that stands out from its own background.",
         "top": [
           {
             "flashpoint": "russia_nato",
@@ -2673,17 +3162,37 @@
             "score": 8.0,
             "matched": [
               "russia",
-              "putin",
               "ukraine"
             ],
             "esc_matched": [
               "invasion"
             ],
-            "source": "BBC World",
-            "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-            "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:35:45+00:00",
-            "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
+            "source": "UN News",
+            "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "The human cost of Russia\u2019s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker T\u00fcrk&nbsp;said at the Interactive Dialogue on the human rights situation in Ukraine on Monday."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "severe",
+            "score": 8.0,
+            "matched": [
+              "russia",
+              "russian",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "strike",
+              "attack",
+              "casualties"
+            ],
+            "source": "UN News",
+            "title": "Security Council LIVE: Ukraine under fire",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine."
           },
           {
             "flashpoint": "russia_nato",
@@ -2695,32 +3204,13 @@
               "ukraine"
             ],
             "esc_matched": [
-              "ceasefire"
+              "prisoner exchange"
             ],
             "source": "BBC World",
-            "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-            "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T16:23:19+00:00",
-            "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "de_escalation",
-            "score": -3.2,
-            "matched": [
-              "russia",
-              "moscow",
-              "ukraine"
-            ],
-            "esc_matched": [
-              "ceasefire"
-            ],
-            "source": "Al Jazeera",
-            "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-            "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-            "published": "2026-12-14T15:31:27+00:00",
-            "summary": "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled."
+            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T21:32:38+00:00",
+            "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
           },
           {
             "flashpoint": "russia_nato",
@@ -2728,14 +3218,15 @@
             "tier": "background",
             "score": 1.2,
             "matched": [
+              "russia",
               "ukraine"
             ],
             "esc_matched": [],
             "source": "BBC World",
-            "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-            "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T18:06:30+00:00",
-            "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
+            "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+            "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T17:42:03+00:00",
+            "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
           }
         ],
         "all_headlines": [
@@ -2745,15 +3236,115 @@
             "tier": "background",
             "score": 1.2,
             "matched": [
+              "ukraine"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+            "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+            "published": "2026-12-15T23:24:19+00:00",
+            "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "russian",
+              "putin"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Merz: EU to keep \u2018pressure\u2019 on Russia in Ukraine peace talks",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+            "published": "2026-12-15T21:45:45+00:00",
+            "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "prisoner exchange"
+            ],
+            "source": "BBC World",
+            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T21:32:38+00:00",
+            "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "moscow",
+              "putin"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Putin in, Zelenskyy out: Is Russia\u2019s isolation ending at the G20?",
+            "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+            "published": "2026-12-15T20:04:26+00:00",
+            "summary": "Putin\u2019s G20 address highlights Washington\u2019s renewed engagement with Moscow, despite continued European opposition."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
               "russia",
               "ukraine"
             ],
             "esc_matched": [],
             "source": "Al Jazeera",
-            "title": "Russia-Ukraine war dominates discussions at G20 summit",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
-            "published": "2026-12-14T21:05:35+00:00",
-            "summary": "Russia\u2019s war on Ukraine dominated heated discussions at the G20 summit in Miami."
+            "title": "Russia and Ukraine free 1,000 prisoners of war",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+            "published": "2026-12-15T19:58:29+00:00",
+            "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "ukraine"
+            ],
+            "esc_matched": [],
+            "source": "BBC World",
+            "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+            "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-15T17:42:03+00:00",
+            "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "ukraine",
+              "ukrainian"
+            ],
+            "esc_matched": [],
+            "source": "UN News",
+            "title": "Occupied Ukraine: Russia used schools to erode children\u2019s identity, UN inquiry finds",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+            "published": "2026-12-15T12:00:00+00:00",
+            "summary": "Russia forced its school curriculum \u2013 including patriotic and military education \u2013 on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday."
           },
           {
             "flashpoint": "russia_nato",
@@ -2762,69 +3353,37 @@
             "score": 8.0,
             "matched": [
               "russia",
-              "putin",
               "ukraine"
             ],
             "esc_matched": [
               "invasion"
             ],
-            "source": "BBC World",
-            "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-            "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T19:35:45+00:00",
-            "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
+            "source": "UN News",
+            "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "The human cost of Russia\u2019s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker T\u00fcrk&nbsp;said at the Interactive Dialogue on the human rights situation in Ukraine on Monday."
           },
           {
             "flashpoint": "russia_nato",
             "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "ukraine"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-            "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T18:06:30+00:00",
-            "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "de_escalation",
-            "score": -3.2,
+            "tier": "severe",
+            "score": 8.0,
             "matched": [
               "russia",
+              "russian",
               "ukraine"
             ],
             "esc_matched": [
-              "ceasefire"
+              "strike",
+              "attack",
+              "casualties"
             ],
-            "source": "BBC World",
-            "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-            "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-14T16:23:19+00:00",
-            "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "de_escalation",
-            "score": -3.2,
-            "matched": [
-              "russia",
-              "moscow",
-              "ukraine"
-            ],
-            "esc_matched": [
-              "ceasefire"
-            ],
-            "source": "Al Jazeera",
-            "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-            "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-            "published": "2026-12-14T15:31:27+00:00",
-            "summary": "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled."
+            "source": "UN News",
+            "title": "Security Council LIVE: Ukraine under fire",
+            "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+            "published": "2026-12-14T12:00:00+00:00",
+            "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine."
           }
         ]
       },
@@ -2839,19 +3398,19 @@
         "elevated": 0,
         "calming": 0,
         "raw": 0.75,
-        "baseline": 0.75,
-        "mad": 0.0,
+        "baseline": 0.8,
+        "mad": 0.08,
         "baseline_days": 30,
         "baseline_ready": true,
         "days_active": 31,
-        "sigma": 0.0,
-        "sigma_volume": 0.0,
+        "sigma": -0.05,
+        "sigma_volume": -0.05,
         "novel_markers": [],
         "markers": [],
         "burst": false,
         "points": 1,
         "escalation": 0.0,
-        "backdrop": 0.8,
+        "backdrop": 0.9,
         "chain": [
           "Tariffs",
           "Inflation impulse",
@@ -2865,10 +3424,6 @@
         "spoken": "tariffs and trade",
         "spoken_why": "Tariffs raise prices and slow growth at the same time, which is the hardest combination for the Federal Reserve to answer.",
         "history": [
-          {
-            "date": "2026-10-07",
-            "score": 0.75
-          },
           {
             "date": "2026-10-08",
             "score": 1.5
@@ -2987,6 +3542,10 @@
           },
           {
             "date": "2026-12-14",
+            "score": 2.25
+          },
+          {
+            "date": "2026-12-16",
             "score": 0.75
           }
         ],
@@ -3005,11 +3564,11 @@
               "trade deal"
             ],
             "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "US and India announce trade deal at G20 summit",
-            "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-            "published": "2026-12-14T21:47:25+00:00",
-            "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years."
+            "source": "CNBC World",
+            "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+            "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+            "published": "2026-12-15T08:33:48+00:00",
+            "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant."
           }
         ],
         "all_headlines": [
@@ -3022,17 +3581,17 @@
               "trade deal"
             ],
             "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "US and India announce trade deal at G20 summit",
-            "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-            "published": "2026-12-14T21:47:25+00:00",
-            "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years."
+            "source": "CNBC World",
+            "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+            "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+            "published": "2026-12-15T08:33:48+00:00",
+            "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant."
           }
         ]
       }
     ],
-    "headline_count": 26,
-    "event_count": 26,
+    "headline_count": 33,
+    "event_count": 33,
     "baseline_ready": true,
     "headlines": [
       {
@@ -3041,51 +3600,34 @@
         "tier": "severe",
         "score": 10.0,
         "matched": [
-          "houthi"
-        ],
-        "esc_matched": [
-          "attack"
-        ],
-        "source": "Al Jazeera",
-        "title": "How do the Houthis keep attacking Saudi Arabia?",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-        "published": "2026-12-14T21:26:00+00:00",
-        "summary": "Yemen\u2019s Houthis are attacking Saudi Arabia with increasing frequency and intensity."
-      },
-      {
-        "flashpoint": "us_iran",
-        "flashpoint_name": "US / Israel \u2013 Iran",
-        "tier": "severe",
-        "score": 10.0,
-        "matched": [
-          "houthi"
-        ],
-        "esc_matched": [
-          "attack"
-        ],
-        "source": "Al Jazeera",
-        "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-        "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-        "published": "2026-12-14T20:17:31+00:00",
-        "summary": "Fighting around the city of Taiz, besieged by the Houthis, remains intense."
-      },
-      {
-        "flashpoint": "us_iran",
-        "flashpoint_name": "US / Israel \u2013 Iran",
-        "tier": "severe",
-        "score": 10.0,
-        "matched": [
           "iran",
-          "irgc"
+          "tehran"
+        ],
+        "esc_matched": [
+          "blockade"
+        ],
+        "source": "Al Jazeera",
+        "title": "Iran war live: Tehran moves to \u2018break\u2019 US blockade as orders go out",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+        "published": "2026-12-16T00:00:00+00:00",
+        "summary": "Iran&#039;s security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it."
+      },
+      {
+        "flashpoint": "us_iran",
+        "flashpoint_name": "US / Israel \u2013 Iran",
+        "tier": "severe",
+        "score": 10.0,
+        "matched": [
+          "iran"
         ],
         "esc_matched": [
           "attack"
         ],
-        "source": "Al Jazeera",
-        "title": "EU imposes new sanctions on Iran citing supermarket hacks",
-        "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-        "published": "2026-12-14T18:44:48+00:00",
-        "summary": "Brussels sanctions IRGC&#039;s &#039;offensive cyber unit&#039; Shahid Kaveh for attacks that sparked fires and wasted food."
+        "source": "CNBC World",
+        "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+        "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+        "published": "2026-12-15T18:04:42+00:00",
+        "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers."
       },
       {
         "flashpoint": "russia_nato",
@@ -3094,51 +3636,37 @@
         "score": 8.0,
         "matched": [
           "russia",
-          "putin",
           "ukraine"
         ],
         "esc_matched": [
           "invasion"
         ],
-        "source": "BBC World",
-        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-        "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-14T19:35:45+00:00",
-        "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
+        "source": "UN News",
+        "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+        "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+        "published": "2026-12-14T12:00:00+00:00",
+        "summary": "The human cost of Russia\u2019s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker T\u00fcrk&nbsp;said at the Interactive Dialogue on the human rights situation in Ukraine on Monday."
       },
       {
-        "flashpoint": "china_taiwan",
-        "flashpoint_name": "China / Taiwan",
+        "flashpoint": "russia_nato",
+        "flashpoint_name": "Russia / Ukraine / NATO",
         "tier": "severe",
         "score": 8.0,
         "matched": [
-          "pla"
+          "russia",
+          "russian",
+          "ukraine"
         ],
         "esc_matched": [
-          "explosion"
+          "strike",
+          "attack",
+          "casualties"
         ],
-        "source": "BBC World",
-        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13T20:59:41+00:00",
-        "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
-      },
-      {
-        "flashpoint": "china_taiwan",
-        "flashpoint_name": "China / Taiwan",
-        "tier": "severe",
-        "score": 8.0,
-        "matched": [
-          "pla"
-        ],
-        "esc_matched": [
-          "explosion"
-        ],
-        "source": "BBC World",
-        "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-        "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13T00:02:27+00:00",
-        "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+        "source": "UN News",
+        "title": "Security Council LIVE: Ukraine under fire",
+        "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+        "published": "2026-12-14T12:00:00+00:00",
+        "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine."
       },
       {
         "flashpoint": "middle_east",
@@ -3146,33 +3674,34 @@
         "tier": "severe",
         "score": 7.0,
         "matched": [
-          "israel"
+          "israel",
+          "west bank"
         ],
         "esc_matched": [
-          "attack"
-        ],
-        "source": "BBC World",
-        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-14T16:03:02+00:00",
-        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-      },
-      {
-        "flashpoint": "middle_east",
-        "flashpoint_name": "Wider Middle East",
-        "tier": "severe",
-        "score": 7.0,
-        "matched": [
-          "israel"
-        ],
-        "esc_matched": [
-          "attack"
+          "killed"
         ],
         "source": "Al Jazeera",
-        "title": "Israel\u2019s new prime minister announces October 7 investigation",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-        "published": "2026-12-14T16:02:31+00:00",
-        "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack."
+        "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+        "published": "2026-12-15T19:33:46+00:00",
+        "summary": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus."
+      },
+      {
+        "flashpoint": "middle_east",
+        "flashpoint_name": "Wider Middle East",
+        "tier": "severe",
+        "score": 7.0,
+        "matched": [
+          "syria"
+        ],
+        "esc_matched": [
+          "attack"
+        ],
+        "source": "UN News",
+        "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+        "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+        "published": "2026-12-14T12:00:00+00:00",
+        "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as \u201csuccessful multilateralism in action\u201d."
       },
       {
         "flashpoint": "china_taiwan",
@@ -3183,14 +3712,31 @@
           "pla"
         ],
         "esc_matched": [
-          "warns",
-          "deploy"
+          "escalat"
         ],
-        "source": "BBC World",
-        "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-14T19:37:42+00:00",
-        "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+        "source": "UN News",
+        "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+        "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+        "published": "2026-12-14T12:00:00+00:00",
+        "summary": "Insecurity in Sudan\u2019s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children\u2019s Fund, UNICEF, said on Monday in an update."
+      },
+      {
+        "flashpoint": "china_taiwan",
+        "flashpoint_name": "China / Taiwan",
+        "tier": "elevated",
+        "score": 4.0,
+        "matched": [
+          "pla"
+        ],
+        "esc_matched": [
+          "threaten",
+          "threat"
+        ],
+        "source": "UN News",
+        "title": "El Ni\u00f1o threatens more than 2 million children in Burundi",
+        "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+        "published": "2026-12-14T12:00:00+00:00",
+        "summary": "In Burundi, more than two million children face growing threats from El Ni\u00f1o-driven flooding, displacement and disease."
       },
       {
         "flashpoint": "russia_nato",
@@ -3202,32 +3748,13 @@
           "ukraine"
         ],
         "esc_matched": [
-          "ceasefire"
+          "prisoner exchange"
         ],
         "source": "BBC World",
-        "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-        "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-14T16:23:19+00:00",
-        "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
-      },
-      {
-        "flashpoint": "russia_nato",
-        "flashpoint_name": "Russia / Ukraine / NATO",
-        "tier": "de_escalation",
-        "score": -3.2,
-        "matched": [
-          "russia",
-          "moscow",
-          "ukraine"
-        ],
-        "esc_matched": [
-          "ceasefire"
-        ],
-        "source": "Al Jazeera",
-        "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-        "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-        "published": "2026-12-14T15:31:27+00:00",
-        "summary": "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled."
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-15T21:32:38+00:00",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
       },
       {
         "flashpoint": "us_iran",
@@ -3239,17 +3766,81 @@
         ],
         "esc_matched": [],
         "source": "Al Jazeera",
-        "title": "US lawmakers, advocates push for reforms to prevent military suicides",
-        "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
-        "published": "2026-12-14T22:21:49+00:00",
-        "summary": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare."
+        "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+        "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+        "published": "2026-12-15T22:40:47+00:00",
+        "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran."
+      },
+      {
+        "flashpoint": "us_iran",
+        "flashpoint_name": "US / Israel \u2013 Iran",
+        "tier": "background",
+        "score": 1.5,
+        "matched": [
+          "iran",
+          "hormuz",
+          "strait of hormuz"
+        ],
+        "esc_matched": [],
+        "source": "Al Jazeera",
+        "title": "Who\u2019s in control of the Strait of Hormuz?",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+        "published": "2026-12-15T21:36:53+00:00",
+        "summary": "Both Iran and the US say they are in charge of the strategic waterway."
+      },
+      {
+        "flashpoint": "china_taiwan",
+        "flashpoint_name": "China / Taiwan",
+        "tier": "background",
+        "score": 1.2,
+        "matched": [
+          "pla"
+        ],
+        "esc_matched": [],
+        "source": "BBC World",
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-15T17:02:38+00:00",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
       }
     ],
     "caveat": "Each flashpoint is measured against its own trailing 30-day median, so a long-running conflict does not sit at maximum forever. This measures how loud a story is relative to its own normal - not what will happen."
   },
   "base_rates": {},
   "context": {
-    "FOMC Member Musalem Speaks": {
+    "Core Retail Sales m/m": {
+      "profile": {
+        "name": "Retail Sales",
+        "what": "Monthly change in receipts at retail stores. Released 13:30 UK.",
+        "who": "US Census Bureau, monthly",
+        "why_gold": "The cleanest read on whether the consumer - roughly 70% of the US economy - is still spending. Feeds growth expectations and therefore the rate path.",
+        "watch": "The control group, which strips autos, petrol, building materials and food services. That is the number that feeds GDP.",
+        "gotchas": "Not adjusted for inflation, so a hot print during high inflation can mean less than it looks.",
+        "prior_move_usd": "8-25",
+        "drivers": {
+          "growth": 1,
+          "rate_expectations": 1
+        }
+      },
+      "readings": null
+    },
+    "Retail Sales m/m": {
+      "profile": {
+        "name": "Retail Sales",
+        "what": "Monthly change in receipts at retail stores. Released 13:30 UK.",
+        "who": "US Census Bureau, monthly",
+        "why_gold": "The cleanest read on whether the consumer - roughly 70% of the US economy - is still spending. Feeds growth expectations and therefore the rate path.",
+        "watch": "The control group, which strips autos, petrol, building materials and food services. That is the number that feeds GDP.",
+        "gotchas": "Not adjusted for inflation, so a hot print during high inflation can mean less than it looks.",
+        "prior_move_usd": "8-25",
+        "drivers": {
+          "growth": 1,
+          "rate_expectations": 1
+        }
+      },
+      "readings": null
+    },
+    "FOMC Member Bowman Speaks": {
       "profile": {
         "name": "FOMC Member Speaks",
         "what": "Remarks from a regional Fed president or governor.",
@@ -3332,6 +3923,29 @@
         "biggest": 124.6,
         "held_pct": 62
       }
+    },
+    "Capacity Utilization Rate": {
+      "profile": null
+    },
+    "Industrial Production m/m": {
+      "profile": null
+    },
+    "Flash Manufacturing PMI": {
+      "profile": null,
+      "readings": null
+    },
+    "Flash Services PMI": {
+      "profile": null,
+      "readings": null
+    },
+    "Business Inventories m/m": {
+      "profile": null
+    },
+    "NAHB Housing Market Index": {
+      "profile": null
+    },
+    "Crude Oil Inventories": {
+      "profile": null
     }
   },
   "fomc": {
@@ -3480,17 +4094,17 @@
       {
         "source": "ForexFactory calendar",
         "ok": true,
-        "detail": "131 entries this week"
+        "detail": "132 entries this week"
       },
       {
         "source": "Gold daily prices",
         "ok": true,
-        "detail": "GC=F, 502 bars"
+        "detail": "GC=F, 503 bars"
       },
       {
         "source": "GVZ implied volatility",
         "ok": true,
-        "detail": "GVZ 30.58, 78th pct"
+        "detail": "GVZ 29.15, 70th pct"
       },
       {
         "source": "Drivers (DXY, yields, TIPS)",
@@ -3505,7 +4119,7 @@
       {
         "source": "Asia session",
         "ok": true,
-        "detail": "12 assets, 5 indices, 7 overnight releases"
+        "detail": "10 assets, 5 indices, 9 overnight releases"
       },
       {
         "source": "Cross-asset prices",
@@ -3520,12 +4134,22 @@
       {
         "source": "USD news feeds",
         "ok": true,
-        "detail": "11 relevant headlines"
+        "detail": "18 relevant headlines"
       },
       {
         "source": "Geopolitical feeds",
         "ok": true,
-        "detail": "ELEVATED (47), 26 headlines, baseline ready"
+        "detail": "ELEVATED (37), 33 headlines, baseline ready"
+      },
+      {
+        "source": "FRED series RSAFS",
+        "ok": false,
+        "detail": "https://fred.stlouisfed.org/graph/fredgraph.csv: failed to fetch https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2023-12-17: The read operation timed out; https://fred.stlouisfed.org/dat"
+      },
+      {
+        "source": "FRED series RSAFS",
+        "ok": false,
+        "detail": "https://fred.stlouisfed.org/graph/fredgraph.csv: failed to fetch https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2023-12-17: The read operation timed out; https://fred.stlouisfed.org/dat"
       },
       {
         "source": "Event context / FOMC calendar",
@@ -3535,16 +4159,16 @@
       {
         "source": "Current affairs board",
         "ok": true,
-        "detail": "4 live stories, 0 pending releases"
+        "detail": "4 live stories, 2 pending releases"
       }
     ],
     "ok": 12,
-    "failed": 0,
-    "degraded": false
+    "failed": 2,
+    "degraded": true
   },
   "brief": {
-    "words": 232,
-    "seconds": 93,
-    "audio": "audio/2026-12-14.mp3"
+    "words": 216,
+    "seconds": 86,
+    "audio": "audio/2026-12-16.mp3"
   }
 }
