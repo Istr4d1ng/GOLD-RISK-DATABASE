@@ -1,30 +1,47 @@
 {
-  "date": "2026-12-31",
-  "generated": "13:18 GMT",
+  "date": "2027-01-01",
+  "generated": "13:50 GMT",
   "risk": {
-    "score": 37,
+    "score": 44,
     "band": "MODERATE",
     "band_note": "Some scheduled risk. Expect intraday noise around releases.",
-    "expected_range_usd": 122.0,
-    "range_source": "GVZ 27.18 (implied, 1 s.d.)",
-    "atr14": 76.41,
-    "vol_ratio": 0.27,
-    "scheduled": 28,
-    "unscheduled": 22,
+    "expected_range_usd": 128.6,
+    "range_source": "GVZ 28.37 (implied, 1 s.d.)",
+    "atr14": 80.43,
+    "vol_ratio": 0.28,
+    "scheduled": 0,
+    "unscheduled": 41,
     "components": {
-      "headline_event": 28,
+      "headline_event": 0,
       "breadth": 0,
       "clustering": 0,
-      "geopolitical": 22,
-      "both_at_once": 8,
-      "volatility": 1,
+      "geopolitical": 41,
+      "both_at_once": 0,
+      "volatility": 3,
       "positioning": 0
     },
-    "material_events": 1,
-    "releases": 1,
-    "top_weight": 4
+    "material_events": 0,
+    "releases": 0,
+    "top_weight": 0
   },
   "events": [
+    {
+      "title": "Bank Holiday",
+      "currency": "USD",
+      "utc": "2027-01-01T13:00:00+00:00",
+      "local_time": "13:00",
+      "local_dt": "2027-01-01 13:00:00+00:00",
+      "impact": "Holiday",
+      "folder": "GREY",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "weight": 0,
+      "release": "2027-01-01 13:00"
+    }
+  ],
+  "groups": [],
+  "yesterday_events": [
     {
       "title": "Unemployment Claims",
       "currency": "USD",
@@ -54,185 +71,78 @@
       "release": "2026-12-31 15:30"
     }
   ],
-  "groups": [
-    {
-      "time": "13:30",
-      "lead": "Unemployment Claims",
-      "also": []
-    }
-  ],
-  "yesterday_events": [
-    {
-      "title": "Chicago PMI",
-      "currency": "USD",
-      "utc": "2026-12-30T14:45:00+00:00",
-      "local_time": "14:45",
-      "local_dt": "2026-12-30 14:45:00+00:00",
-      "impact": "Low",
-      "folder": "YELLOW",
-      "forecast": "56.2",
-      "previous": "57.4",
-      "actual": "",
-      "weight": 1,
-      "release": "2026-12-30 14:45"
-    },
-    {
-      "title": "Crude Oil Inventories",
-      "currency": "USD",
-      "utc": "2026-12-30T15:30:00+00:00",
-      "local_time": "15:30",
-      "local_dt": "2026-12-30 15:30:00+00:00",
-      "impact": "Low",
-      "folder": "YELLOW",
-      "forecast": "0.5M",
-      "previous": "0.8M",
-      "actual": "",
-      "weight": 1,
-      "release": "2026-12-30 15:30"
-    },
-    {
-      "title": "FOMC Meeting Minutes",
-      "currency": "USD",
-      "utc": "2026-12-30T19:00:00+00:00",
-      "local_time": "19:00",
-      "local_dt": "2026-12-30 19:00:00+00:00",
-      "impact": "High",
-      "folder": "RED",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "weight": 7,
-      "release": "2026-12-30 19:00"
-    }
-  ],
   "news": [
     {
       "source": "Yahoo Gold",
-      "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html?.tsrc=rss",
-      "published": "2026-12-31T02:35:56+00:00",
-      "summary": "Investing.com-- Gold prices rose in Asian trading on Thursday after three consecutive sessions of losses, remaining under pressure from expectations of further U.S. interest rate hikes and a stronger dollar, putting it on track for its fourth straight monthly decline and biggest annual fall since 2013.",
-      "relevance": 16
-    },
-    {
-      "source": "Yahoo Gold",
-      "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows \u2014 Why  Fed Rate Hike Breather Could Be The Key",
-      "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key/cNdzBfmRaQC?.tsrc=rss",
-      "published": "2026-12-30T19:19:39+00:00",
-      "summary": "JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.",
-      "relevance": 10
-    },
-    {
-      "source": "Yahoo Gold",
-      "title": "How the Fed\u2019s Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/fed-interest-rate-decisions-shaped-201516554.html?.tsrc=rss",
-      "published": "2026-12-30T20:15:16+00:00",
-      "summary": "While the Fed\u2019s decisions on the federal funds rate can impact gold prices, it\u2019s not the only factor. Here\u2019s what to consider if you want to add the precious metal to your retirement portfolio.",
-      "relevance": 10
-    },
-    {
-      "source": "Yahoo Gold",
-      "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-062134390.html?.tsrc=rss",
-      "published": "2026-12-31T06:21:34+00:00",
-      "summary": "US dollar price forecast: DXY tests 107.09 after Fed minutes flag stalled inflation progress, while EUR/USD nears 1.0577 and GBP/USD stays below 1.2732.",
-      "relevance": 9
-    },
-    {
-      "source": "CNBC Top News",
-      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published": "2026-12-30T21:17:47+00:00",
-      "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "title": "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold\u2014Betting on a 2027 Bullion Comeback?",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/mysterious-crypto-whale-scoops-4-104504508.html?.tsrc=rss",
+      "published": "2027-01-01T10:45:04+00:00",
+      "summary": "Quick Read An unidentified crypto whale purchased approximately $4 million in tokenized gold, signaling a sizable bet that bullion prices could rebound in 2027. The transaction highlights growing interest in blockchain-based versions of traditional safe-haven assets, but one large purchase...",
       "relevance": 8
     },
     {
-      "source": "MarketWatch",
-      "title": "Wall Street\u2019s 21 \u2018favorite\u2019 stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we\u2019ll cherish.",
-      "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-      "published": "2026-12-31T12:31:00+00:00",
-      "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+      "source": "Yahoo Gold",
+      "title": "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected",
+      "link": "https://investorshub.advfn.com/market-news/article/42246/ubs-maintains-5000-gold-price-target-for-end-2027-and-forecasts-silver-at-90-as-precious-metals-recovery-expected?.tsrc=rss",
+      "published": "2027-01-01T11:02:32+00:00",
+      "summary": "UBS has reiterated its gold price target of $5,000 per ounce for the end of 2027 and forecast silver prices to reach $90 per ounce over the same period, expecting gold to lead a broader recovery in precious metals following a period of consolidation. The investment bank\u2019s outlook also includes higher price forecasts for platinum and palladium, although monetary policy, physical demand and longer-t",
       "relevance": 7
     },
     {
+      "source": "Yahoo Gold",
+      "title": "Trading Stocks for Gold or Crypto? Watch for These 3 Tax Surprises",
+      "link": "https://moneylion.com/trending/money/trading-stocks-gold-crypto-tax-surprises?.tsrc=rss",
+      "published": "2026-12-31T17:00:38+00:00",
+      "summary": "There are a few significant tax surprises or traps to be aware of before you decide to diversify your portfolio with bitcoin, ethereum or precious metals.",
+      "relevance": 6
+    },
+    {
+      "source": "Yahoo Gold",
+      "title": "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars",
+      "link": "https://247wallst.com/personal-finance/2026/12/31/for-about-30-years-he-picked-cans-and-bottles-out-of-the-trash-in-sweden-and-read-the-business-papers-at-the-library-for-free-when-he-died-at-60-he-left-1-4-million-including-124-gold-bars/?.tsrc=rss",
+      "published": "2026-12-31T17:49:02+00:00",
+      "summary": "Locals knew him as Tin-Can Curt, a man who spent his days in the library reading papers he never bought. After he died, a will, a cousin, and a suspicious uncle turned his quiet habits into a courtroom showdown.",
+      "relevance": 4
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: Spot Gold is set to fall more than 16% in 2026, its worst year since 2013",
+      "link": "https://www.financialjuice.com/News/9913209/Spot-Gold-is-set-to-fall-more-than-16-in-2026-its-worst-year-since-2013.aspx?xy=rss",
+      "published": "2026-12-31T18:34:26+00:00",
+      "summary": "",
+      "relevance": 4
+    },
+    {
+      "source": "Yahoo Gold",
+      "title": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss",
+      "published": "2026-12-31T19:32:28+00:00",
+      "summary": "Happy New Year, traders. Welcome to our final market wrap of 2026, where we take a look back at the year of trading in gold markets with a focus on the market news, economic data, and headlines that had the most impact on gold prices and other key correlated assets\u2014and may continue to in the future.",
+      "relevance": 4
+    },
+    {
+      "source": "Yahoo Gold",
+      "title": "BC-Gold-Silver",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200015477.html?.tsrc=rss",
+      "published": "2026-12-31T20:00:15+00:00",
+      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 371,268 up 959 SILVER 5,000 troy oz.",
+      "relevance": 4
+    },
+    {
       "source": "CNBC Top News",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "published": "2026-12-30T19:43:41+00:00",
-      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "relevance": 6
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: Fed Interest Rate Probabilities",
-      "link": "https://www.financialjuice.com/News/9912749/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
-      "published": "2026-12-31T09:34:17+00:00",
-      "summary": "",
-      "relevance": 6
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: MUFG FX Daily - FJElite",
-      "link": "https://www.financialjuice.com/News/9912797/MUFG-FX-Daily---FJElite.aspx?xy=rss",
-      "published": "2026-12-31T10:36:53+00:00",
-      "summary": "The US dollar is finishing the year with strong upward momentum, having climbed to its highest levels of 2026. The dollar index has risen back above the 107.00 level and continues to move closer to its highs from early 2025. at just above the 110.00 level. It is on track to gain almost 9% in 2026, which would represent its largest calendar-year increase since 2015. The US dollar&#39;s upward mome",
-      "relevance": 5
-    },
-    {
-      "source": "Yahoo Gold",
-      "title": "Long-Term Signal Says 'Buy the Dip' on This Gold Mining Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/long-term-signal-says-buy-191533573.html?.tsrc=rss",
-      "published": "2026-12-30T19:15:33+00:00",
-      "summary": "AEM has its fair share of pessimists in the options pits, but could start 2027 strong",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "published": "2027-01-01T08:05:30+00:00",
+      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
       "relevance": 4
     },
     {
-      "source": "Yahoo Gold",
-      "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/triple-one-metals-signs-definitive-200000641.html?.tsrc=rss",
-      "published": "2026-12-30T20:00:00+00:00",
-      "summary": "Triple One Metals\u2019 Caledonia Brook gold property is strategically located within the emerging Crippleback\u2013Moby Dick copper-gold district highlighted by Pirate Gold\u2019s recent drill results Caledonia Brook Project Map The Map shows the Caledonia Brook Properties 1&2 in Yellow, Caledonia Brook 3 in Blue and the adjacent Pirate Gold Treasure Island Project in Green Vancouver, British Columbia, Dec. 30,",
+      "source": "Financial Juice",
+      "title": "FinancialJuice: Egypt grants four gold exploration blocks to Canadian-backed Seba in latest licensing round: Mineral Resources Authority",
+      "link": "https://www.financialjuice.com/News/9913616/Egypt-grants-four-gold-exploration-blocks-to-Canadian-backed-Seba-in-latest-licensing-round-Mineral-Resources-Authority.aspx?xy=rss",
+      "published": "2027-01-01T08:13:42+00:00",
+      "summary": "",
       "relevance": 4
-    },
-    {
-      "source": "Federal Reserve",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "published": "2026-12-30T19:00:00+00:00",
-      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "relevance": 3
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: S. Korean CPI YoY Actual 2.9% (Forecast 2.7%, Previous 2.70%)",
-      "link": "https://www.financialjuice.com/News/9912224/S-Korean-CPI-YoY-Actual-29-Forecast-27-Previous-270.aspx?xy=rss",
-      "published": "2026-12-30T23:00:00+00:00",
-      "summary": "",
-      "relevance": 3
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: S. Korean CPI MoM Actual 0.4% (Forecast 0.2%, Previous -0.30%)",
-      "link": "https://www.financialjuice.com/News/9912223/S-Korean-CPI-MoM-Actual-04-Forecast-02-Previous--030.aspx?xy=rss",
-      "published": "2026-12-30T23:00:00+00:00",
-      "summary": "",
-      "relevance": 3
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: S. Korea Dec core CPI surges 3.0% y/y vs 2.9% in Nov: data ministry",
-      "link": "https://www.financialjuice.com/News/9912227/S-Korea-Dec-core-CPI-surges-30-yy-vs-29-in-Nov-data-ministry.aspx?xy=rss",
-      "published": "2026-12-30T23:00:04+00:00",
-      "summary": "",
-      "relevance": 3
-    },
-    {
-      "source": "Financial Juice",
-      "title": "FinancialJuice: China PBOC likely to set yuan midpoint at 6.6659 per dollar: Estimate",
-      "link": "https://www.financialjuice.com/News/9912294/China-PBOC-likely-to-set-yuan-midpoint-at-66659-per-dollar-Estimate.aspx?xy=rss",
-      "published": "2026-12-31T00:07:50+00:00",
-      "summary": "",
-      "relevance": 3
     },
     {
       "source": "CNBC Top News",
@@ -241,39 +151,71 @@
       "published": "2026-12-31T12:27:24+00:00",
       "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
       "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29",
+      "link": "https://www.financialjuice.com/News/9912978/Effective-Fed-Funds-rate-414-Dec-30-vs-414-Dec-29.aspx?xy=rss",
+      "published": "2026-12-31T13:59:39+00:00",
+      "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: Fed bids for 4-Week bills total $7.8 bln",
+      "link": "https://www.financialjuice.com/News/9913015/Fed-bids-for-4-Week-bills-total-78-bln.aspx?xy=rss",
+      "published": "2026-12-31T14:45:43+00:00",
+      "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
+      "link": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss",
+      "published": "2026-12-31T19:35:03+00:00",
+      "summary": "",
+      "relevance": 3
+    },
+    {
+      "source": "Financial Juice",
+      "title": "FinancialJuice: RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 \u2013 june 30, 2027",
+      "link": "https://www.financialjuice.com/News/9913647/RBI-interest-rate-on-floating-rate-savings-bond-2020-taxable-for-january-1-2027--june-30-2027.aspx?xy=rss",
+      "published": "2027-01-01T10:13:16+00:00",
+      "summary": "",
+      "relevance": 3
     }
   ],
   "gold": {
     "symbol": "GC=F",
-    "last": 3564.0,
-    "change_pct": 0.8603096418271413
+    "last": 3596.699951171875,
+    "change_pct": 1.7857100908922203
   },
   "implied": {
-    "gvz": 27.18,
-    "percentile_1y": 55,
-    "daily_move_pct": 1.71,
+    "gvz": 28.37,
+    "percentile_1y": 66,
+    "daily_move_pct": 1.79,
     "year_low": 21.36,
     "year_high": 46.02,
-    "daily_move_usd": 61.0,
-    "one_sd_range_usd": 122.0
+    "daily_move_usd": 64.3,
+    "one_sd_range_usd": 128.6
   },
   "drivers": {
     "DXY": {
       "label": "Dollar index",
-      "last": 107.072,
-      "change_pct": 0.07,
-      "change_5d_pct": 0.66
+      "last": 107.44,
+      "change_pct": 0.41,
+      "change_5d_pct": 1.01
     },
     "US10Y": {
       "label": "US 10-year yield",
-      "last": 5.056,
-      "change_pct": -0.16,
-      "change_5d_pct": 0.9
+      "last": 5.2,
+      "change_pct": 2.85,
+      "change_5d_pct": 3.42
     }
   },
   "attribution": {
-    "channel": "idiosyncratic",
-    "note": "Neither yields nor the dollar explain this one - look to flows, positioning or physical demand."
+    "channel": "haven demand",
+    "note": "Gold and the dollar rose together, which normally means flight-to-safety rather than rates. Haven bids historically fade within days unless the underlying event changes the policy outlook."
   },
   "cot": {
     "as_of": "2026-12-28",
@@ -398,49 +340,49 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "last": 7331.44,
-        "change_pct": -0.84,
-        "change_5d_pct": 0.18,
+        "last": 7265.61,
+        "change_pct": -0.9,
+        "change_5d_pct": -1.53,
         "kind": "risk"
       },
       {
         "symbol": "^NDX",
         "label": "Nasdaq 100",
-        "last": 27555.18,
-        "change_pct": -0.72,
-        "change_5d_pct": 0.1,
+        "last": 27264.36,
+        "change_pct": -1.06,
+        "change_5d_pct": -2.16,
         "kind": "risk"
       },
       {
         "symbol": "^DJI",
         "label": "Dow Jones",
-        "last": 49962.51,
-        "change_pct": -0.98,
-        "change_5d_pct": 0.36,
+        "last": 49520.78,
+        "change_pct": -0.88,
+        "change_5d_pct": -1.17,
         "kind": "risk"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "last": 2645.18,
-        "change_pct": -1.53,
-        "change_5d_pct": -1.18,
+        "last": 2621.44,
+        "change_pct": -0.9,
+        "change_5d_pct": -2.5,
         "kind": "risk"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "last": 18.04,
-        "change_pct": 7.25,
-        "change_5d_pct": 15.05,
+        "last": 17.69,
+        "change_pct": 5.17,
+        "change_5d_pct": 12.82,
         "kind": "fear"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "last": 10954.15,
-        "change_pct": 0.05,
-        "change_5d_pct": 1.41,
+        "last": 10960.3,
+        "change_pct": 0.11,
+        "change_5d_pct": 1.46,
         "kind": "risk"
       }
     ],
@@ -448,90 +390,90 @@
       {
         "symbol": "NVDA",
         "label": "Nvidia",
-        "last": 136.67,
-        "change_pct": -2.46,
-        "change_5d_pct": 1.29,
+        "last": 134.85,
+        "change_pct": -1.33,
+        "change_5d_pct": -4.23,
         "sector": "Technology",
         "kind": "cyclical"
       },
       {
         "symbol": "MSFT",
         "label": "Microsoft",
-        "last": 462.17,
-        "change_pct": 0.07,
-        "change_5d_pct": 0.71,
+        "last": 457.31,
+        "change_pct": -1.05,
+        "change_5d_pct": -0.63,
         "sector": "Technology",
         "kind": "cyclical"
       },
       {
         "symbol": "AMZN",
         "label": "Amazon",
-        "last": 271.84,
-        "change_pct": -0.78,
-        "change_5d_pct": -0.36,
+        "last": 270.02,
+        "change_pct": -0.67,
+        "change_5d_pct": -1.18,
         "sector": "Consumer discretionary",
         "kind": "cyclical"
       },
       {
         "symbol": "JPM",
         "label": "JPMorgan",
-        "last": 308.22,
+        "last": 305.29,
         "change_pct": -0.95,
-        "change_5d_pct": 0.23,
+        "change_5d_pct": -1.2,
         "sector": "Financials",
         "kind": "cyclical"
       },
       {
         "symbol": "CAT",
         "label": "Caterpillar",
-        "last": 574.12,
-        "change_pct": -1.69,
-        "change_5d_pct": -0.03,
+        "last": 567.74,
+        "change_pct": -1.11,
+        "change_5d_pct": -3.18,
         "sector": "Industrials",
         "kind": "cyclical"
       },
       {
         "symbol": "XOM",
         "label": "Exxon Mobil",
-        "last": 161.81,
-        "change_pct": -0.63,
-        "change_5d_pct": 1.98,
+        "last": 163.73,
+        "change_pct": 1.19,
+        "change_5d_pct": 2.86,
         "sector": "Energy",
         "kind": "energy"
       },
       {
         "symbol": "LLY",
         "label": "Eli Lilly",
-        "last": 1339.25,
-        "change_pct": -0.82,
-        "change_5d_pct": 1.33,
+        "last": 1326.73,
+        "change_pct": -0.93,
+        "change_5d_pct": -0.19,
         "sector": "Healthcare",
         "kind": "defensive"
       },
       {
         "symbol": "PG",
         "label": "Procter & Gamble",
-        "last": 173.85,
-        "change_pct": -0.83,
-        "change_5d_pct": -0.05,
+        "last": 172.63,
+        "change_pct": -0.7,
+        "change_5d_pct": -1.43,
         "sector": "Consumer staples",
         "kind": "defensive"
       },
       {
         "symbol": "NEM",
         "label": "Newmont",
-        "last": 104.77,
-        "change_pct": -1.5,
-        "change_5d_pct": -1.63,
+        "last": 105.95,
+        "change_pct": 1.13,
+        "change_5d_pct": -1.72,
         "sector": "Gold miners",
         "kind": "miner"
       },
       {
         "symbol": "GDX",
         "label": "Gold Miners ETF",
-        "last": 74.08,
-        "change_pct": -1.55,
-        "change_5d_pct": -2.59,
+        "last": 75.06,
+        "change_pct": 1.32,
+        "change_5d_pct": -2.75,
         "sector": "Gold miners",
         "kind": "miner"
       }
@@ -546,25 +488,113 @@
       "Industrials",
       "Technology"
     ],
-    "cyclical_avg": -1.16,
-    "defensive_avg": -0.82,
-    "miner_avg": -1.52,
-    "energy_avg": -0.63,
-    "spread": -0.34,
+    "cyclical_avg": -1.02,
+    "defensive_avg": -0.81,
+    "miner_avg": 1.23,
+    "energy_avg": 1.19,
+    "spread": -0.21,
     "appetite": "risk-off",
-    "appetite_note": "Defensives are outperforming cyclicals by 0.34pp with the VIX up 7.2%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.",
-    "miner_read": "Miners -1.52% while gold went +0.86% - a divergence. Worth noting rather than acting on: equity factors move miners too, so this is not automatically a signal about gold.",
+    "appetite_note": "Defensives are outperforming cyclicals by 0.21pp with the VIX up 5.2%. Risk-off tapes are usually gold-supportive, though the dollar competes for the same haven flow.",
+    "miner_read": "Miners +1.23% against gold +1.79% - about 0.7x leverage, confirming the move. Miners generally amplify gold, so this is the normal relationship.",
     "failed": []
   },
   "affairs": {
     "stories": [
       {
         "kind": "geopolitical",
+        "key": "trade_tariffs",
+        "title": "Trade and tariffs",
+        "easing": false,
+        "state": "escalating",
+        "detail": "Above its own baseline: 3 headlines against a normal of 0.8, and new language today (escalat). That is a change, not just continuing coverage.",
+        "chain": [
+          "Tariffs",
+          "Inflation impulse",
+          "Fed uncertainty",
+          "Gold"
+        ],
+        "drivers": {
+          "inflation": 1,
+          "growth": -1
+        },
+        "why": "Indirect but real. Tariffs are an inflation impulse and a growth drag at once, which is the hardest combination for the Fed and therefore raises uncertainty about the rate path.",
+        "counterweight": "Also dollar-positive in the short run, which works against gold. The net effect is genuinely ambiguous and often small.",
+        "duration": "Weeks, when it changes the inflation outlook. Announcement headlines alone rarely stick.",
+        "spoken": "tariffs and trade",
+        "spoken_why": "Tariffs raise prices and slow growth at the same time, which is the hardest combination for the Federal Reserve to answer.",
+        "link": "geo/trade_tariffs.html",
+        "rows": [
+          {
+            "key": "sp500",
+            "name": "S&P 500",
+            "expected": -1.1,
+            "expected_dir": "down",
+            "observed": -0.9,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "nasdaq",
+            "name": "Nasdaq 100",
+            "expected": -1.1,
+            "expected_dir": "down",
+            "observed": -1.06,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "copper",
+            "name": "Copper",
+            "expected": -0.65,
+            "expected_dir": "down",
+            "observed": 10.11,
+            "window": "last close",
+            "verdict": "not following",
+            "conflict": false
+          },
+          {
+            "key": "vix",
+            "name": "VIX",
+            "expected": 0.6,
+            "expected_dir": "up",
+            "observed": 5.17,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "gold",
+            "name": "Gold",
+            "expected": 0.45,
+            "expected_dir": "up",
+            "observed": 1.79,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "oil",
+            "name": "WTI crude",
+            "expected": -0.4,
+            "expected_dir": "down",
+            "observed": 5.91,
+            "window": "last close",
+            "verdict": "not following",
+            "conflict": true
+          }
+        ],
+        "read": "Broadly consistent, though Copper, WTI crude, Dollar index and 2 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "weight": 35
+      },
+      {
+        "kind": "geopolitical",
         "key": "us_iran",
         "title": "US / Israel \u2013 Iran",
         "easing": false,
         "state": "steady",
-        "detail": "5 headlines, which is about its normal of 28.8 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "detail": "8 headlines, which is about its normal of 30.5 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "chain": [
           "Escalation",
           "Oil supply risk",
@@ -587,7 +617,7 @@
             "name": "WTI crude",
             "expected": 1.5,
             "expected_dir": "up",
-            "observed": 5.7,
+            "observed": 5.91,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -597,8 +627,8 @@
             "name": "VIX",
             "expected": 1.05,
             "expected_dir": "up",
-            "observed": 2.38,
-            "window": "overnight",
+            "observed": 5.17,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -607,7 +637,7 @@
             "name": "Gold",
             "expected": 0.9,
             "expected_dir": "up",
-            "observed": 0.86,
+            "observed": 1.79,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -617,7 +647,7 @@
             "name": "S&P 500",
             "expected": -0.75,
             "expected_dir": "down",
-            "observed": -0.84,
+            "observed": -0.9,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -627,7 +657,7 @@
             "name": "Nasdaq 100",
             "expected": -0.65,
             "expected_dir": "down",
-            "observed": -0.72,
+            "observed": -1.06,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -637,14 +667,100 @@
             "name": "Silver",
             "expected": 0.65,
             "expected_dir": "up",
-            "observed": 4.81,
+            "observed": 5.38,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
           }
         ],
-        "read": "Prices are behaving as this story implies.",
-        "weight": 18
+        "read": "Broadly consistent, though US 10-year yield is not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "weight": 24
+      },
+      {
+        "kind": "geopolitical",
+        "key": "middle_east",
+        "title": "Wider Middle East",
+        "easing": false,
+        "state": "flaring",
+        "detail": "Above its own baseline: 4 headlines against a normal of 11.0. That is a change, not just continuing coverage.",
+        "chain": [
+          "Escalation",
+          "Haven demand",
+          "Gold"
+        ],
+        "drivers": {
+          "geopolitics": 1
+        },
+        "why": "Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region's conflicts rarely touch US rate expectations directly.",
+        "counterweight": "Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.",
+        "duration": "Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.",
+        "spoken": "the wider Middle East",
+        "spoken_why": "It moves gold on haven demand, but the effect fades fast because these headlines rarely touch US interest rates.",
+        "link": "geo/middle_east.html",
+        "rows": [
+          {
+            "key": "gold",
+            "name": "Gold",
+            "expected": 0.7,
+            "expected_dir": "up",
+            "observed": 1.79,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "vix",
+            "name": "VIX",
+            "expected": 0.65,
+            "expected_dir": "up",
+            "observed": 5.17,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "oil",
+            "name": "WTI crude",
+            "expected": 0.6,
+            "expected_dir": "up",
+            "observed": 5.91,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "sp500",
+            "name": "S&P 500",
+            "expected": -0.4,
+            "expected_dir": "down",
+            "observed": -0.9,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "nasdaq",
+            "name": "Nasdaq 100",
+            "expected": -0.4,
+            "expected_dir": "down",
+            "observed": -1.06,
+            "window": "last close",
+            "verdict": "consistent",
+            "conflict": false
+          },
+          {
+            "key": "us10y",
+            "name": "US 10-year yield",
+            "expected": -0.4,
+            "expected_dir": "down",
+            "observed": 2.85,
+            "window": "last close",
+            "verdict": "not following",
+            "conflict": false
+          }
+        ],
+        "read": "Broadly consistent, though US 10-year yield is not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "weight": 22
       },
       {
         "kind": "geopolitical",
@@ -652,7 +768,7 @@
         "title": "China / Taiwan",
         "easing": false,
         "state": "steady",
-        "detail": "5 headlines, which is about its normal of 18.4 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "detail": "3 headlines, which is about its normal of 18.4 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
         "chain": [
           "Blockade risk",
           "Supply chains",
@@ -675,7 +791,7 @@
             "name": "S&P 500",
             "expected": -1.2,
             "expected_dir": "down",
-            "observed": -0.84,
+            "observed": -0.9,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -685,7 +801,7 @@
             "name": "Nasdaq 100",
             "expected": -1.1,
             "expected_dir": "down",
-            "observed": -0.72,
+            "observed": -1.06,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -695,8 +811,8 @@
             "name": "VIX",
             "expected": 1.1,
             "expected_dir": "up",
-            "observed": 2.38,
-            "window": "overnight",
+            "observed": 5.17,
+            "window": "last close",
             "verdict": "consistent",
             "conflict": false
           },
@@ -705,9 +821,9 @@
             "name": "US 10-year yield",
             "expected": -1.0,
             "expected_dir": "down",
-            "observed": -0.16,
+            "observed": 2.85,
             "window": "last close",
-            "verdict": "consistent",
+            "verdict": "not following",
             "conflict": false
           },
           {
@@ -715,7 +831,7 @@
             "name": "Gold",
             "expected": 0.8,
             "expected_dir": "up",
-            "observed": 0.86,
+            "observed": 1.79,
             "window": "last close",
             "verdict": "consistent",
             "conflict": false
@@ -725,344 +841,34 @@
             "name": "Copper",
             "expected": -0.8,
             "expected_dir": "down",
-            "observed": 9.08,
+            "observed": 10.11,
             "window": "last close",
             "verdict": "not following",
             "conflict": false
           }
         ],
-        "read": "Broadly consistent, though Copper, Bitcoin, WTI crude and 2 others are not playing along. One asset out of line is usually its own story; several is a reason to doubt the read.",
+        "read": "Mostly not following - US 10-year yield, Copper, Bitcoin and 3 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.",
         "weight": 18
-      },
-      {
-        "kind": "geopolitical",
-        "key": "russia_nato",
-        "title": "Russia / Ukraine / NATO",
-        "easing": true,
-        "state": "de-escalating",
-        "detail": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
-        "chain": [
-          "Sanctions",
-          "Reserve diversification",
-          "Central bank buying",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": -1,
-          "supply_shock": -1
-        },
-        "why": "Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.",
-        "counterweight": "Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day's price action.",
-        "duration": "Headlines: days. The reserve-diversification effect: years, and it is arguably the single biggest reason gold has re-rated.",
-        "spoken": "Russia, Ukraine and NATO",
-        "spoken_why": "The day to day headlines are priced, but sanctions on reserves are why central banks keep buying gold.",
-        "link": "geo/russia_nato.html",
-        "rows": [
-          {
-            "key": "oil",
-            "name": "WTI crude",
-            "expected": -1.5,
-            "expected_dir": "down",
-            "observed": 5.7,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "vix",
-            "name": "VIX",
-            "expected": -1.05,
-            "expected_dir": "down",
-            "observed": 2.38,
-            "window": "overnight",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "gold",
-            "name": "Gold",
-            "expected": -0.9,
-            "expected_dir": "down",
-            "observed": 0.86,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "sp500",
-            "name": "S&P 500",
-            "expected": 0.75,
-            "expected_dir": "up",
-            "observed": -0.84,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "nasdaq",
-            "name": "Nasdaq 100",
-            "expected": 0.65,
-            "expected_dir": "up",
-            "observed": -0.72,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "silver",
-            "name": "Silver",
-            "expected": -0.65,
-            "expected_dir": "down",
-            "observed": 4.81,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          }
-        ],
-        "read": "Prices are not following this at all - either it is already priced, or the market disagrees that it matters.",
-        "weight": 18
-      },
-      {
-        "kind": "geopolitical",
-        "key": "middle_east",
-        "title": "Wider Middle East",
-        "easing": true,
-        "state": "de-escalating",
-        "detail": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
-        "chain": [
-          "Escalation",
-          "Haven demand",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": -1
-        },
-        "why": "Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region's conflicts rarely touch US rate expectations directly.",
-        "counterweight": "Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.",
-        "duration": "Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.",
-        "spoken": "the wider Middle East",
-        "spoken_why": "It moves gold on haven demand, but the effect fades fast because these headlines rarely touch US interest rates.",
-        "link": "geo/middle_east.html",
-        "rows": [
-          {
-            "key": "gold",
-            "name": "Gold",
-            "expected": -0.7,
-            "expected_dir": "down",
-            "observed": 0.86,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "vix",
-            "name": "VIX",
-            "expected": -0.65,
-            "expected_dir": "down",
-            "observed": 2.38,
-            "window": "overnight",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "oil",
-            "name": "WTI crude",
-            "expected": -0.6,
-            "expected_dir": "down",
-            "observed": 5.7,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "sp500",
-            "name": "S&P 500",
-            "expected": 0.4,
-            "expected_dir": "up",
-            "observed": -0.84,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "nasdaq",
-            "name": "Nasdaq 100",
-            "expected": 0.4,
-            "expected_dir": "up",
-            "observed": -0.72,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "us10y",
-            "name": "US 10-year yield",
-            "expected": 0.4,
-            "expected_dir": "up",
-            "observed": -0.16,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          }
-        ],
-        "read": "Prices are not following this at all - either it is already priced, or the market disagrees that it matters.",
-        "weight": 18
-      },
-      {
-        "kind": "theme",
-        "key": "fed_policy",
-        "title": "Fed policy and the rate path",
-        "state": "pushes it up",
-        "detail": null,
-        "chain": null,
-        "drivers": {
-          "rate_expectations": 1
-        },
-        "link": "drivers/rate_expectations.html",
-        "headlines": [
-          {
-            "source": "Yahoo Gold",
-            "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
-            "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html?.tsrc=rss",
-            "published": "2026-12-31T02:35:56+00:00",
-            "summary": "Investing.com-- Gold prices rose in Asian trading on Thursday after three consecutive sessions of losses, remaining under pressure from expectations of further U.S. interest rate hikes and a stronger dollar, putting it on track for its fourth straight monthly decline and biggest annual fall since 2013.",
-            "relevance": 16
-          },
-          {
-            "source": "Yahoo Gold",
-            "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows \u2014 Why  Fed Rate Hike Breather Could Be The Key",
-            "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key/cNdzBfmRaQC?.tsrc=rss",
-            "published": "2026-12-30T19:19:39+00:00",
-            "summary": "JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.",
-            "relevance": 10
-          }
-        ],
-        "rows": [
-          {
-            "key": "us10y",
-            "name": "US 10-year yield",
-            "expected": 0.9,
-            "expected_dir": "up",
-            "observed": -0.16,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "gold",
-            "name": "Gold",
-            "expected": -0.85,
-            "expected_dir": "down",
-            "observed": 0.86,
-            "window": "last close",
-            "verdict": "not following",
-            "conflict": false
-          },
-          {
-            "key": "nasdaq",
-            "name": "Nasdaq 100",
-            "expected": -0.85,
-            "expected_dir": "down",
-            "observed": -0.72,
-            "window": "last close",
-            "verdict": "consistent",
-            "conflict": false
-          },
-          {
-            "key": "usdjpy",
-            "name": "USD/JPY",
-            "expected": 0.85,
-            "expected_dir": "up",
-            "observed": 0.09,
-            "window": "overnight",
-            "verdict": "flat",
-            "conflict": false
-          },
-          {
-            "key": "dollar",
-            "name": "Dollar index",
-            "expected": 0.8,
-            "expected_dir": "up",
-            "observed": 0.16,
-            "window": "overnight",
-            "verdict": "consistent",
-            "conflict": false
-          },
-          {
-            "key": "eurusd",
-            "name": "EUR/USD",
-            "expected": -0.7,
-            "expected_dir": "down",
-            "observed": -0.18,
-            "window": "overnight",
-            "verdict": "consistent",
-            "conflict": false
-          }
-        ],
-        "read": "Mostly not following - US 10-year yield, Gold, Silver and 3 others are all going the other way. Either this is already in the price, or something bigger is driving the tape today.",
-        "weight": 12
       }
     ],
     "pending": [],
     "caveat": "Expected direction is derived from the driver model; observed is what prices have actually done. Many things move at once, so this is a consistency check rather than attribution."
   },
   "asia": {
-    "cutoff": "13:18",
+    "cutoff": "13:50",
     "moves": [
-      {
-        "key": "vix",
-        "name": "VIX",
-        "symbol": "^VIX",
-        "decimals": 2,
-        "open": 17.62,
-        "last": 18.04,
-        "high": 18.08,
-        "low": 17.54,
-        "change_pct": 2.38,
-        "range_pct": 3.06,
-        "position": 93,
-        "primary": false
-      },
       {
         "key": "bitcoin",
         "name": "Bitcoin",
         "symbol": "BTC-USD",
         "decimals": 0,
-        "open": 49948.0,
-        "last": 50869.0,
-        "high": 51643.0,
-        "low": 49902.0,
-        "change_pct": 1.84,
-        "range_pct": 3.49,
-        "position": 56,
-        "primary": false
-      },
-      {
-        "key": "eurusd",
-        "name": "EUR/USD",
-        "symbol": "EURUSD=X",
-        "decimals": 4,
-        "open": 1.06,
-        "last": 1.0581,
-        "high": 1.0612,
-        "low": 1.0562,
-        "change_pct": -0.18,
-        "range_pct": 0.48,
-        "position": 38,
-        "primary": false
-      },
-      {
-        "key": "dollar",
-        "name": "Dollar index",
-        "symbol": "DX-Y.NYB",
-        "decimals": 3,
-        "open": 106.951,
-        "last": 107.12,
-        "high": 107.323,
-        "low": 106.889,
-        "change_pct": 0.16,
-        "range_pct": 0.41,
-        "position": 53,
+        "open": 49316.0,
+        "last": 49501.0,
+        "high": 49595.0,
+        "low": 49038.0,
+        "change_pct": 0.38,
+        "range_pct": 1.13,
+        "position": 83,
         "primary": false
       },
       {
@@ -1070,13 +876,27 @@
         "name": "USD/JPY",
         "symbol": "USDJPY=X",
         "decimals": 3,
-        "open": 162.425,
-        "last": 162.568,
-        "high": 162.616,
-        "low": 162.211,
-        "change_pct": 0.09,
-        "range_pct": 0.25,
-        "position": 88,
+        "open": 162.864,
+        "last": 162.55,
+        "high": 162.864,
+        "low": 162.55,
+        "change_pct": -0.19,
+        "range_pct": 0.19,
+        "position": 0,
+        "primary": false
+      },
+      {
+        "key": "eurusd",
+        "name": "EUR/USD",
+        "symbol": "EURUSD=X",
+        "decimals": 4,
+        "open": 1.0552,
+        "last": 1.0552,
+        "high": 1.0552,
+        "low": 1.0552,
+        "change_pct": 0.0,
+        "range_pct": 0.0,
+        "position": 50,
         "primary": false
       }
     ],
@@ -1107,7 +927,7 @@
         "label": "ASX 200",
         "country": "Australia",
         "last": 8994.5,
-        "change_pct": -0.9
+        "change_pct": 0.0
       },
       {
         "symbol": "^KS11",
@@ -1128,22 +948,31 @@
         "previous": ""
       },
       {
-        "title": "Manufacturing PMI",
+        "title": "Bank Holiday",
         "currency": "CNY",
-        "local_time": "01:30",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "49.4",
-        "previous": "49.4"
+        "local_time": "00:01",
+        "impact": "Holiday",
+        "folder": "GREY",
+        "forecast": "",
+        "previous": ""
       },
       {
-        "title": "Non-Manufacturing PMI",
-        "currency": "CNY",
-        "local_time": "01:30",
-        "impact": "Low",
-        "folder": "YELLOW",
-        "forecast": "49.7",
-        "previous": "49.7"
+        "title": "Bank Holiday",
+        "currency": "NZD",
+        "local_time": "20:00",
+        "impact": "Holiday",
+        "folder": "GREY",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Bank Holiday",
+        "currency": "AUD",
+        "local_time": "21:00",
+        "impact": "Holiday",
+        "folder": "GREY",
+        "forecast": "",
+        "previous": ""
       }
     ],
     "skipped": [
@@ -1151,13 +980,15 @@
       "sp500",
       "nasdaq",
       "oil",
+      "dollar",
       "us10y",
       "silver",
-      "copper"
+      "copper",
+      "vix"
     ],
     "failed": [],
-    "read": "Asian equities are mixed, averaging -0.12% - no clear overnight lead for London. 3 minor Asian releases overnight, none of them the kind that reaches gold.",
-    "caveat": "Measured from 00:00 UK to 13:18. Tokyo closes around 07:00 UK and Hong Kong around 09:00, so this is a session finishing rather than one that has finished."
+    "read": "Asian equities are mixed, averaging +0.06% - no clear overnight lead for London. 4 minor Asian releases overnight, none of them the kind that reaches gold.",
+    "caveat": "Measured from 00:00 UK to 13:50. Tokyo closes around 07:00 UK and Hong Kong around 09:00, so this is a session finishing rather than one that has finished."
   },
   "board": [
     {
@@ -1166,10 +997,10 @@
       "symbol": "GC=F",
       "unit": "usd",
       "decimals": 2,
-      "last": 3564.0,
-      "change_pct": 0.86,
-      "change_5d_pct": -1.51,
-      "change_20d_pct": -3.14,
+      "last": 3596.7,
+      "change_pct": 1.79,
+      "change_5d_pct": -0.61,
+      "change_20d_pct": -2.25,
       "primary": true
     },
     {
@@ -1178,10 +1009,10 @@
       "symbol": "^GSPC",
       "unit": "index",
       "decimals": 2,
-      "last": 7331.44,
-      "change_pct": -0.84,
-      "change_5d_pct": 0.18,
-      "change_20d_pct": -0.98,
+      "last": 7265.61,
+      "change_pct": -0.9,
+      "change_5d_pct": -1.53,
+      "change_20d_pct": -1.83,
       "primary": false
     },
     {
@@ -1190,10 +1021,10 @@
       "symbol": "^NDX",
       "unit": "index",
       "decimals": 2,
-      "last": 27555.18,
-      "change_pct": -0.72,
-      "change_5d_pct": 0.1,
-      "change_20d_pct": 0.11,
+      "last": 27264.36,
+      "change_pct": -1.06,
+      "change_5d_pct": -2.16,
+      "change_20d_pct": -0.38,
       "primary": false
     },
     {
@@ -1202,10 +1033,10 @@
       "symbol": "CL=F",
       "unit": "usd",
       "decimals": 2,
-      "last": 80.71,
-      "change_pct": 5.7,
-      "change_5d_pct": -0.71,
-      "change_20d_pct": -7.22,
+      "last": 80.87,
+      "change_pct": 5.91,
+      "change_5d_pct": -0.52,
+      "change_20d_pct": -7.04,
       "primary": false
     },
     {
@@ -1214,10 +1045,10 @@
       "symbol": "DX-Y.NYB",
       "unit": "index",
       "decimals": 3,
-      "last": 107.114,
-      "change_pct": 0.11,
-      "change_5d_pct": 0.7,
-      "change_20d_pct": 2.17,
+      "last": 107.44,
+      "change_pct": 0.41,
+      "change_5d_pct": 1.01,
+      "change_20d_pct": 2.48,
       "primary": false
     },
     {
@@ -1226,10 +1057,10 @@
       "symbol": "^TNX",
       "unit": "pct",
       "decimals": 3,
-      "last": 5.056,
-      "change_pct": -0.16,
-      "change_5d_pct": 0.9,
-      "change_20d_pct": 0.04,
+      "last": 5.2,
+      "change_pct": 2.85,
+      "change_5d_pct": 3.42,
+      "change_20d_pct": 2.44,
       "primary": false
     },
     {
@@ -1238,10 +1069,10 @@
       "symbol": "SI=F",
       "unit": "usd",
       "decimals": 3,
-      "last": 42.21,
-      "change_pct": 4.81,
-      "change_5d_pct": 1.81,
-      "change_20d_pct": -4.58,
+      "last": 42.442,
+      "change_pct": 5.38,
+      "change_5d_pct": 2.37,
+      "change_20d_pct": -4.06,
       "primary": false
     },
     {
@@ -1250,10 +1081,10 @@
       "symbol": "HG=F",
       "unit": "usd",
       "decimals": 4,
-      "last": 5.9255,
-      "change_pct": 9.08,
-      "change_5d_pct": 9.51,
-      "change_20d_pct": 6.02,
+      "last": 5.9815,
+      "change_pct": 10.11,
+      "change_5d_pct": 10.54,
+      "change_20d_pct": 7.02,
       "primary": false
     },
     {
@@ -1262,10 +1093,10 @@
       "symbol": "BTC-USD",
       "unit": "usd",
       "decimals": 0,
-      "last": 50883.0,
-      "change_pct": 1.89,
-      "change_5d_pct": 3.22,
-      "change_20d_pct": 8.42,
+      "last": 49499.0,
+      "change_pct": 0.36,
+      "change_5d_pct": 0.53,
+      "change_20d_pct": 3.99,
       "primary": false
     },
     {
@@ -1274,10 +1105,10 @@
       "symbol": "EURUSD=X",
       "unit": "fx",
       "decimals": 4,
-      "last": 1.0581,
-      "change_pct": -0.45,
-      "change_5d_pct": -1.14,
-      "change_20d_pct": -2.56,
+      "last": 1.0552,
+      "change_pct": -0.43,
+      "change_5d_pct": -1.15,
+      "change_20d_pct": -2.69,
       "primary": false
     },
     {
@@ -1286,10 +1117,10 @@
       "symbol": "USDJPY=X",
       "unit": "fx",
       "decimals": 3,
-      "last": 162.583,
-      "change_pct": -0.09,
-      "change_5d_pct": 0.6,
-      "change_20d_pct": 1.17,
+      "last": 162.55,
+      "change_pct": 0.08,
+      "change_5d_pct": 0.46,
+      "change_20d_pct": 1.23,
       "primary": false
     },
     {
@@ -1298,10 +1129,10 @@
       "symbol": "^VIX",
       "unit": "index",
       "decimals": 2,
-      "last": 18.04,
-      "change_pct": 7.25,
-      "change_5d_pct": 15.05,
-      "change_20d_pct": -1.85,
+      "last": 17.69,
+      "change_pct": 5.17,
+      "change_5d_pct": 12.82,
+      "change_20d_pct": -3.75,
       "primary": false
     }
   ],
@@ -1324,155 +1155,155 @@
     "matrix": {
       "gold": {
         "gold": 1.0,
-        "sp500": 0.5,
-        "nasdaq": 0.48,
-        "oil": -0.33,
-        "dollar": -0.24,
-        "us10y": 0.09,
-        "silver": 0.9,
-        "copper": 0.57,
+        "sp500": 0.48,
+        "nasdaq": 0.46,
+        "oil": -0.3,
+        "dollar": -0.22,
+        "us10y": 0.14,
+        "silver": 0.91,
+        "copper": 0.6,
         "bitcoin": 0.11,
-        "eurusd": -0.12,
-        "usdjpy": 0.1,
+        "eurusd": -0.13,
+        "usdjpy": 0.08,
         "vix": -0.3
       },
       "sp500": {
-        "gold": 0.5,
+        "gold": 0.48,
         "sp500": 1.0,
         "nasdaq": 0.96,
-        "oil": -0.2,
-        "dollar": -0.01,
-        "us10y": 0.42,
-        "silver": 0.57,
-        "copper": 0.58,
+        "oil": -0.21,
+        "dollar": -0.02,
+        "us10y": 0.38,
+        "silver": 0.53,
+        "copper": 0.41,
         "bitcoin": 0.41,
         "eurusd": -0.17,
         "usdjpy": 0.06,
         "vix": -0.9
       },
       "nasdaq": {
-        "gold": 0.48,
+        "gold": 0.46,
         "sp500": 0.96,
         "nasdaq": 1.0,
-        "oil": -0.22,
-        "dollar": 0.12,
-        "us10y": 0.49,
-        "silver": 0.57,
-        "copper": 0.59,
+        "oil": -0.23,
+        "dollar": 0.11,
+        "us10y": 0.45,
+        "silver": 0.54,
+        "copper": 0.43,
         "bitcoin": 0.38,
-        "eurusd": -0.22,
-        "usdjpy": 0.09,
+        "eurusd": -0.21,
+        "usdjpy": 0.1,
         "vix": -0.88
       },
       "oil": {
-        "gold": -0.33,
-        "sp500": -0.2,
-        "nasdaq": -0.22,
+        "gold": -0.3,
+        "sp500": -0.21,
+        "nasdaq": -0.23,
         "oil": 1.0,
-        "dollar": 0.02,
-        "us10y": 0.15,
-        "silver": -0.21,
-        "copper": 0.08,
-        "bitcoin": 0.03,
-        "eurusd": 0.05,
-        "usdjpy": -0.03,
-        "vix": 0.27
+        "dollar": 0.05,
+        "us10y": 0.22,
+        "silver": -0.2,
+        "copper": 0.1,
+        "bitcoin": -0.03,
+        "eurusd": 0.06,
+        "usdjpy": -0.05,
+        "vix": 0.26
       },
       "dollar": {
-        "gold": -0.24,
-        "sp500": -0.01,
-        "nasdaq": 0.12,
-        "oil": 0.02,
+        "gold": -0.22,
+        "sp500": -0.02,
+        "nasdaq": 0.11,
+        "oil": 0.05,
         "dollar": 1.0,
-        "us10y": 0.38,
-        "silver": -0.15,
-        "copper": -0.02,
+        "us10y": 0.4,
+        "silver": -0.12,
+        "copper": 0.06,
         "bitcoin": -0.21,
-        "eurusd": 0.17,
+        "eurusd": 0.18,
         "usdjpy": -0.09,
         "vix": 0.01
       },
       "us10y": {
-        "gold": 0.09,
-        "sp500": 0.42,
-        "nasdaq": 0.49,
-        "oil": 0.15,
-        "dollar": 0.38,
+        "gold": 0.14,
+        "sp500": 0.38,
+        "nasdaq": 0.45,
+        "oil": 0.22,
+        "dollar": 0.4,
         "us10y": 1.0,
-        "silver": 0.23,
-        "copper": 0.37,
-        "bitcoin": 0.08,
-        "eurusd": -0.14,
-        "usdjpy": 0.28,
-        "vix": -0.38
+        "silver": 0.29,
+        "copper": 0.48,
+        "bitcoin": 0.07,
+        "eurusd": -0.15,
+        "usdjpy": 0.23,
+        "vix": -0.34
       },
       "silver": {
-        "gold": 0.9,
-        "sp500": 0.57,
-        "nasdaq": 0.57,
-        "oil": -0.21,
-        "dollar": -0.15,
-        "us10y": 0.23,
+        "gold": 0.91,
+        "sp500": 0.53,
+        "nasdaq": 0.54,
+        "oil": -0.2,
+        "dollar": -0.12,
+        "us10y": 0.29,
         "silver": 1.0,
         "copper": 0.73,
-        "bitcoin": 0.18,
-        "eurusd": -0.15,
-        "usdjpy": 0.16,
+        "bitcoin": 0.15,
+        "eurusd": -0.14,
+        "usdjpy": 0.14,
         "vix": -0.39
       },
       "copper": {
-        "gold": 0.57,
-        "sp500": 0.58,
-        "nasdaq": 0.59,
-        "oil": 0.08,
-        "dollar": -0.02,
-        "us10y": 0.37,
+        "gold": 0.6,
+        "sp500": 0.41,
+        "nasdaq": 0.43,
+        "oil": 0.1,
+        "dollar": 0.06,
+        "us10y": 0.48,
         "silver": 0.73,
         "copper": 1.0,
-        "bitcoin": 0.31,
-        "eurusd": -0.26,
-        "usdjpy": 0.13,
+        "bitcoin": 0.23,
+        "eurusd": -0.22,
+        "usdjpy": 0.1,
         "vix": -0.32
       },
       "bitcoin": {
         "gold": 0.11,
         "sp500": 0.41,
         "nasdaq": 0.38,
-        "oil": 0.03,
+        "oil": -0.03,
         "dollar": -0.21,
-        "us10y": 0.08,
-        "silver": 0.18,
-        "copper": 0.31,
+        "us10y": 0.07,
+        "silver": 0.15,
+        "copper": 0.23,
         "bitcoin": 1.0,
-        "eurusd": 0.04,
-        "usdjpy": -0.04,
-        "vix": -0.43
+        "eurusd": 0.05,
+        "usdjpy": -0.03,
+        "vix": -0.44
       },
       "eurusd": {
-        "gold": -0.12,
+        "gold": -0.13,
         "sp500": -0.17,
-        "nasdaq": -0.22,
-        "oil": 0.05,
-        "dollar": 0.17,
-        "us10y": -0.14,
-        "silver": -0.15,
-        "copper": -0.26,
-        "bitcoin": 0.04,
+        "nasdaq": -0.21,
+        "oil": 0.06,
+        "dollar": 0.18,
+        "us10y": -0.15,
+        "silver": -0.14,
+        "copper": -0.22,
+        "bitcoin": 0.05,
         "eurusd": 1.0,
-        "usdjpy": -0.4,
-        "vix": 0.17
+        "usdjpy": -0.41,
+        "vix": 0.18
       },
       "usdjpy": {
-        "gold": 0.1,
+        "gold": 0.08,
         "sp500": 0.06,
-        "nasdaq": 0.09,
-        "oil": -0.03,
+        "nasdaq": 0.1,
+        "oil": -0.05,
         "dollar": -0.09,
-        "us10y": 0.28,
-        "silver": 0.16,
-        "copper": 0.13,
-        "bitcoin": -0.04,
-        "eurusd": -0.4,
+        "us10y": 0.23,
+        "silver": 0.14,
+        "copper": 0.1,
+        "bitcoin": -0.03,
+        "eurusd": -0.41,
         "usdjpy": 1.0,
         "vix": -0.12
       },
@@ -1480,13 +1311,13 @@
         "gold": -0.3,
         "sp500": -0.9,
         "nasdaq": -0.88,
-        "oil": 0.27,
+        "oil": 0.26,
         "dollar": 0.01,
-        "us10y": -0.38,
+        "us10y": -0.34,
         "silver": -0.39,
         "copper": -0.32,
-        "bitcoin": -0.43,
-        "eurusd": 0.17,
+        "bitcoin": -0.44,
+        "eurusd": 0.18,
         "usdjpy": -0.12,
         "vix": 1.0
       }
@@ -1495,30 +1326,30 @@
       {
         "asset": "silver",
         "name": "Silver",
-        "corr": 0.9
+        "corr": 0.91
       },
       {
         "asset": "copper",
         "name": "Copper",
-        "corr": 0.57
+        "corr": 0.6
       },
       {
         "asset": "sp500",
         "name": "S&P 500",
-        "corr": 0.5
+        "corr": 0.48
       },
       {
         "asset": "nasdaq",
         "name": "Nasdaq 100",
-        "corr": 0.48
+        "corr": 0.46
       },
       {
         "asset": "oil",
         "name": "WTI crude",
-        "corr": -0.33
+        "corr": -0.3
       }
     ],
-    "regime": "Gold and the dollar are running at -0.24. The usual inverse link has weakened, which normally means something other than the currency is setting gold - haven flow or official buying. Against the S&P it is +0.50. Gold is trading WITH risk assets rather than against them, so it is behaving as a liquidity asset right now, not a hedge - do not rely on it to offset an equity drawdown while that holds."
+    "regime": "Gold and the dollar are running at -0.22. The usual inverse link has weakened, which normally means something other than the currency is setting gold - haven flow or official buying. Against the S&P it is +0.48. Gold is trading WITH risk assets rather than against them, so it is behaving as a liquidity asset right now, not a hedge - do not rely on it to offset an equity drawdown while that holds."
   },
   "coverage": {
     "rows": 269,
@@ -1527,1305 +1358,37 @@
     "days": 11
   },
   "geo": {
-    "points": 22,
-    "band": "BACKGROUND",
-    "note": "Standing tension, but at or near its usual level - largely in the price already.",
+    "points": 41,
+    "band": "ELEVATED",
+    "note": "Something has genuinely changed rather than simply continued. Expect headline-driven moves.",
     "flashpoints": [
-      {
-        "key": "us_iran",
-        "name": "US / Israel \u2013 Iran",
-        "weight": 10,
-        "state": "steady",
-        "headlines": 5,
-        "events": 4,
-        "severe": 4,
-        "elevated": 0,
-        "calming": 0,
-        "raw": 33.0,
-        "baseline": 28.75,
-        "mad": 19.27,
-        "baseline_days": 30,
-        "baseline_ready": true,
-        "days_active": 31,
-        "sigma": 0.22,
-        "sigma_volume": 0.22,
-        "novel_markers": [],
-        "markers": [
-          "assassinat",
-          "strike"
-        ],
-        "burst": false,
-        "points": 18,
-        "escalation": 5.1,
-        "backdrop": 18,
-        "chain": [
-          "Escalation",
-          "Oil supply risk",
-          "Real yields",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": 1,
-          "supply_shock": 1
-        },
-        "spoken": "Iran, and the US and Israel",
-        "spoken_why": "It reaches gold through three channels at once: the haven bid, lower real yields, and the risk to oil coming through the Strait of Hormuz.",
-        "history": [
-          {
-            "date": "2026-11-18",
-            "score": 29.5
-          },
-          {
-            "date": "2026-11-19",
-            "score": 45.0
-          },
-          {
-            "date": "2026-11-20",
-            "score": 48.0
-          },
-          {
-            "date": "2026-11-23",
-            "score": 16.5
-          },
-          {
-            "date": "2026-11-24",
-            "score": 7.0
-          },
-          {
-            "date": "2026-11-25",
-            "score": 13.0
-          },
-          {
-            "date": "2026-11-26",
-            "score": 13.0
-          },
-          {
-            "date": "2026-11-27",
-            "score": 28.0
-          },
-          {
-            "date": "2026-11-30",
-            "score": 37.5
-          },
-          {
-            "date": "2026-12-01",
-            "score": 36.5
-          },
-          {
-            "date": "2026-12-02",
-            "score": 15.0
-          },
-          {
-            "date": "2026-12-03",
-            "score": 21.5
-          },
-          {
-            "date": "2026-12-04",
-            "score": 40.0
-          },
-          {
-            "date": "2026-12-07",
-            "score": 34.5
-          },
-          {
-            "date": "2026-12-08",
-            "score": 40.5
-          },
-          {
-            "date": "2026-12-09",
-            "score": 56.5
-          },
-          {
-            "date": "2026-12-10",
-            "score": 19.5
-          },
-          {
-            "date": "2026-12-11",
-            "score": 9.0
-          },
-          {
-            "date": "2026-12-14",
-            "score": 39.5
-          },
-          {
-            "date": "2026-12-16",
-            "score": 23.0
-          },
-          {
-            "date": "2026-12-17",
-            "score": 11.5
-          },
-          {
-            "date": "2026-12-18",
-            "score": 25.0
-          },
-          {
-            "date": "2026-12-21",
-            "score": 53.0
-          },
-          {
-            "date": "2026-12-22",
-            "score": 68.0
-          },
-          {
-            "date": "2026-12-23",
-            "score": 62.5
-          },
-          {
-            "date": "2026-12-24",
-            "score": 11.5
-          },
-          {
-            "date": "2026-12-25",
-            "score": 5.0
-          },
-          {
-            "date": "2026-12-28",
-            "score": 11.5
-          },
-          {
-            "date": "2026-12-29",
-            "score": 33.0
-          },
-          {
-            "date": "2026-12-30",
-            "score": 33.0
-          },
-          {
-            "date": "2026-12-31",
-            "score": 33.0
-          }
-        ],
-        "why_gold": "The one flashpoint that hits gold through every channel at once. Safe-haven bid on the headline, Treasuries bid so nominal and real yields fall, and - uniquely - a credible threat to the Strait of Hormuz spikes crude, which lifts inflation expectations. Roughly a fifth of seaborne oil passes through that strait.",
-        "counterweight": "The dollar is also a haven, so risk-off bids the dollar too and cancels part of gold's gain. This is why some escalation days produce a far smaller gold move than the headlines imply.",
-        "typical_duration": "Days. Gold spikes on the exchange of fire and gives most of it back within a week unless the oil disruption is real and sustained, because only then does it reach the Fed's reaction function.",
-        "escalation_markers": "Direct state-on-state strikes rather than proxies; any interference with shipping in Hormuz; attacks on oil infrastructure; withdrawal from nuclear monitoring.",
-        "summary": "5 headlines, which is about its normal of 28.8 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
-        "top": [
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "BBC World",
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-31T12:33:17+00:00",
-            "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran",
-              "tehran"
-            ],
-            "esc_matched": [
-              "assassinat"
-            ],
-            "source": "Al Jazeera",
-            "title": "Tehran says scientists assassinated: Israel\u2019s history of killings in Iran",
-            "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-            "published": "2026-12-31T12:12:55+00:00",
-            "summary": "Assassinations mark the continuation of Israel\u2019s covert operations, alongside open conflict."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "Al Jazeera",
-            "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-            "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-            "published": "2026-12-31T08:39:21+00:00",
-            "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "CNBC World",
-            "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-            "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-            "published": "2026-12-31T13:02:21+00:00",
-            "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
-          }
-        ],
-        "all_headlines": [
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "CNBC World",
-            "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-            "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-            "published": "2026-12-31T13:02:21+00:00",
-            "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "BBC World",
-            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-31T12:33:17+00:00",
-            "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran",
-              "tehran"
-            ],
-            "esc_matched": [
-              "assassinat"
-            ],
-            "source": "Al Jazeera",
-            "title": "Tehran says scientists assassinated: Israel\u2019s history of killings in Iran",
-            "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-            "published": "2026-12-31T12:12:55+00:00",
-            "summary": "Assassinations mark the continuation of Israel\u2019s covert operations, alongside open conflict."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "background",
-            "score": 1.5,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [],
-            "source": "CNBC World",
-            "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-            "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-            "published": "2026-12-31T08:59:05+00:00",
-            "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk."
-          },
-          {
-            "flashpoint": "us_iran",
-            "flashpoint_name": "US / Israel \u2013 Iran",
-            "tier": "severe",
-            "score": 10.0,
-            "matched": [
-              "iran"
-            ],
-            "esc_matched": [
-              "strike"
-            ],
-            "source": "Al Jazeera",
-            "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-            "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-            "published": "2026-12-31T08:39:21+00:00",
-            "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations."
-          }
-        ]
-      },
-      {
-        "key": "china_taiwan",
-        "name": "China / Taiwan",
-        "weight": 8,
-        "state": "steady",
-        "headlines": 5,
-        "events": 5,
-        "severe": 1,
-        "elevated": 1,
-        "calming": 0,
-        "raw": 15.6,
-        "baseline": 18.4,
-        "mad": 8.6,
-        "baseline_days": 30,
-        "baseline_ready": true,
-        "days_active": 31,
-        "sigma": -0.33,
-        "sigma_volume": -0.33,
-        "novel_markers": [],
-        "markers": [
-          "blockade",
-          "deploy",
-          "strike"
-        ],
-        "burst": false,
-        "points": 18,
-        "escalation": 0.0,
-        "backdrop": 18,
-        "chain": [
-          "Blockade risk",
-          "Supply chains",
-          "Haven demand",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": 1,
-          "growth": -1
-        },
-        "spoken": "China and Taiwan",
-        "spoken_why": "Routine drills mean nothing, but a genuine blockade would be the largest single risk in this market.",
-        "history": [
-          {
-            "date": "2026-11-18",
-            "score": 13.2
-          },
-          {
-            "date": "2026-11-19",
-            "score": 17.6
-          },
-          {
-            "date": "2026-11-20",
-            "score": 12.0
-          },
-          {
-            "date": "2026-11-23",
-            "score": 19.6
-          },
-          {
-            "date": "2026-11-24",
-            "score": 17.6
-          },
-          {
-            "date": "2026-11-25",
-            "score": 25.6
-          },
-          {
-            "date": "2026-11-26",
-            "score": 19.2
-          },
-          {
-            "date": "2026-11-27",
-            "score": 22.8
-          },
-          {
-            "date": "2026-11-30",
-            "score": 8.4
-          },
-          {
-            "date": "2026-12-01",
-            "score": 12.8
-          },
-          {
-            "date": "2026-12-02",
-            "score": 7.2
-          },
-          {
-            "date": "2026-12-03",
-            "score": 4.18
-          },
-          {
-            "date": "2026-12-04",
-            "score": 13.2
-          },
-          {
-            "date": "2026-12-07",
-            "score": 21.2
-          },
-          {
-            "date": "2026-12-08",
-            "score": 36.0
-          },
-          {
-            "date": "2026-12-09",
-            "score": 29.6
-          },
-          {
-            "date": "2026-12-10",
-            "score": 13.2
-          },
-          {
-            "date": "2026-12-11",
-            "score": 32.8
-          },
-          {
-            "date": "2026-12-14",
-            "score": 19.6
-          },
-          {
-            "date": "2026-12-16",
-            "score": 21.2
-          },
-          {
-            "date": "2026-12-17",
-            "score": 38.4
-          },
-          {
-            "date": "2026-12-18",
-            "score": 23.2
-          },
-          {
-            "date": "2026-12-21",
-            "score": 24.4
-          },
-          {
-            "date": "2026-12-22",
-            "score": 17.2
-          },
-          {
-            "date": "2026-12-23",
-            "score": 4.8
-          },
-          {
-            "date": "2026-12-24",
-            "score": 2.4
-          },
-          {
-            "date": "2026-12-25",
-            "score": 11.6
-          },
-          {
-            "date": "2026-12-28",
-            "score": 13.2
-          },
-          {
-            "date": "2026-12-29",
-            "score": 25.2
-          },
-          {
-            "date": "2026-12-30",
-            "score": 36.4
-          },
-          {
-            "date": "2026-12-31",
-            "score": 15.6
-          }
-        ],
-        "why_gold": "Low frequency, very high severity. A genuine blockade or invasion scenario is the largest single tail risk in the gold market, because it would be a global supply-chain and reserve-currency event simultaneously.",
-        "counterweight": "Routine incursions and drills are so frequent they carry almost no information. Gold ignores them, correctly.",
-        "typical_duration": "Drills: nothing. A real blockade: a regime change in gold pricing, not a spike.",
-        "escalation_markers": "Quarantine or blockade language, live-fire exercises encircling the island, US carrier movements, or semiconductor export emergencies.",
-        "summary": "5 headlines, which is about its normal of 18.4 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
-        "top": [
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
-            "matched": [
-              "taiwan",
-              "blockade"
-            ],
-            "esc_matched": [
-              "strike",
-              "blockade"
-            ],
-            "source": "CNBC World",
-            "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-            "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-            "published": "2026-12-31T05:39:43+00:00",
-            "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [
-              "deploy"
-            ],
-            "source": "US Defense",
-            "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
-            "link": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/",
-            "published": "2026-12-29T16:57:51+00:00",
-            "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-            "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-30T10:28:38+00:00",
-            "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [],
-            "source": "CNBC World",
-            "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-            "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-            "published": "2026-12-30T10:13:40+00:00",
-            "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
-          }
-        ],
-        "all_headlines": [
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "severe",
-            "score": 8.0,
-            "matched": [
-              "taiwan",
-              "blockade"
-            ],
-            "esc_matched": [
-              "strike",
-              "blockade"
-            ],
-            "source": "CNBC World",
-            "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-            "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-            "published": "2026-12-31T05:39:43+00:00",
-            "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [],
-            "source": "State Dept",
-            "title": "Appointment of Jay Mens as Director of Policy Planning",
-            "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
-            "published": "2026-12-30T19:56:44+00:00",
-            "summary": "Office of the Spokesman Appointment of Jay Mens as Director of Policy Planning Media Note December 30, 2026"
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [],
-            "source": "BBC World",
-            "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-            "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-30T10:28:38+00:00",
-            "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [],
-            "source": "CNBC World",
-            "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-            "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-            "published": "2026-12-30T10:13:40+00:00",
-            "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
-          },
-          {
-            "flashpoint": "china_taiwan",
-            "flashpoint_name": "China / Taiwan",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "pla"
-            ],
-            "esc_matched": [
-              "deploy"
-            ],
-            "source": "US Defense",
-            "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
-            "link": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/",
-            "published": "2026-12-29T16:57:51+00:00",
-            "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime."
-          }
-        ]
-      },
-      {
-        "key": "russia_nato",
-        "name": "Russia / Ukraine / NATO",
-        "weight": 8,
-        "state": "de-escalating",
-        "headlines": 4,
-        "events": 4,
-        "severe": 0,
-        "elevated": 2,
-        "calming": 1,
-        "raw": 6.0,
-        "baseline": 24.49,
-        "mad": 14.69,
-        "baseline_days": 30,
-        "baseline_ready": true,
-        "days_active": 4,
-        "sigma": -1.26,
-        "sigma_volume": -1.26,
-        "novel_markers": [],
-        "markers": [
-          "ceasefire",
-          "drone",
-          "sanction",
-          "truce"
-        ],
-        "burst": false,
-        "points": 18,
-        "escalation": 0.0,
-        "backdrop": 18,
-        "chain": [
-          "Sanctions",
-          "Reserve diversification",
-          "Central bank buying",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": 1,
-          "supply_shock": 1
-        },
-        "spoken": "Russia, Ukraine and NATO",
-        "spoken_why": "The day to day headlines are priced, but sanctions on reserves are why central banks keep buying gold.",
-        "history": [
-          {
-            "date": "2026-11-17",
-            "score": 23.78
-          },
-          {
-            "date": "2026-11-18",
-            "score": 60.4
-          },
-          {
-            "date": "2026-11-19",
-            "score": 40.18
-          },
-          {
-            "date": "2026-11-20",
-            "score": 26.8
-          },
-          {
-            "date": "2026-11-23",
-            "score": 67.6
-          },
-          {
-            "date": "2026-11-24",
-            "score": 50.4
-          },
-          {
-            "date": "2026-11-25",
-            "score": 53.2
-          },
-          {
-            "date": "2026-11-26",
-            "score": 34.4
-          },
-          {
-            "date": "2026-11-27",
-            "score": 23.2
-          },
-          {
-            "date": "2026-12-01",
-            "score": 10.58
-          },
-          {
-            "date": "2026-12-02",
-            "score": 27.2
-          },
-          {
-            "date": "2026-12-03",
-            "score": 55.6
-          },
-          {
-            "date": "2026-12-04",
-            "score": 32.4
-          },
-          {
-            "date": "2026-12-07",
-            "score": 13.2
-          },
-          {
-            "date": "2026-12-08",
-            "score": 27.0
-          },
-          {
-            "date": "2026-12-09",
-            "score": 34.4
-          },
-          {
-            "date": "2026-12-10",
-            "score": 31.2
-          },
-          {
-            "date": "2026-12-11",
-            "score": 23.6
-          },
-          {
-            "date": "2026-12-14",
-            "score": -3.2
-          },
-          {
-            "date": "2026-12-16",
-            "score": 20.0
-          },
-          {
-            "date": "2026-12-17",
-            "score": 10.4
-          },
-          {
-            "date": "2026-12-18",
-            "score": 22.4
-          },
-          {
-            "date": "2026-12-21",
-            "score": 11.6
-          },
-          {
-            "date": "2026-12-22",
-            "score": 25.2
-          },
-          {
-            "date": "2026-12-23",
-            "score": 14.32
-          },
-          {
-            "date": "2026-12-24",
-            "score": 22.8
-          },
-          {
-            "date": "2026-12-25",
-            "score": -5.2
-          },
-          {
-            "date": "2026-12-28",
-            "score": 26.4
-          },
-          {
-            "date": "2026-12-29",
-            "score": 22.0
-          },
-          {
-            "date": "2026-12-30",
-            "score": 10.8
-          },
-          {
-            "date": "2026-12-31",
-            "score": 6.0
-          }
-        ],
-        "why_gold": "Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.",
-        "counterweight": "Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day's price action.",
-        "typical_duration": "Headlines: days. The reserve-diversification effect: years, and it is arguably the single biggest reason gold has re-rated.",
-        "escalation_markers": "Any Article 5 discussion, strikes on NATO territory, nuclear rhetoric or doctrine change, or new sanctions touching reserves or energy.",
-        "summary": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
-        "top": [
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "russia",
-              "russian",
-              "kyiv"
-            ],
-            "esc_matched": [
-              "drone"
-            ],
-            "source": "BBC World",
-            "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-            "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-30T13:02:34+00:00",
-            "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "russia"
-            ],
-            "esc_matched": [
-              "sanction"
-            ],
-            "source": "Al Jazeera",
-            "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-            "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-            "published": "2026-12-31T11:29:04+00:00",
-            "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "de_escalation",
-            "score": -3.2,
-            "matched": [
-              "russia",
-              "ukraine"
-            ],
-            "esc_matched": [
-              "ceasefire",
-              "truce"
-            ],
-            "source": "BBC World",
-            "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-31T11:25:36+00:00",
-            "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "russia",
-              "russian"
-            ],
-            "esc_matched": [],
-            "source": "CNBC World",
-            "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-            "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-            "published": "2026-12-30T16:35:48+00:00",
-            "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
-          }
-        ],
-        "all_headlines": [
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "russia"
-            ],
-            "esc_matched": [
-              "sanction"
-            ],
-            "source": "Al Jazeera",
-            "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-            "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-            "published": "2026-12-31T11:29:04+00:00",
-            "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "de_escalation",
-            "score": -3.2,
-            "matched": [
-              "russia",
-              "ukraine"
-            ],
-            "esc_matched": [
-              "ceasefire",
-              "truce"
-            ],
-            "source": "BBC World",
-            "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-31T11:25:36+00:00",
-            "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "background",
-            "score": 1.2,
-            "matched": [
-              "russia",
-              "russian"
-            ],
-            "esc_matched": [],
-            "source": "CNBC World",
-            "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-            "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-            "published": "2026-12-30T16:35:48+00:00",
-            "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
-          },
-          {
-            "flashpoint": "russia_nato",
-            "flashpoint_name": "Russia / Ukraine / NATO",
-            "tier": "elevated",
-            "score": 4.0,
-            "matched": [
-              "russia",
-              "russian",
-              "kyiv"
-            ],
-            "esc_matched": [
-              "drone"
-            ],
-            "source": "BBC World",
-            "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-            "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-            "published": "2026-12-30T13:02:34+00:00",
-            "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
-          }
-        ]
-      },
-      {
-        "key": "middle_east",
-        "name": "Wider Middle East",
-        "weight": 7,
-        "state": "de-escalating",
-        "headlines": 4,
-        "events": 4,
-        "severe": 0,
-        "elevated": 0,
-        "calming": 1,
-        "raw": 0.35,
-        "baseline": 12.07,
-        "mad": 8.56,
-        "baseline_days": 30,
-        "baseline_ready": true,
-        "days_active": 1,
-        "sigma": -1.37,
-        "sigma_volume": -1.37,
-        "novel_markers": [],
-        "markers": [
-          "withdraw"
-        ],
-        "burst": false,
-        "points": 18,
-        "escalation": 0.0,
-        "backdrop": 18,
-        "chain": [
-          "Escalation",
-          "Haven demand",
-          "Gold"
-        ],
-        "drivers": {
-          "geopolitics": 1
-        },
-        "spoken": "the wider Middle East",
-        "spoken_why": "It moves gold on haven demand, but the effect fades fast because these headlines rarely touch US interest rates.",
-        "history": [
-          {
-            "date": "2026-11-18",
-            "score": 16.8
-          },
-          {
-            "date": "2026-11-19",
-            "score": -0.7
-          },
-          {
-            "date": "2026-11-20",
-            "score": 6.3
-          },
-          {
-            "date": "2026-11-23",
-            "score": 13.65
-          },
-          {
-            "date": "2026-11-24",
-            "score": 8.05
-          },
-          {
-            "date": "2026-11-25",
-            "score": 37.1
-          },
-          {
-            "date": "2026-11-26",
-            "score": 9.1
-          },
-          {
-            "date": "2026-11-27",
-            "score": 20.65
-          },
-          {
-            "date": "2026-11-30",
-            "score": 9.1
-          },
-          {
-            "date": "2026-12-01",
-            "score": 24.15
-          },
-          {
-            "date": "2026-12-02",
-            "score": 42.7
-          },
-          {
-            "date": "2026-12-03",
-            "score": 18.2
-          },
-          {
-            "date": "2026-12-04",
-            "score": 6.65
-          },
-          {
-            "date": "2026-12-07",
-            "score": 8.75
-          },
-          {
-            "date": "2026-12-08",
-            "score": 11.9
-          },
-          {
-            "date": "2026-12-09",
-            "score": 8.4
-          },
-          {
-            "date": "2026-12-10",
-            "score": 7.7
-          },
-          {
-            "date": "2026-12-11",
-            "score": 6.3
-          },
-          {
-            "date": "2026-12-14",
-            "score": 4.2
-          },
-          {
-            "date": "2026-12-16",
-            "score": 18.2
-          },
-          {
-            "date": "2026-12-17",
-            "score": 30.1
-          },
-          {
-            "date": "2026-12-18",
-            "score": 18.9
-          },
-          {
-            "date": "2026-12-21",
-            "score": 12.25
-          },
-          {
-            "date": "2026-12-22",
-            "score": 6.3
-          },
-          {
-            "date": "2026-12-23",
-            "score": 10.15
-          },
-          {
-            "date": "2026-12-24",
-            "score": 13.65
-          },
-          {
-            "date": "2026-12-25",
-            "score": 17.15
-          },
-          {
-            "date": "2026-12-28",
-            "score": 18.55
-          },
-          {
-            "date": "2026-12-29",
-            "score": 20.65
-          },
-          {
-            "date": "2026-12-30",
-            "score": -0.7
-          },
-          {
-            "date": "2026-12-31",
-            "score": 0.35
-          }
-        ],
-        "why_gold": "Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region's conflicts rarely touch US rate expectations directly.",
-        "counterweight": "Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.",
-        "typical_duration": "Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.",
-        "escalation_markers": "Direct Iranian involvement, Red Sea shipping disruption, or US forces taking casualties.",
-        "summary": "Coverage is below its own normal and carrying de-escalation language. Any risk premium here should be fading.",
-        "top": [
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "de_escalation",
-            "score": -2.8,
-            "matched": [
-              "lebanon"
-            ],
-            "esc_matched": [
-              "withdraw"
-            ],
-            "source": "UN News",
-            "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-            "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-            "published": "2026-12-30T12:00:00+00:00",
-            "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;"
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel",
-              "gaza"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Turkish football fans set to unite at New Year\u2019s march for Gaza in Istanbul",
-            "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-            "published": "2026-12-31T12:29:02+00:00",
-            "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel&#039;s genocidal war on Gaza."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel",
-              "gaza"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Palestinians hope 2027 finally brings peace after years of Israel\u2019s war",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-            "published": "2026-12-31T09:51:41+00:00",
-            "summary": "After more than three years of Israel\u2019s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "hezbollah",
-              "lebanon"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Hezbollah protesters block roads near Lebanon\u2019s central bank",
-            "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-            "published": "2026-12-31T08:36:54+00:00",
-            "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government."
-          }
-        ],
-        "all_headlines": [
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel",
-              "gaza"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Turkish football fans set to unite at New Year\u2019s march for Gaza in Istanbul",
-            "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-            "published": "2026-12-31T12:29:02+00:00",
-            "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel&#039;s genocidal war on Gaza."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "israel",
-              "gaza"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Palestinians hope 2027 finally brings peace after years of Israel\u2019s war",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-            "published": "2026-12-31T09:51:41+00:00",
-            "summary": "After more than three years of Israel\u2019s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "background",
-            "score": 1.05,
-            "matched": [
-              "hezbollah",
-              "lebanon"
-            ],
-            "esc_matched": [],
-            "source": "Al Jazeera",
-            "title": "Hezbollah protesters block roads near Lebanon\u2019s central bank",
-            "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-            "published": "2026-12-31T08:36:54+00:00",
-            "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government."
-          },
-          {
-            "flashpoint": "middle_east",
-            "flashpoint_name": "Wider Middle East",
-            "tier": "de_escalation",
-            "score": -2.8,
-            "matched": [
-              "lebanon"
-            ],
-            "esc_matched": [
-              "withdraw"
-            ],
-            "source": "UN News",
-            "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-            "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-            "published": "2026-12-30T12:00:00+00:00",
-            "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;"
-          }
-        ]
-      },
       {
         "key": "trade_tariffs",
         "name": "Trade and tariffs",
         "weight": 5,
-        "state": "simmering",
-        "headlines": 1,
-        "events": 1,
+        "state": "escalating",
+        "headlines": 3,
+        "events": 2,
         "severe": 0,
-        "elevated": 0,
+        "elevated": 1,
         "calming": 0,
-        "raw": 0.75,
+        "raw": 3.63,
         "baseline": 0.75,
         "mad": 0.0,
         "baseline_days": 30,
         "baseline_ready": true,
-        "days_active": 2,
-        "sigma": 0.0,
-        "sigma_volume": 0.0,
-        "novel_markers": [],
-        "markers": [],
+        "days_active": 3,
+        "sigma": 3.28,
+        "sigma_volume": 2.88,
+        "novel_markers": [
+          "escalat"
+        ],
+        "markers": [
+          "escalat"
+        ],
         "burst": false,
-        "points": 1,
-        "escalation": 0.0,
+        "points": 35,
+        "escalation": 35.0,
         "backdrop": 0.8,
         "chain": [
           "Tariffs",
@@ -2840,10 +1403,6 @@
         "spoken": "tariffs and trade",
         "spoken_why": "Tariffs raise prices and slow growth at the same time, which is the hardest combination for the Federal Reserve to answer.",
         "history": [
-          {
-            "date": "2026-11-06",
-            "score": 0.75
-          },
           {
             "date": "2026-11-09",
             "score": 0.75
@@ -2963,14 +1522,36 @@
           {
             "date": "2026-12-31",
             "score": 0.75
+          },
+          {
+            "date": "2027-01-01",
+            "score": 3.63
           }
         ],
         "why_gold": "Indirect but real. Tariffs are an inflation impulse and a growth drag at once, which is the hardest combination for the Fed and therefore raises uncertainty about the rate path.",
         "counterweight": "Also dollar-positive in the short run, which works against gold. The net effect is genuinely ambiguous and often small.",
         "typical_duration": "Weeks, when it changes the inflation outlook. Announcement headlines alone rarely stick.",
         "escalation_markers": "Rates above expectations, retaliation, or extension to critical minerals and energy.",
-        "summary": "1 headlines against a normal of 0.8. Nothing that stands out from its own background.",
+        "summary": "Above its own baseline: 3 headlines against a normal of 0.8, and new language today (escalat). That is a change, not just continuing coverage.",
         "top": [
+          {
+            "flashpoint": "trade_tariffs",
+            "flashpoint_name": "Trade and tariffs",
+            "tier": "elevated",
+            "score": 2.5,
+            "matched": [
+              "tariff",
+              "trade war"
+            ],
+            "esc_matched": [
+              "escalat"
+            ],
+            "source": "BBC World",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T04:10:27+00:00",
+            "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+          },
           {
             "flashpoint": "trade_tariffs",
             "flashpoint_name": "Trade and tariffs",
@@ -2981,10 +1562,25 @@
             ],
             "esc_matched": [],
             "source": "CNBC World",
-            "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-            "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-            "published": "2026-12-31T13:11:15+00:00",
-            "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028."
+            "title": "Trump hikes Canada auto tariffs to 35%",
+            "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "published": "2026-12-31T23:22:08+00:00",
+            "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
+          },
+          {
+            "flashpoint": "trade_tariffs",
+            "flashpoint_name": "Trade and tariffs",
+            "tier": "background",
+            "score": 0.75,
+            "matched": [
+              "tariff"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+            "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+            "published": "2027-01-01T13:22:14+00:00",
+            "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions."
           }
         ],
         "all_headlines": [
@@ -2997,19 +1593,1361 @@
               "tariff"
             ],
             "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+            "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+            "published": "2027-01-01T13:22:14+00:00",
+            "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions."
+          },
+          {
+            "flashpoint": "trade_tariffs",
+            "flashpoint_name": "Trade and tariffs",
+            "tier": "elevated",
+            "score": 2.5,
+            "matched": [
+              "tariff",
+              "trade war"
+            ],
+            "esc_matched": [
+              "escalat"
+            ],
+            "source": "BBC World",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T04:10:27+00:00",
+            "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+          },
+          {
+            "flashpoint": "trade_tariffs",
+            "flashpoint_name": "Trade and tariffs",
+            "tier": "background",
+            "score": 0.75,
+            "matched": [
+              "tariff"
+            ],
+            "esc_matched": [],
             "source": "CNBC World",
-            "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-            "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-            "published": "2026-12-31T13:11:15+00:00",
-            "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028."
+            "title": "Trump hikes Canada auto tariffs to 35%",
+            "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "published": "2026-12-31T23:22:08+00:00",
+            "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
+          }
+        ]
+      },
+      {
+        "key": "us_iran",
+        "name": "US / Israel \u2013 Iran",
+        "weight": 10,
+        "state": "steady",
+        "headlines": 8,
+        "events": 8,
+        "severe": 4,
+        "elevated": 1,
+        "calming": 1,
+        "raw": 44.0,
+        "baseline": 30.5,
+        "mad": 21.13,
+        "baseline_days": 30,
+        "baseline_ready": true,
+        "days_active": 31,
+        "sigma": 1.04,
+        "sigma_volume": 0.64,
+        "novel_markers": [
+          "ceasefire"
+        ],
+        "markers": [
+          "ceasefire",
+          "deploy",
+          "strike"
+        ],
+        "burst": false,
+        "points": 24,
+        "escalation": 24.2,
+        "backdrop": 18,
+        "chain": [
+          "Escalation",
+          "Oil supply risk",
+          "Real yields",
+          "Gold"
+        ],
+        "drivers": {
+          "geopolitics": 1,
+          "supply_shock": 1
+        },
+        "spoken": "Iran, and the US and Israel",
+        "spoken_why": "It reaches gold through three channels at once: the haven bid, lower real yields, and the risk to oil coming through the Strait of Hormuz.",
+        "history": [
+          {
+            "date": "2026-11-19",
+            "score": 45.0
+          },
+          {
+            "date": "2026-11-20",
+            "score": 48.0
+          },
+          {
+            "date": "2026-11-23",
+            "score": 16.5
+          },
+          {
+            "date": "2026-11-24",
+            "score": 7.0
+          },
+          {
+            "date": "2026-11-25",
+            "score": 13.0
+          },
+          {
+            "date": "2026-11-26",
+            "score": 13.0
+          },
+          {
+            "date": "2026-11-27",
+            "score": 28.0
+          },
+          {
+            "date": "2026-11-30",
+            "score": 37.5
+          },
+          {
+            "date": "2026-12-01",
+            "score": 36.5
+          },
+          {
+            "date": "2026-12-02",
+            "score": 15.0
+          },
+          {
+            "date": "2026-12-03",
+            "score": 21.5
+          },
+          {
+            "date": "2026-12-04",
+            "score": 40.0
+          },
+          {
+            "date": "2026-12-07",
+            "score": 34.5
+          },
+          {
+            "date": "2026-12-08",
+            "score": 40.5
+          },
+          {
+            "date": "2026-12-09",
+            "score": 56.5
+          },
+          {
+            "date": "2026-12-10",
+            "score": 19.5
+          },
+          {
+            "date": "2026-12-11",
+            "score": 9.0
+          },
+          {
+            "date": "2026-12-14",
+            "score": 39.5
+          },
+          {
+            "date": "2026-12-16",
+            "score": 23.0
+          },
+          {
+            "date": "2026-12-17",
+            "score": 11.5
+          },
+          {
+            "date": "2026-12-18",
+            "score": 25.0
+          },
+          {
+            "date": "2026-12-21",
+            "score": 53.0
+          },
+          {
+            "date": "2026-12-22",
+            "score": 68.0
+          },
+          {
+            "date": "2026-12-23",
+            "score": 62.5
+          },
+          {
+            "date": "2026-12-24",
+            "score": 11.5
+          },
+          {
+            "date": "2026-12-25",
+            "score": 5.0
+          },
+          {
+            "date": "2026-12-28",
+            "score": 11.5
+          },
+          {
+            "date": "2026-12-29",
+            "score": 33.0
+          },
+          {
+            "date": "2026-12-30",
+            "score": 33.0
+          },
+          {
+            "date": "2026-12-31",
+            "score": 33.0
+          },
+          {
+            "date": "2027-01-01",
+            "score": 44.0
+          }
+        ],
+        "why_gold": "The one flashpoint that hits gold through every channel at once. Safe-haven bid on the headline, Treasuries bid so nominal and real yields fall, and - uniquely - a credible threat to the Strait of Hormuz spikes crude, which lifts inflation expectations. Roughly a fifth of seaborne oil passes through that strait.",
+        "counterweight": "The dollar is also a haven, so risk-off bids the dollar too and cancels part of gold's gain. This is why some escalation days produce a far smaller gold move than the headlines imply.",
+        "typical_duration": "Days. Gold spikes on the exchange of fire and gives most of it back within a week unless the oil disruption is real and sustained, because only then does it reach the Fed's reaction function.",
+        "escalation_markers": "Direct state-on-state strikes rather than proxies; any interference with shipping in Hormuz; attacks on oil infrastructure; withdrawal from nuclear monitoring.",
+        "summary": "8 headlines, which is about its normal of 30.5 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "top": [
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran",
+              "tehran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "BBC World",
+            "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+            "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T06:13:43+00:00",
+            "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "BBC World",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-31T12:33:17+00:00",
+            "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "Al Jazeera",
+            "title": "Iran to host meeting with five regional countries: Why it matters",
+            "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+            "published": "2027-01-01T13:20:02+00:00",
+            "summary": "Qatar\u2019s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "CNBC World",
+            "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+            "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+            "published": "2026-12-31T20:07:56+00:00",
+            "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+          }
+        ],
+        "all_headlines": [
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "Al Jazeera",
+            "title": "Iran to host meeting with five regional countries: Why it matters",
+            "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+            "published": "2027-01-01T13:20:02+00:00",
+            "summary": "Qatar\u2019s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "background",
+            "score": 1.5,
+            "matched": [
+              "iran",
+              "tehran"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Iran to host foreign ministers of five nations for regional security talks",
+            "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+            "published": "2027-01-01T08:07:19+00:00",
+            "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "de_escalation",
+            "score": -4.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "ceasefire"
+            ],
+            "source": "CNBC World",
+            "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+            "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+            "published": "2027-01-01T08:05:30+00:00",
+            "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027"
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran",
+              "tehran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "BBC World",
+            "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+            "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T06:13:43+00:00",
+            "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "background",
+            "score": 1.5,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+            "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+            "published": "2026-12-31T21:09:58+00:00",
+            "summary": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "CNBC World",
+            "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+            "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+            "published": "2026-12-31T20:07:56+00:00",
+            "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "elevated",
+            "score": 5.0,
+            "matched": [
+              "houthi"
+            ],
+            "esc_matched": [
+              "deploy"
+            ],
+            "source": "CNBC World",
+            "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+            "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+            "published": "2026-12-31T17:45:33+00:00",
+            "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement."
+          },
+          {
+            "flashpoint": "us_iran",
+            "flashpoint_name": "US / Israel \u2013 Iran",
+            "tier": "severe",
+            "score": 10.0,
+            "matched": [
+              "iran"
+            ],
+            "esc_matched": [
+              "strike"
+            ],
+            "source": "BBC World",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-31T12:33:17+00:00",
+            "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+          }
+        ]
+      },
+      {
+        "key": "middle_east",
+        "name": "Wider Middle East",
+        "weight": 7,
+        "state": "flaring",
+        "headlines": 4,
+        "events": 4,
+        "severe": 3,
+        "elevated": 0,
+        "calming": 0,
+        "raw": 22.05,
+        "baseline": 11.03,
+        "mad": 8.04,
+        "baseline_days": 30,
+        "baseline_ready": true,
+        "days_active": 2,
+        "sigma": 1.37,
+        "sigma_volume": 1.37,
+        "novel_markers": [],
+        "markers": [
+          "attack",
+          "killed",
+          "strike"
+        ],
+        "burst": false,
+        "points": 22,
+        "escalation": 22.4,
+        "backdrop": 17.0,
+        "chain": [
+          "Escalation",
+          "Haven demand",
+          "Gold"
+        ],
+        "drivers": {
+          "geopolitics": 1
+        },
+        "spoken": "the wider Middle East",
+        "spoken_why": "It moves gold on haven demand, but the effect fades fast because these headlines rarely touch US interest rates.",
+        "history": [
+          {
+            "date": "2026-11-19",
+            "score": -0.7
+          },
+          {
+            "date": "2026-11-20",
+            "score": 6.3
+          },
+          {
+            "date": "2026-11-23",
+            "score": 13.65
+          },
+          {
+            "date": "2026-11-24",
+            "score": 8.05
+          },
+          {
+            "date": "2026-11-25",
+            "score": 37.1
+          },
+          {
+            "date": "2026-11-26",
+            "score": 9.1
+          },
+          {
+            "date": "2026-11-27",
+            "score": 20.65
+          },
+          {
+            "date": "2026-11-30",
+            "score": 9.1
+          },
+          {
+            "date": "2026-12-01",
+            "score": 24.15
+          },
+          {
+            "date": "2026-12-02",
+            "score": 42.7
+          },
+          {
+            "date": "2026-12-03",
+            "score": 18.2
+          },
+          {
+            "date": "2026-12-04",
+            "score": 6.65
+          },
+          {
+            "date": "2026-12-07",
+            "score": 8.75
+          },
+          {
+            "date": "2026-12-08",
+            "score": 11.9
+          },
+          {
+            "date": "2026-12-09",
+            "score": 8.4
+          },
+          {
+            "date": "2026-12-10",
+            "score": 7.7
+          },
+          {
+            "date": "2026-12-11",
+            "score": 6.3
+          },
+          {
+            "date": "2026-12-14",
+            "score": 4.2
+          },
+          {
+            "date": "2026-12-16",
+            "score": 18.2
+          },
+          {
+            "date": "2026-12-17",
+            "score": 30.1
+          },
+          {
+            "date": "2026-12-18",
+            "score": 18.9
+          },
+          {
+            "date": "2026-12-21",
+            "score": 12.25
+          },
+          {
+            "date": "2026-12-22",
+            "score": 6.3
+          },
+          {
+            "date": "2026-12-23",
+            "score": 10.15
+          },
+          {
+            "date": "2026-12-24",
+            "score": 13.65
+          },
+          {
+            "date": "2026-12-25",
+            "score": 17.15
+          },
+          {
+            "date": "2026-12-28",
+            "score": 18.55
+          },
+          {
+            "date": "2026-12-29",
+            "score": 20.65
+          },
+          {
+            "date": "2026-12-30",
+            "score": -0.7
+          },
+          {
+            "date": "2026-12-31",
+            "score": 0.35
+          },
+          {
+            "date": "2027-01-01",
+            "score": 22.05
+          }
+        ],
+        "why_gold": "Haven demand, mostly. Moves gold hard on the first day of a genuine escalation and then fades, because the region's conflicts rarely touch US rate expectations directly.",
+        "counterweight": "Heavily discounted by markets through repetition - a headline that would have moved gold $40 in the first month of a conflict moves it $5 in the ninth.",
+        "typical_duration": "Hours to days. The shortest-lived of the major flashpoints unless it pulls Iran in directly.",
+        "escalation_markers": "Direct Iranian involvement, Red Sea shipping disruption, or US forces taking casualties.",
+        "summary": "Above its own baseline: 4 headlines against a normal of 11.0. That is a change, not just continuing coverage.",
+        "top": [
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "strike",
+              "attack"
+            ],
+            "source": "BBC World",
+            "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T11:03:29+00:00",
+            "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "attack",
+              "killed"
+            ],
+            "source": "Al Jazeera",
+            "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+            "published": "2027-01-01T12:54:02+00:00",
+            "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "attack"
+            ],
+            "source": "Al Jazeera",
+            "title": "Israeli attacks in Gaza kill 15, including two children",
+            "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+            "published": "2027-01-01T08:36:29+00:00",
+            "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "background",
+            "score": 1.05,
+            "matched": [
+              "israel"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Eisenkot is carrying on Netanyahu\u2019s settlement project",
+            "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+            "published": "2027-01-01T07:10:41+00:00",
+            "summary": "Israel\u2019s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians."
+          }
+        ],
+        "all_headlines": [
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "attack",
+              "killed"
+            ],
+            "source": "Al Jazeera",
+            "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+            "published": "2027-01-01T12:54:02+00:00",
+            "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "strike",
+              "attack"
+            ],
+            "source": "BBC World",
+            "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "published": "2027-01-01T11:03:29+00:00",
+            "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "severe",
+            "score": 7.0,
+            "matched": [
+              "israel",
+              "gaza"
+            ],
+            "esc_matched": [
+              "attack"
+            ],
+            "source": "Al Jazeera",
+            "title": "Israeli attacks in Gaza kill 15, including two children",
+            "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+            "published": "2027-01-01T08:36:29+00:00",
+            "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent."
+          },
+          {
+            "flashpoint": "middle_east",
+            "flashpoint_name": "Wider Middle East",
+            "tier": "background",
+            "score": 1.05,
+            "matched": [
+              "israel"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Eisenkot is carrying on Netanyahu\u2019s settlement project",
+            "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+            "published": "2027-01-01T07:10:41+00:00",
+            "summary": "Israel\u2019s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians."
+          }
+        ]
+      },
+      {
+        "key": "china_taiwan",
+        "name": "China / Taiwan",
+        "weight": 8,
+        "state": "steady",
+        "headlines": 3,
+        "events": 3,
+        "severe": 1,
+        "elevated": 0,
+        "calming": 0,
+        "raw": 10.4,
+        "baseline": 18.4,
+        "mad": 8.6,
+        "baseline_days": 30,
+        "baseline_ready": true,
+        "days_active": 31,
+        "sigma": -0.93,
+        "sigma_volume": -0.93,
+        "novel_markers": [],
+        "markers": [
+          "blockade",
+          "strike"
+        ],
+        "burst": false,
+        "points": 18,
+        "escalation": 0.0,
+        "backdrop": 18,
+        "chain": [
+          "Blockade risk",
+          "Supply chains",
+          "Haven demand",
+          "Gold"
+        ],
+        "drivers": {
+          "geopolitics": 1,
+          "growth": -1
+        },
+        "spoken": "China and Taiwan",
+        "spoken_why": "Routine drills mean nothing, but a genuine blockade would be the largest single risk in this market.",
+        "history": [
+          {
+            "date": "2026-11-19",
+            "score": 17.6
+          },
+          {
+            "date": "2026-11-20",
+            "score": 12.0
+          },
+          {
+            "date": "2026-11-23",
+            "score": 19.6
+          },
+          {
+            "date": "2026-11-24",
+            "score": 17.6
+          },
+          {
+            "date": "2026-11-25",
+            "score": 25.6
+          },
+          {
+            "date": "2026-11-26",
+            "score": 19.2
+          },
+          {
+            "date": "2026-11-27",
+            "score": 22.8
+          },
+          {
+            "date": "2026-11-30",
+            "score": 8.4
+          },
+          {
+            "date": "2026-12-01",
+            "score": 12.8
+          },
+          {
+            "date": "2026-12-02",
+            "score": 7.2
+          },
+          {
+            "date": "2026-12-03",
+            "score": 4.18
+          },
+          {
+            "date": "2026-12-04",
+            "score": 13.2
+          },
+          {
+            "date": "2026-12-07",
+            "score": 21.2
+          },
+          {
+            "date": "2026-12-08",
+            "score": 36.0
+          },
+          {
+            "date": "2026-12-09",
+            "score": 29.6
+          },
+          {
+            "date": "2026-12-10",
+            "score": 13.2
+          },
+          {
+            "date": "2026-12-11",
+            "score": 32.8
+          },
+          {
+            "date": "2026-12-14",
+            "score": 19.6
+          },
+          {
+            "date": "2026-12-16",
+            "score": 21.2
+          },
+          {
+            "date": "2026-12-17",
+            "score": 38.4
+          },
+          {
+            "date": "2026-12-18",
+            "score": 23.2
+          },
+          {
+            "date": "2026-12-21",
+            "score": 24.4
+          },
+          {
+            "date": "2026-12-22",
+            "score": 17.2
+          },
+          {
+            "date": "2026-12-23",
+            "score": 4.8
+          },
+          {
+            "date": "2026-12-24",
+            "score": 2.4
+          },
+          {
+            "date": "2026-12-25",
+            "score": 11.6
+          },
+          {
+            "date": "2026-12-28",
+            "score": 13.2
+          },
+          {
+            "date": "2026-12-29",
+            "score": 25.2
+          },
+          {
+            "date": "2026-12-30",
+            "score": 36.4
+          },
+          {
+            "date": "2026-12-31",
+            "score": 15.6
+          },
+          {
+            "date": "2027-01-01",
+            "score": 10.4
+          }
+        ],
+        "why_gold": "Low frequency, very high severity. A genuine blockade or invasion scenario is the largest single tail risk in the gold market, because it would be a global supply-chain and reserve-currency event simultaneously.",
+        "counterweight": "Routine incursions and drills are so frequent they carry almost no information. Gold ignores them, correctly.",
+        "typical_duration": "Drills: nothing. A real blockade: a regime change in gold pricing, not a spike.",
+        "escalation_markers": "Quarantine or blockade language, live-fire exercises encircling the island, US carrier movements, or semiconductor export emergencies.",
+        "summary": "3 headlines, which is about its normal of 18.4 after 30 days running. Continuing coverage rather than escalation - gold has priced this.",
+        "top": [
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "severe",
+            "score": 8.0,
+            "matched": [
+              "taiwan",
+              "blockade"
+            ],
+            "esc_matched": [
+              "strike",
+              "blockade"
+            ],
+            "source": "CNBC World",
+            "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+            "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+            "published": "2026-12-31T17:03:21+00:00",
+            "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+            "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+            "published": "2027-01-01T11:15:34+00:00",
+            "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "State Dept",
+            "title": "Appointment of Jay Mens as Director of Policy Planning",
+            "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+            "published": "2026-12-30T19:56:44+00:00",
+            "summary": "Office of the Spokesman Appointment of Jay Mens as Director of Policy Planning Media Note December 30, 2026"
+          }
+        ],
+        "all_headlines": [
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "Al Jazeera",
+            "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+            "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+            "published": "2027-01-01T11:15:34+00:00",
+            "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "severe",
+            "score": 8.0,
+            "matched": [
+              "taiwan",
+              "blockade"
+            ],
+            "esc_matched": [
+              "strike",
+              "blockade"
+            ],
+            "source": "CNBC World",
+            "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+            "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+            "published": "2026-12-31T17:03:21+00:00",
+            "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
+          },
+          {
+            "flashpoint": "china_taiwan",
+            "flashpoint_name": "China / Taiwan",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "pla"
+            ],
+            "esc_matched": [],
+            "source": "State Dept",
+            "title": "Appointment of Jay Mens as Director of Policy Planning",
+            "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+            "published": "2026-12-30T19:56:44+00:00",
+            "summary": "Office of the Spokesman Appointment of Jay Mens as Director of Policy Planning Media Note December 30, 2026"
+          }
+        ]
+      },
+      {
+        "key": "russia_nato",
+        "name": "Russia / Ukraine / NATO",
+        "weight": 8,
+        "state": "quiet",
+        "headlines": 4,
+        "events": 4,
+        "severe": 0,
+        "elevated": 0,
+        "calming": 3,
+        "raw": -8.4,
+        "baseline": 24.4,
+        "mad": 14.89,
+        "baseline_days": 30,
+        "baseline_ready": true,
+        "days_active": 4,
+        "sigma": -2.2,
+        "sigma_volume": -2.2,
+        "novel_markers": [],
+        "markers": [
+          "ceasefire",
+          "truce"
+        ],
+        "burst": false,
+        "points": 18,
+        "escalation": 0.0,
+        "backdrop": 18,
+        "chain": [
+          "Sanctions",
+          "Reserve diversification",
+          "Central bank buying",
+          "Gold"
+        ],
+        "drivers": {
+          "geopolitics": 1,
+          "supply_shock": 1
+        },
+        "spoken": "Russia, Ukraine and NATO",
+        "spoken_why": "The day to day headlines are priced, but sanctions on reserves are why central banks keep buying gold.",
+        "history": [
+          {
+            "date": "2026-11-18",
+            "score": 60.4
+          },
+          {
+            "date": "2026-11-19",
+            "score": 40.18
+          },
+          {
+            "date": "2026-11-20",
+            "score": 26.8
+          },
+          {
+            "date": "2026-11-23",
+            "score": 67.6
+          },
+          {
+            "date": "2026-11-24",
+            "score": 50.4
+          },
+          {
+            "date": "2026-11-25",
+            "score": 53.2
+          },
+          {
+            "date": "2026-11-26",
+            "score": 34.4
+          },
+          {
+            "date": "2026-11-27",
+            "score": 23.2
+          },
+          {
+            "date": "2026-12-01",
+            "score": 10.58
+          },
+          {
+            "date": "2026-12-02",
+            "score": 27.2
+          },
+          {
+            "date": "2026-12-03",
+            "score": 55.6
+          },
+          {
+            "date": "2026-12-04",
+            "score": 32.4
+          },
+          {
+            "date": "2026-12-07",
+            "score": 13.2
+          },
+          {
+            "date": "2026-12-08",
+            "score": 27.0
+          },
+          {
+            "date": "2026-12-09",
+            "score": 34.4
+          },
+          {
+            "date": "2026-12-10",
+            "score": 31.2
+          },
+          {
+            "date": "2026-12-11",
+            "score": 23.6
+          },
+          {
+            "date": "2026-12-14",
+            "score": -3.2
+          },
+          {
+            "date": "2026-12-16",
+            "score": 20.0
+          },
+          {
+            "date": "2026-12-17",
+            "score": 10.4
+          },
+          {
+            "date": "2026-12-18",
+            "score": 22.4
+          },
+          {
+            "date": "2026-12-21",
+            "score": 11.6
+          },
+          {
+            "date": "2026-12-22",
+            "score": 25.2
+          },
+          {
+            "date": "2026-12-23",
+            "score": 14.32
+          },
+          {
+            "date": "2026-12-24",
+            "score": 22.8
+          },
+          {
+            "date": "2026-12-25",
+            "score": -5.2
+          },
+          {
+            "date": "2026-12-28",
+            "score": 26.4
+          },
+          {
+            "date": "2026-12-29",
+            "score": 22.0
+          },
+          {
+            "date": "2026-12-30",
+            "score": 10.8
+          },
+          {
+            "date": "2026-12-31",
+            "score": 6.0
+          },
+          {
+            "date": "2027-01-01",
+            "score": -8.4
+          }
+        ],
+        "why_gold": "Two channels: haven demand, and the structural one - sanctions on Russian reserves in 2022 taught central banks that dollar reserves can be frozen, which is a large part of why official-sector gold buying has been so persistent since.",
+        "counterweight": "Day-to-day headlines are largely priced. The structural bid shows up in central bank demand data, not in a day's price action.",
+        "typical_duration": "Headlines: days. The reserve-diversification effect: years, and it is arguably the single biggest reason gold has re-rated.",
+        "escalation_markers": "Any Article 5 discussion, strikes on NATO territory, nuclear rhetoric or doctrine change, or new sanctions touching reserves or energy.",
+        "summary": "Nothing matched in the window. Russia / Ukraine / NATO is off the radar today.",
+        "top": [
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "ceasefire",
+              "truce"
+            ],
+            "source": "BBC World",
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-31T20:15:31+00:00",
+            "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "ukraine",
+              "ukrainian"
+            ],
+            "esc_matched": [
+              "ceasefire"
+            ],
+            "source": "Al Jazeera",
+            "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+            "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+            "published": "2027-01-01T12:52:59+00:00",
+            "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "russian",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "truce"
+            ],
+            "source": "Al Jazeera",
+            "title": "Ukraine reports six civilians killed during new year truce with Russia",
+            "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+            "published": "2027-01-01T10:43:59+00:00",
+            "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "russian"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+            "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+            "published": "2026-12-30T16:35:48+00:00",
+            "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
+          }
+        ],
+        "all_headlines": [
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "ukraine",
+              "ukrainian"
+            ],
+            "esc_matched": [
+              "ceasefire"
+            ],
+            "source": "Al Jazeera",
+            "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+            "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+            "published": "2027-01-01T12:52:59+00:00",
+            "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "russian",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "truce"
+            ],
+            "source": "Al Jazeera",
+            "title": "Ukraine reports six civilians killed during new year truce with Russia",
+            "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+            "published": "2027-01-01T10:43:59+00:00",
+            "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "de_escalation",
+            "score": -3.2,
+            "matched": [
+              "russia",
+              "ukraine"
+            ],
+            "esc_matched": [
+              "ceasefire",
+              "truce"
+            ],
+            "source": "BBC World",
+            "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-31T20:15:31+00:00",
+            "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+          },
+          {
+            "flashpoint": "russia_nato",
+            "flashpoint_name": "Russia / Ukraine / NATO",
+            "tier": "background",
+            "score": 1.2,
+            "matched": [
+              "russia",
+              "russian"
+            ],
+            "esc_matched": [],
+            "source": "CNBC World",
+            "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+            "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+            "published": "2026-12-30T16:35:48+00:00",
+            "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
           }
         ]
       }
     ],
-    "headline_count": 19,
-    "event_count": 18,
+    "headline_count": 22,
+    "event_count": 21,
     "baseline_ready": true,
     "headlines": [
+      {
+        "flashpoint": "us_iran",
+        "flashpoint_name": "US / Israel \u2013 Iran",
+        "tier": "severe",
+        "score": 10.0,
+        "matched": [
+          "iran",
+          "tehran"
+        ],
+        "esc_matched": [
+          "strike"
+        ],
+        "source": "BBC World",
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T06:13:43+00:00",
+        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+      },
       {
         "flashpoint": "us_iran",
         "flashpoint_name": "US / Israel \u2013 Iran",
@@ -3033,34 +2971,16 @@
         "tier": "severe",
         "score": 10.0,
         "matched": [
-          "iran",
-          "tehran"
-        ],
-        "esc_matched": [
-          "assassinat"
-        ],
-        "source": "Al Jazeera",
-        "title": "Tehran says scientists assassinated: Israel\u2019s history of killings in Iran",
-        "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-        "published": "2026-12-31T12:12:55+00:00",
-        "summary": "Assassinations mark the continuation of Israel\u2019s covert operations, alongside open conflict."
-      },
-      {
-        "flashpoint": "us_iran",
-        "flashpoint_name": "US / Israel \u2013 Iran",
-        "tier": "severe",
-        "score": 10.0,
-        "matched": [
           "iran"
         ],
         "esc_matched": [
           "strike"
         ],
         "source": "Al Jazeera",
-        "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-        "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-        "published": "2026-12-31T08:39:21+00:00",
-        "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations."
+        "title": "Iran to host meeting with five regional countries: Why it matters",
+        "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+        "published": "2027-01-01T13:20:02+00:00",
+        "summary": "Qatar\u2019s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
       },
       {
         "flashpoint": "us_iran",
@@ -3074,9 +2994,9 @@
           "strike"
         ],
         "source": "CNBC World",
-        "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
         "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "published": "2026-12-31T13:02:21+00:00",
+        "published": "2026-12-31T20:07:56+00:00",
         "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
       },
       {
@@ -3095,61 +3015,98 @@
         "source": "CNBC World",
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "published": "2026-12-31T05:39:43+00:00",
+        "published": "2026-12-31T17:03:21+00:00",
         "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon."
       },
       {
-        "flashpoint": "russia_nato",
-        "flashpoint_name": "Russia / Ukraine / NATO",
-        "tier": "elevated",
-        "score": 4.0,
+        "flashpoint": "middle_east",
+        "flashpoint_name": "Wider Middle East",
+        "tier": "severe",
+        "score": 7.0,
         "matched": [
-          "russia",
-          "russian",
-          "kyiv"
+          "israel",
+          "gaza"
         ],
         "esc_matched": [
-          "drone"
+          "strike",
+          "attack"
         ],
         "source": "BBC World",
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T13:02:34+00:00",
-        "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T11:03:29+00:00",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
       },
       {
-        "flashpoint": "russia_nato",
-        "flashpoint_name": "Russia / Ukraine / NATO",
-        "tier": "elevated",
-        "score": 4.0,
+        "flashpoint": "middle_east",
+        "flashpoint_name": "Wider Middle East",
+        "tier": "severe",
+        "score": 7.0,
         "matched": [
-          "russia"
+          "israel",
+          "gaza"
         ],
         "esc_matched": [
-          "sanction"
+          "attack",
+          "killed"
         ],
         "source": "Al Jazeera",
-        "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-        "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-        "published": "2026-12-31T11:29:04+00:00",
-        "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country."
+        "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+        "published": "2027-01-01T12:54:02+00:00",
+        "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
       },
       {
-        "flashpoint": "china_taiwan",
-        "flashpoint_name": "China / Taiwan",
-        "tier": "elevated",
-        "score": 4.0,
+        "flashpoint": "middle_east",
+        "flashpoint_name": "Wider Middle East",
+        "tier": "severe",
+        "score": 7.0,
         "matched": [
-          "pla"
+          "israel",
+          "gaza"
+        ],
+        "esc_matched": [
+          "attack"
+        ],
+        "source": "Al Jazeera",
+        "title": "Israeli attacks in Gaza kill 15, including two children",
+        "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "published": "2027-01-01T08:36:29+00:00",
+        "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent."
+      },
+      {
+        "flashpoint": "us_iran",
+        "flashpoint_name": "US / Israel \u2013 Iran",
+        "tier": "elevated",
+        "score": 5.0,
+        "matched": [
+          "houthi"
         ],
         "esc_matched": [
           "deploy"
         ],
-        "source": "US Defense",
-        "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
-        "link": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/",
-        "published": "2026-12-29T16:57:51+00:00",
-        "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime."
+        "source": "CNBC World",
+        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+        "published": "2026-12-31T17:45:33+00:00",
+        "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement."
+      },
+      {
+        "flashpoint": "us_iran",
+        "flashpoint_name": "US / Israel \u2013 Iran",
+        "tier": "de_escalation",
+        "score": -4.0,
+        "matched": [
+          "iran"
+        ],
+        "esc_matched": [
+          "ceasefire"
+        ],
+        "source": "CNBC World",
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "published": "2027-01-01T08:05:30+00:00",
+        "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027"
       },
       {
         "flashpoint": "russia_nato",
@@ -3165,89 +3122,36 @@
           "truce"
         ],
         "source": "BBC World",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T11:25:36+00:00",
-        "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        "published": "2026-12-31T20:15:31+00:00",
+        "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
       },
       {
-        "flashpoint": "middle_east",
-        "flashpoint_name": "Wider Middle East",
+        "flashpoint": "russia_nato",
+        "flashpoint_name": "Russia / Ukraine / NATO",
         "tier": "de_escalation",
-        "score": -2.8,
+        "score": -3.2,
         "matched": [
-          "lebanon"
+          "russia",
+          "ukraine",
+          "ukrainian"
         ],
         "esc_matched": [
-          "withdraw"
+          "ceasefire"
         ],
-        "source": "UN News",
-        "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-        "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-        "published": "2026-12-30T12:00:00+00:00",
-        "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;"
-      },
-      {
-        "flashpoint": "us_iran",
-        "flashpoint_name": "US / Israel \u2013 Iran",
-        "tier": "background",
-        "score": 1.5,
-        "matched": [
-          "iran"
-        ],
-        "esc_matched": [],
-        "source": "CNBC World",
-        "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-        "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-        "published": "2026-12-31T08:59:05+00:00",
-        "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk."
-      },
-      {
-        "flashpoint": "china_taiwan",
-        "flashpoint_name": "China / Taiwan",
-        "tier": "background",
-        "score": 1.2,
-        "matched": [
-          "pla"
-        ],
-        "esc_matched": [],
-        "source": "BBC World",
-        "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-        "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T10:28:38+00:00",
-        "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
+        "source": "Al Jazeera",
+        "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+        "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+        "published": "2027-01-01T12:52:59+00:00",
+        "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
       }
     ],
     "caveat": "Each flashpoint is measured against its own trailing 30-day median, so a long-running conflict does not sit at maximum forever. This measures how loud a story is relative to its own normal - not what will happen."
   },
-  "base_rates": {
-    "Unemployment Claims": {
-      "samples": 5,
-      "median_move_1h": 6.3,
-      "max_move_1h": 21.3,
-      "sustained_rate": 40,
-      "by_surprise": null,
-      "co_released": 2
-    }
-  },
+  "base_rates": {},
   "context": {
-    "Unemployment Claims": {
-      "profile": {
-        "name": "Initial Jobless Claims",
-        "what": "New unemployment benefit filings in the prior week. Released every Thursday at 13:30 UK.",
-        "who": "Department of Labor, weekly",
-        "why_gold": "The highest-frequency labour signal available. Individually minor, but a trend of rising claims shifts the whole rate narrative.",
-        "watch": "The four-week moving average rather than the weekly print, and continuing claims for whether people are finding new work.",
-        "gotchas": "Distorted by holidays, weather and state-level administrative quirks. One bad week means nothing.",
-        "prior_move_usd": "3-10",
-        "drivers": {
-          "growth": -1,
-          "rate_expectations": -1
-        }
-      },
-      "readings": null
-    },
-    "Natural Gas Storage": {
+    "Bank Holiday": {
       "profile": null
     }
   },
@@ -3402,12 +3306,12 @@
       {
         "source": "Gold daily prices",
         "ok": true,
-        "detail": "GC=F, 504 bars"
+        "detail": "GC=F, 503 bars"
       },
       {
         "source": "GVZ implied volatility",
         "ok": true,
-        "detail": "GVZ 27.18, 55th pct"
+        "detail": "GVZ 28.37, 66th pct"
       },
       {
         "source": "Drivers (DXY, yields, TIPS)",
@@ -3422,7 +3326,7 @@
       {
         "source": "Asia session",
         "ok": true,
-        "detail": "5 assets, 5 indices, 3 overnight releases"
+        "detail": "3 assets, 5 indices, 4 overnight releases"
       },
       {
         "source": "Cross-asset prices",
@@ -3437,17 +3341,12 @@
       {
         "source": "USD news feeds",
         "ok": true,
-        "detail": "17 relevant headlines"
+        "detail": "14 relevant headlines"
       },
       {
         "source": "Geopolitical feeds",
         "ok": true,
-        "detail": "BACKGROUND (22), 19 headlines, baseline ready"
-      },
-      {
-        "source": "FRED series ICSA",
-        "ok": false,
-        "detail": "https://fred.stlouisfed.org/graph/fredgraph.csv: failed to fetch https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-01-01: The read operation timed out; https://fred.stlouisfed.org/data"
+        "detail": "ELEVATED (41), 22 headlines, baseline ready"
       },
       {
         "source": "Event context / FOMC calendar",
@@ -3457,16 +3356,16 @@
       {
         "source": "Current affairs board",
         "ok": true,
-        "detail": "5 live stories, 0 pending releases"
+        "detail": "4 live stories, 0 pending releases"
       }
     ],
     "ok": 12,
-    "failed": 1,
-    "degraded": true
+    "failed": 0,
+    "degraded": false
   },
   "brief": {
-    "words": 225,
-    "seconds": 90,
-    "audio": "audio/2026-12-31.mp3"
+    "words": 190,
+    "seconds": 76,
+    "audio": "audio/2027-01-01.mp3"
   }
 }
